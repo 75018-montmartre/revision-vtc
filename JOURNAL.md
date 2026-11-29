@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 29 novembre 2026, 8 h 57 · Question VTC du jour
+
+- Question : « Facture électronique : un chauffeur VTC est-il concerné, et à partir de quand ? »
+- Page : https://revision-vtc.fr/questions/2026-11-29-facture-electronique-vtc-obligatoire.html
+- Réponse courte : oui, même en franchise en base de TVA : depuis le 1er septembre 2026, il doit pouvoir recevoir des factures électroniques, et à partir du 1er septembre 2027, il devra émettre ses factures aux entreprises par une plateforme agréée. Les données de ses courses pour des particuliers seront transmises à l'administration fiscale (e-reporting) à la même date.
+- Nouveau (premier contenu du site sur la facturation électronique, fiche F4.4) : calendrier par taille, définition de la micro-entreprise (F39785), franchisé en base concerné (impots.gouv.fr), tableau de trois situations (fournisseur, entreprise cliente, particulier), PDF par e-mail qui ne suffit pas, e-reporting tous les deux mois en franchise, données de paiement, choix et changement de plateforme agréée, quatre nouvelles mentions, conservation 6 ans, outre-mer non concerné.
+- Infographie : schéma flux (ce qui passe par la plateforme agréée, 2026 puis 2027). Script du réel : `reseaux/reels/2026-11-29-facture-electronique-vtc-obligatoire.txt`.
+- Relecture indépendante : 47 points, 42 confirmés, aucun contredit ; corrigés : appartenance à la catégorie micro-entreprise présentée comme déduction (seuils), réserve outre-mer, « assujetties à la TVA » dans À retenir et le script, sources rattachées (PDP à F39785, 6 ans à A17450, FAQ partie 10), phrase sur la mention de franchise ramenée à un renvoi, ligne ajoutée sur les données de paiement.
+- Sources lues ce jour : fiche F39785 (vérifiée le 7 août 2026), actualités A17450 et A18953 d'Entreprendre.Service-Public.fr, page impots.gouv.fr sur la franchise en base (modifiée le 28 septembre 2026), FAQ DGFiP « Je découvre la facturation électronique » (version du 1er septembre 2026). Non lus : décret n° 2026-677 et arrêté du 27 juillet 2026.
+- Écarté faute de certitude : date d'application des quatre nouvelles mentions (A17450 et la FAQ ne concordent pas) ; sanctions (aucun montant dans les sources lues) ; cas des courses vendues par une application (non traité par les sources). Premier sujet abandonné : compte bancaire dédié du micro-entrepreneur (cas « activité commerciale » de la fiche F35991 non tranché pour le VTC, L613-10 et L123-24 non lus sur Légifrance).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil. Accueil : alerte axe « landmark-complementary-is-top-level » (déjà présente avant).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 28 novembre 2026, 8 h 58 · Question VTC du jour
 
 - Question : « Vitres teintées sur une VTC : qu'est-ce qui est autorisé ? »

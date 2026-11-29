@@ -1,0 +1,39 @@
+RÉEL · Facture électronique : un chauffeur VTC est-il concerné, et à partir de quand ?
+Page : https://revision-vtc.fr/questions/2026-11-29-facture-electronique-vtc-obligatoire.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Facture électronique : le VTC aussi
+  Voix : Chauffeur VTC en franchise de TVA ? La facture électronique vous concerne aussi.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Franchise en base : concerné quand même
+    Voix : L'administration fiscale le dit : la réforme s'applique à tous les assujettis à la TVA, même au franchisé en base qui ne facture pas de TVA.
+  Plan 2
+    Écran : Depuis le 1er septembre 2026 : recevoir
+    Voix : Depuis le 1er septembre 2026, votre entreprise doit être en mesure de recevoir des factures électroniques, en métropole comme en Guadeloupe, en Martinique et à La Réunion.
+  Plan 3
+    Écran : 1er septembre 2027 : émettre
+    Voix : À partir du 1er septembre 2027, vos factures aux entreprises assujetties à la TVA établies en France devront être émises au format électronique, par une plateforme agréée.
+  Plan 4
+    Écran : Un PDF par e-mail ne suffira plus
+    Voix : Attention : selon la DGFiP, un PDF simple envoyé par voie électronique n'est pas une facture électronique.
+  Plan 5
+    Écran : Particuliers : données transmises au fisc
+    Voix : Pour vos courses avec des particuliers, pas de facture électronique, mais les données seront transmises à l'administration fiscale, tous les deux mois en franchise en base.
+
+CHUTE
+  Écran : Recevoir en 2026, émettre en 2027
+  Voix : Recevoir depuis septembre 2026, émettre à partir de septembre 2027. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Même en micro-entreprise et en franchise en base de TVA, un chauffeur VTC à son compte est concerné par la facture électronique : réception depuis le 1er septembre 2026, émission vers les entreprises assujetties et e-reporting à partir du 1er septembre 2027. Tableau des situations et sources officielles :
+  https://revision-vtc.fr/questions/2026-11-29-facture-electronique-vtc-obligatoire.html
+  #examenvtc #chauffeurvtc #vtc #factureelectronique #microentreprise #autoentrepreneur #TVA
+
+SOURCES
+  - Entreprendre.Service-Public.fr, fiche F39785 (vérifiée le 7 août 2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F39785
+  - Entreprendre.Service-Public.fr, actualité A17450 (mise à jour le 27 février 2026) : https://entreprendre.service-public.gouv.fr/actualites/A17450
+  - Entreprendre.Service-Public.fr, actualité A18953 (2 septembre 2026) : https://entreprendre.service-public.gouv.fr/actualites/A18953?lang=fr
+  - Impots.gouv.fr, franchise en base et facturation électronique (modifié le 28 septembre 2026) : https://www.impots.gouv.fr/professionnel/questions/franchise-en-base-micro-entrepreneur-ou-auto-entrepreneur-suis-je-concerne
+  - Impots.gouv.fr, FAQ « Je découvre la facturation électronique » (version du 1er septembre 2026) : https://www.impots.gouv.fr/foire-aux-questions-je-decouvre-la-facturation-electronique
