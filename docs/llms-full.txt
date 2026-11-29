@@ -1620,6 +1620,95 @@ Dans le livre Machine à Réussite · Examen VTC 2027 : fiche A5.4 (Avertissemen
 
 ## Guides VTC
 
+### Carte VTC : demande après l'examen, pièces, délai, prix et renouvellement tous les 5 ans
+
+Page : https://revision-vtc.fr/dossiers/carte-vtc-demande-renouvellement.html
+Publié le 29 novembre 2026, chiffres vérifiés le 29 novembre 2026.
+
+Vous venez de réussir l'examen VTC : il vous manque encore la carte professionnelle pour transporter votre premier client. Qui la délivre, quelles pièces envoyer, combien de temps attendre, combien payer, et comment la garder valable tous les cinq ans ? Le point au 29 novembre 2026, d'après les textes et les démarches officielles.
+La carte professionnelle VTC se demande en ligne, dès réception de l'attestation de réussite envoyée par la chambre de métiers et de l'artisanat (CMA). Elle est délivrée par le préfet du département où vous avez élu domicile (le préfet de police à Paris), qui doit la remettre dans un délai maximum de trois mois suivant la demande (articles R3122-10 et R3120-6 du Code des transports). Le jour de notre lecture, la démarche en ligne affichait 18 jours d'instruction dans le meilleur des cas, mais environ 5 mois pour un dossier incomplet.
+Elle est valable cinq ans à compter de sa délivrance (arrêté du 7 septembre 2017, article 2) et coûte environ 60 € selon Service-public, payés à l'Imprimerie nationale ; le renouvellement aussi. Service-public demande de faire le renouvellement 3 mois avant la fin de validité, avec un certificat médical établi depuis moins de 2 ans et, après cinq ans de métier, l'attestation du stage de formation continue de 14 heures. En cas de perte ou de vol, on refait une demande, au même tarif.
+La carte VTC : ce qu'elle est, qui la délivre, combien de temps elle vaut
+5 ans de validité à compter de la délivrance de la carte
+3 mois au plus pour que la préfecture remette la carte après la demande
+environ 60 € prix de la carte, à chaque nouvelle carte, selon Service-public
+2 ans au plus d'ancienneté pour le certificat médical joint à la demande
+Prenons Yanis. Il a reçu en mars 2027 son attestation de réussite à l'examen VTC. Il a déjà sa voiture et son inscription au registre est en cours. Pourtant, il ne peut pas encore prendre de client : sans carte professionnelle, pas de course.
+La règle est posée par l'article L3120-2-2 du Code des transports : les conducteurs de taxi, de VTC et de deux-roues motorisés « sont titulaires d'une carte professionnelle délivrée par l'autorité administrative ». Pour un chauffeur VTC, cette autorité est le préfet du département dans lequel le demandeur a élu domicile ou, s'il a élu domicile à Paris, le préfet de police (article R3122-10).
+L'article R3120-6 fixe trois conditions pour l'obtenir :
+un permis de conduire autorisant la conduite du véhicule, dont le délai probatoire est expiré lors de l'entrée dans la profession (voir la question sur le permis probatoire) ;
+l'aptitude professionnelle, c'est-à-dire la réussite à l'examen (article R3120-7) ;
+l'honorabilité, c'est-à-dire l'absence des condamnations listées à l'article R3120-8 (voir la question sur le casier judiciaire).
+Depuis le 12 août 2026, selon Service-public, « l'examen est désormais l'unique voie d'accès » : l'expérience professionnelle ne suffit plus, sauf pour les demandes déposées avant cette date (voir la carte VTC par équivalence).
+La carte est valable cinq ans à compter de la date de sa délivrance : c'est l'article 2 de l'arrêté du 7 septembre 2017 relatif aux cartes professionnelles de conducteur de VTC, en vigueur au 29 novembre 2026. Service-public ajoute qu'elle est « valable sur tout le territoire national ». Le même arrêté décrit la carte : au recto, un code 2D-DOC, la date de fin de validité, le numéro de carte et la photo ; au verso, le nom, le prénom, la date et le lieu de naissance et la signature. Pour connaître la date d'expiration de votre carte, regardez donc le recto.
+La première demande, étape par étape
+Service-public est clair sur le moment : « Si vous avez validé l'examen, la CMA vous envoie l'attestation de réussite. Dès réception, vous devez demander votre carte professionnelle. » La démarche se fait uniquement en ligne, sur le formulaire « demande de carte professionnelle de conducteur de VTC par examen » du site demarche.numerique.gouv.fr. Le formulaire annonce 39 minutes de remplissage ; le dossier est ensuite instruit par la préfecture.
+Une fois le dossier accepté, la carte est fabriquée par l'Imprimerie nationale. Selon la notice de la préfecture des Hautes-Pyrénées, « un courriel de l'Imprimerie Nationale vous sera adressé pour vous acquitter de cette redevance », puis la carte est envoyée directement à votre domicile. Service-public décrit le même paiement, demandé par courriel de l'Imprimerie nationale après la demande.
+Du résultat de l'examen à la carte dans votre boîte aux lettres
+La préfecture instruit le dossier, mais c'est l'Imprimerie nationale qui vous réclame le prix de la carte par courriel, puis vous l'envoie : surveillez votre messagerie.
+
+La CMA vers Vous : attestation de réussite à l'examen (théorique et pratique)
+Vous vers La préfecture : demande en ligne avec les pièces justificatives
+La préfecture vers L'Imprimerie nationale : dossier accepté : fabrication de la carte
+L'Imprimerie nationale vers Vous : courriel pour payer la carte, environ 60 €
+L'Imprimerie nationale vers Vous : carte envoyée à votre domicile
+Vous habitez chez un proche ? Le formulaire prévoit des emplacements, marqués facultatifs, pour la pièce d'identité de la personne qui vous héberge, une attestation d'hébergement et son justificatif de domicile de moins de 3 mois.
+Les pièces à fournir : première demande, renouvellement, vol
+L'article R3120-6 renvoie la liste des justificatifs à un arrêté du ministre chargé des transports. En pratique, ce sont les formulaires en ligne qui la donnent. Nous avons lu, le 29 novembre 2026, celui de la première demande et celui du renouvellement. Le tableau les compare.
+Pièce d'identité en cours de validité, recto et verso Oui Oui
+Permis de conduire en cours de validité, recto et verso Oui Oui
+Justificatif de domicile dans le département, de moins de 3 mois Oui Oui
+Photo d'identité et signature Oui Oui
+Certificat médical d'un médecin agréé, établi depuis moins de 2 ans Oui (Cerfa n° 14880*02) Oui (Cerfa n° 14880*01 ou 14880*02, mention VTC cochée)
+Attestation d'admission à l'examen VTC (théorique et pratique) Oui Non
+Attestation de formation continue Non Oui, si vous êtes entré dans la profession depuis plus de 5 ans
+Déclaration de vol de la carte faite au commissariat Non En cas de vol
+Pièce justifiant le motif de la demande de renouvellement Non Oui, selon la situation
+Ancienne carte, recto et verso Non Facultative
+Deux pièces font le plus souvent perdre du temps.
+Le certificat médical : il doit venir d'un médecin agréé par une préfecture et dater de moins de 2 ans au moment de la demande. La périodicité de la visite elle-même est expliquée dans la question sur la visite médicale.
+Le justificatif de domicile : il doit être au nom du conducteur, dans le département de la préfecture saisie, et dater de moins de 3 mois. Une facture de l'année dernière ne passe pas.
+Délai et prix : trois mois selon le texte, plus pour un dossier incomplet, environ 60 €
+Le délai maximal est fixé par le texte : « L'autorité administrative compétente remet la carte professionnelle dans un délai maximum de trois mois suivant la date de la demande » (article R3120-6).
+Dans les faits, chaque formulaire en ligne affiche ses propres délais ; celui de la première demande précise qu'ils portent sur 90 % des demandes traitées les 30 derniers jours. Le 29 novembre 2026, nous avons relevé : pour une première demande, 18 jours dans le meilleur des cas, environ 2 mois pour un dossier qui demande quelques échanges, environ 5 mois pour un dossier incomplet ; pour un renouvellement, 18 jours, environ un mois et environ 7 mois. Ces chiffres bougent d'un mois à l'autre ; ils montrent surtout une chose : un dossier incomplet coûte des mois.
+Délai d'instruction affiché par la démarche en ligne, selon l'état du dossier
+Un dossier complet du premier coup peut être traité en 18 jours ; un dossier incomplet peut attendre environ 5 mois (première demande) ou environ 7 mois (renouvellement).
+Dossier complet, meilleur cas 18 jours 18 jours
+Quelques échanges environ 2 mois environ un mois
+Dossier incomplet environ 5 mois environ 7 mois
+Côté prix, Service-public indique que la carte « est payante » et que « le coût est d'environ 60 € ». La notice de la préfecture des Hautes-Pyrénées est plus précise : la carte est « délivrée au prix de 57.60 € TTC », auxquels s'ajoutent les frais d'envoi au tarif « lettre expert ». Cette notice n'est pas datée et décrit encore un dossier papier : le montant a pu changer depuis. Retenez l'ordre de grandeur donné par Service-public, environ 60 € (voir aussi le budget complet du lancement). Selon Service-public, ce prix se paie pour la première carte, pour chaque renouvellement (« Le renouvellement est payant. Son coût est d'environ 60 €. ») et de nouveau en cas de perte ou de vol.
+Renouveler sa carte tous les cinq ans : le calendrier à préparer
+Le renouvellement tient à deux obligations qui suivent, elles aussi, un rythme de cinq ans.
+La formation continue : « tous les cinq ans », un stage dans un centre de formation agréé, sanctionné par « une attestation valable cinq ans » (article R3120-8-2). Le stage dure 14 heures, en présentiel (arrêté du 11 août 2017 ; détails dans la question sur la formation continue).
+L'aptitude médicale : un certificat d'un médecin agréé, établi depuis moins de 2 ans, est joint au dossier (article D3120-5 pour le principe de la visite périodique).
+Le formulaire de renouvellement ne demande l'attestation de formation continue qu'aux conducteurs entrés dans la profession depuis plus de 5 ans. La démarche de la préfecture du Rhône sur ces obligations le dit dans l'autre sens : avec une carte détenue depuis moins de 5 ans, on joint l'attestation d'admission à l'examen à la place.
+Reprenons Yanis. Sa carte est délivrée le 15 mars 2027. Valable cinq ans, elle expire en mars 2032 (la date exacte est imprimée au recto). Service-public indique que la démarche « doit être réalisée 3 mois avant la fin de validité », soit vers le 15 décembre 2031 pour Yanis. Par prudence, s'il veut garder une marge égale au délai le plus long affiché aujourd'hui pour un renouvellement (environ 7 mois), il peut déposer son dossier complet dès le 15 août 2031. Dans les deux cas, il doit avoir, avant le dépôt :
+suivi son stage de 14 heures dans un centre agréé, pour avoir l'attestation ;
+passé sa visite chez un médecin agréé, si son dernier certificat date de plus de 2 ans ;
+un justificatif de domicile récent, de moins de 3 mois.
+On peut continuer à rouler quelques jours avec une carte expirée, le temps que la nouvelle arrive
+Non. Le texte vise une carte « en cours de validité » : exercer sans elle est une contravention de cinquième classe (article R3124-12). C'est pour cela qu'il faut déposer le renouvellement tôt, avant la date imprimée au recto.
+Perte, vol, déménagement, arrêt du métier : les cas particuliers
+Perte ou vol : selon Service-public, « il faut faire une nouvelle demande de carte selon la même procédure et payer le même tarif ». Le formulaire de renouvellement vaut d'ailleurs « pour cause de perte, de vol, d'expiration » ; en cas de vol, il demande la déclaration faite au commissariat.
+Déménagement : Service-public indique qu'« en cas de déménagement, vous devez signaler votre nouvelle adresse de résidence sur le registre des VTC », depuis votre compte en ligne. Si vous êtes aussi exploitant inscrit au registre, voir les règles de mise à jour de l'inscription dans la question sur les changements à déclarer. Pour la carte suivante, le préfet compétent est celui du département où vous avez élu domicile, et le formulaire demande un justificatif de domicile dans ce département.
+Arrêt définitif du métier : « Le conducteur restitue sa carte professionnelle lorsqu'il cesse définitivement son activité professionnelle. » À défaut, elle lui est retirée (article R3120-6).
+Une condition n'est plus remplie (honorabilité, permis…) : le conducteur rend aussi sa carte ; à défaut, elle est retirée après qu'il a pu présenter ses observations écrites (même article). Les sanctions décidées par le préfet relèvent d'un autre texte, l'article L3124-11 ; voir le retrait définitif de la carte.
+Un retrait se voit vite. Dans une réponse publiée au Journal officiel le 20 janvier 2026, le ministère chargé des transports précise que, « lorsqu'une carte est suspendue ou retirée, l'information est transmise aux centrales de réservation ». Sur ce que les plateformes contrôlent avant la première course, voir les documents vérifiés par les plateformes.
+Carte absente, non affichée ou expirée : ce que dit l'article R3124-12
+Une fois la carte en main, elle doit être apposée sur le pare-brise ou, à défaut, sur le véhicule, photo visible de l'extérieur, quand vous utilisez la voiture à titre professionnel (article R3120-6 ; voir où placer la carte). L'article R3124-12 punit quatre manquements, du plus léger au plus grave.
+Carte non apposée sur le pare-brise ou le véhicule 1re classe
+Carte en cours de validité non présentée immédiatement aux agents de contrôle 2e classe
+Carte non présentée dans les cinq jours après y avoir été invité 4e classe
+Exercer sans carte professionnelle en cours de validité 5e classe : 1 500 € d'amende au plus
+Service-public le résume pour le dernier cas : « L'amende pour détention d'une carte professionnelle non valide est de 1 500 € ». Le détail des montants des autres classes et le cas de la carte oubliée sont dans la question sur la carte oubliée lors d'un contrôle.
+Ce guide présente les règles générales. Les pièces et les délais peuvent varier d'une préfecture à l'autre : suivez toujours la liste affichée sur le formulaire en ligne le jour de votre demande.
+La carte professionnelle VTC se demande en ligne dès l'attestation de réussite à l'examen ; elle est délivrée par le préfet du département où le demandeur a élu domicile (préfet de police à Paris), dans un délai maximum de trois mois selon le texte (articles R3122-10 et R3120-6 du Code des transports) ; un dossier incomplet attend en pratique bien plus.
+Elle est valable cinq ans à compter de sa délivrance (arrêté du 7 septembre 2017, article 2) et coûte environ 60 € selon Service-public, payés à l'Imprimerie nationale, à chaque nouvelle carte : renouvellement, perte ou vol.
+Pour la renouveler, 3 mois avant la fin de validité selon Service-public : certificat d'un médecin agréé de moins de 2 ans et, après cinq ans de métier, attestation du stage de formation continue de 14 heures.
+Exercer sans carte en cours de validité est une contravention de cinquième classe, jusqu'à 1 500 € d'amende (article R3124-12).
+
+Sources : Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr) ; Légifrance, arrêté du 7 septembre 2017 relatif aux cartes professionnelles de conducteur de voiture de transport avec chauffeur (article 2 et annexe, en vigueur depuis le 23 septembre 2017) (https://www.legifrance.gouv.fr/loda/id/JORFTEXT000035600968) ; demarche.numerique.gouv.fr, « Formulaire de demande de carte professionnelle de conducteur de voiture de transport avec chauffeur (VTC) par examen » (pièces et délais affichés) (https://demarche.numerique.gouv.fr/commencer/demande-de-carte-pro-de-vtc-examen) ; demarche.numerique.gouv.fr, « Formulaire de renouvellement de carte professionnelle de conducteur de voiture de transport avec chauffeur (VTC) » (pièces et délais affichés) (https://demarche.numerique.gouv.fr/commencer/demande-de-carte-pro-de-vtc-renouvellement) ; Préfecture du Rhône, démarche « Obligations : visite médicale ou formation continue » (taxis, VTC, VMDTR) (https://www.demarches-simplifiees.fr/commencer/obligations-visite-medicale-ou-formation-continue-rhone/dossier_vide) ; Préfecture des Hautes-Pyrénées, « Liste des pièces et demande de carte » professionnelle VTC (notice non datée : prix de 57,60 € TTC, paiement à l'Imprimerie nationale) (https://www.hautes-pyrenees.gouv.fr/index.php/contenu/telechargement/10107/76574/file/liste_des_pieces_et_demande_de_carte_.pdf) ; Ministère chargé des transports, recueil des textes applicables au transport public particulier de personnes (mis à jour le 7 janvier 2020) : articles R3120-6, R3120-8-2, R3122-10 et R3124-12 (https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf) ; Service des données et études statistiques (SDES), « Exploitation de données relatives aux cartes professionnelles de chauffeurs T3P » (cartes produites par IN Groupe pour les préfectures) (https://www.statistiques.developpement-durable.gouv.fr/exploitation-de-donnees-relatives-aux-cartes-professionnelles-de-chauffeurs-t3p-transport-public) ; Assemblée nationale, question écrite n° 10653 (17e législature), réponse du ministère chargé des transports publiée au Journal officiel le 20 janvier 2026 (https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10653.pdf) ; Légifrance, Code des transports, articles L3120-2-2, R3120-6 (version issue du décret n° 2026-764 du 5 août 2026), R3120-8-2, R3122-10 et R3124-12 (textes recopiés dans le wiki du site, versions confirmées en vigueur le 25 novembre 2026) (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037661921).
+
 ### Directive européenne sur les plateformes : ce qui va changer pour les chauffeurs VTC (présomption de salariat, algorithmes)
 
 Page : https://revision-vtc.fr/dossiers/directive-europeenne-plateformes-chauffeurs-vtc.html

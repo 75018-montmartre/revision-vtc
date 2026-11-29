@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 29 novembre 2026, 10 h 35 · Article n° 16 (tâche tous les deux jours)
+
+- Titre : « Carte VTC : demande après l'examen, pièces, délai, prix et renouvellement tous les 5 ans »
+- Page : https://revision-vtc.fr/dossiers/carte-vtc-demande-renouvellement.html (environ 2 500 mots, épreuve A, sans photo)
+- En bref : la carte professionnelle VTC se demande en ligne dès l'attestation de réussite de la CMA ; délivrée par le préfet du département où le demandeur a élu domicile (préfet de police à Paris), dans un délai maximum de trois mois (R3122-10, R3120-6) ; 18 jours au mieux affichés par la démarche, environ 5 mois pour un dossier incomplet. Valable cinq ans à compter de la délivrance (arrêté du 7 septembre 2017, article 2), environ 60 € payés à l'Imprimerie nationale, renouvellement payant à faire 3 mois avant la fin de validité selon Service-public, certificat médical de moins de 2 ans, attestation de formation continue après cinq ans de métier ; perte ou vol : nouvelle demande, même tarif.
+- Nouveau : premier guide du site sur tout le parcours de la carte (démarche en ligne, tableau des pièces première demande / renouvellement / vol lu sur les formulaires, délais d'instruction affichés, description de la carte selon l'annexe de l'arrêté, calendrier de renouvellement calculé, restitution, transmission des retraits aux centrales selon la réponse ministérielle du 20 janvier 2026).
+- Infographies : 3 (chiffres clés : 5 ans, 3 mois, environ 60 €, 2 ans ; schéma flux de la première demande ; graphique en barres des délais d'instruction affichés).
+- Relecture indépendante : 50 affirmations, 1 contredite corrigée (« territoire national » attribué à Service-public et non à l'arrêté), 1 non trouvée retirée (vérification de la carte par les plateformes, remplacée par un renvoi) ; corrigés : 57,60 € (notice non datée des Hautes-Pyrénées) remplacé par « environ 60 € » dans les chiffres clés, le flux, l'en bref et À retenir ; renouvellement payant et « 3 mois avant la fin de validité » ajoutés ; délai légal de trois mois nuancé par les délais affichés ; pièces d'hébergement facultatives ; justificatif du motif ajouté au tableau ; « jamais votre médecin traitant » retiré ; exception des demandes déposées avant le 12 août 2026.
+- Sources lues ce jour : fiche F31027 (vérifiée le 12 août 2026), arrêté du 7 septembre 2017 (Légifrance), formulaires de première demande et de renouvellement (demarche.numerique.gouv.fr), démarche de la préfecture du Rhône, notice de la préfecture des Hautes-Pyrénées, recueil DGITM des textes du T3P (7 janvier 2020), page du SDES, question écrite n° 10653, R3120-6 sur Légifrance (relecteur, version du 12 août 2026). Non lus sur Légifrance ce jour : R3122-10, R3120-8-2, R3124-12, L3120-2-2, cités d'après le wiki (confirmés le 25 novembre 2026), concordants avec le recueil.
+- Écarté : coût exact actuel (57,60 € seulement dans une notice ancienne) ; délit de L3124-12 (non lu ce jour) ; groupe lourd du Cerfa 14880*02 (une seule lecture).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (article et index des guides), aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides. Accueil : alerte axe « landmark-complementary-is-top-level » (déjà présente avant).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 29 novembre 2026, 8 h 57 · Question VTC du jour
 
 - Question : « Facture électronique : un chauffeur VTC est-il concerné, et à partir de quand ? »
