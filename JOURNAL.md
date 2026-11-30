@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 30 novembre 2026, 8 h 15 · Actualité VTC n° 9 (tâche du lundi)
+
+- Page : https://revision-vtc.fr/actualite/2026-11-30.html (période du 24 au 30 novembre 2026)
+- Titre : « Échec de la CMP sur le PLFSS 2027, examen VTC de mars 2027 : dates limites »
+- Textes officiels : aucun nouveau texte VTC repéré au Journal officiel (JO des 28 et 29 novembre lus ; JO du 24 au 27 novembre non lisibles sur Légifrance).
+- Examen : dates limites pour l'écrit du 30 mars 2027 (26 février en Hauts-de-France, 2 mars en Bretagne, 12 mars en Occitanie) ; mise à jour CMA Île-de-France du 24 novembre 2026.
+- Cotisations et statut : échec de la CMP du 26 novembre 2026 sur le PLFSS 2027, nouvelle lecture en séance à l'Assemblée à partir du 7 décembre ; couverture accidents du travail et expérimentation du précompte restent des projets.
+- Europe : le projet de loi DDADUE du 25 novembre 2026 ne transpose pas la directive (UE) 2024/2831 (échéance du 2 décembre 2026).
+- Infographies : 1 (brève Examen, chiffres clés des trois dates limites).
+- Simulateur : prix des carburants à jour (28 novembre 2026, mise à jour automatique).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (numéro et index de l'Actualité), aucun débordement ; page dans sitemap.xml et llms.txt, titre, description et données structurées présents.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 29 novembre 2026, 10 h 35 · Article n° 16 (tâche tous les deux jours)
 
 - Titre : « Carte VTC : demande après l'examen, pièces, délai, prix et renouvellement tous les 5 ans »
