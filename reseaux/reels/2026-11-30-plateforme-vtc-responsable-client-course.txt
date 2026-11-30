@@ -1,0 +1,34 @@
+RÉEL · Course VTC qui se passe mal : la plateforme est-elle responsable envers le client ?
+Page : https://revision-vtc.fr/questions/2026-11-30-plateforme-vtc-responsable-client-course.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Course ratée : la plateforme est-elle responsable ?
+  Voix : Une course VTC se passe mal. La plateforme peut-elle dire au client : voyez avec le chauffeur ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : La plateforme répond « de plein droit »
+    Voix : L'article L3142-3 du Code des transports est clair : la centrale de réservation est responsable de plein droit, à l'égard du client, de la bonne exécution du contrat de transport.
+  Plan 2
+    Écran : Même avec un chauffeur indépendant
+    Voix : Et c'est vrai même quand la course est exécutée par un autre prestataire, par exemple un chauffeur VTC à son compte.
+  Plan 3
+    Écran : Trois cas pour s'exonérer
+    Voix : La plateforme peut s'exonérer, en tout ou partie, si elle prouve que le problème vient du client, du fait imprévisible et insurmontable d'un tiers étranger à la prestation, ou d'un cas de force majeure.
+  Plan 4
+    Écran : Elle garde un droit de recours
+    Voix : La plateforme garde un droit de recours contre le prestataire qui a exécuté la course, en pratique l'exploitant de VTC.
+
+CHUTE
+  Écran : La plateforme répond envers le client
+  Voix : À retenir : sauf problème imputable au client, à un tiers étranger à la prestation ou à la force majeure, la plateforme répond de la course envers le client. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Course ratée : envers le client, c'est la centrale de réservation qui répond de la bonne exécution du transport, même quand un chauffeur indépendant conduit. Les trois cas où elle peut s'exonérer, et son droit de recours contre son prestataire :
+  https://revision-vtc.fr/questions/2026-11-30-plateforme-vtc-responsable-client-course.html
+  #examenvtc #chauffeurvtc #vtc #reglementationvtc #T3P #plateformevtc
+
+SOURCES
+  - Code des transports, articles L3142-1 à L3142-5, chapitre « Centrales de réservation » (Légifrance) : https://legifrance.gouv.fr/codes/section_lc/LEGITEXT000023086525/LEGISCTA000033737603/2026-07-17
+  - Code des transports, article L3141-1 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043411217
+  - Ministère chargé des transports, Taxi, VTC : réglementation des transports publics particuliers de personnes : https://www.ecologie.gouv.fr/politiques-publiques/taxi-vtc-reglementation-transports-publics-particuliers-personnes

@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 30 novembre 2026, 9 h 20 · Question VTC du jour
+
+- Question : « Course VTC qui se passe mal : la plateforme est-elle responsable envers le client ? »
+- Page : https://revision-vtc.fr/questions/2026-11-30-plateforme-vtc-responsable-client-course.html
+- Réponse courte : oui, la centrale de réservation est responsable de plein droit envers le client de la bonne exécution du contrat de transport, même si un exploitant ou un chauffeur indépendant fait la course (article L3142-3 du Code des transports), sauf si elle prouve que le problème est imputable au client, au fait imprévisible et insurmontable d'un tiers étranger à la prestation ou à la force majeure.
+- Nouveau (premier contenu du site sur la responsabilité des centrales envers le client) : les deux alinéas de L3142-3, la charge de la preuve, le droit de recours contre le prestataire (l'exploitant), tableau de trois situations, champ de L3142-1 et L3141-1 (exclusion des courses qu'un exploitant exécute lui-même), déclaration annuelle et assurance de la centrale (L3142-2, L3142-4), liste DGITM des centrales déclarées.
+- Infographie : schéma flux (qui répond à qui). Script du réel : `reseaux/reels/2026-11-30-plateforme-vtc-responsable-client-course.txt`.
+- Relecture indépendante : 35 points, 27 confirmés, aucun contredit, 2 renvois internes hors sources ; corrigés : recours « contre le chauffeur ou contre vous » ramené au prestataire de la centrale (l'exploitant), chronologie « après avoir répondu » retirée, « le client s'adresse à la plateforme » remplacé par « peut s'adresser », conditions de L3141-1 (8 places, service public, transport conventionné, covoiturage) ajoutées, exonération rappelée dans la réponse courte, le tableau et la chute du réel.
+- Sources lues ce jour : L3142-1 à L3142-5 sur Légifrance (page de chapitre, en vigueur depuis le 31 décembre 2016), L3141-1 sur Légifrance (relecteur, en vigueur depuis le 1er juin 2023), page du ministère (mise à jour du 3 février 2026), liste DGITM des centrales déclarées (1er juin 2026), démarche en ligne de déclaration.
+- Écarté : montant de l'amende pour défaut de déclaration (L3143-2, non lu ce jour) ; tout exemple d'accident (autre régime d'indemnisation).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil. Accueil : alerte axe « landmark-complementary-is-top-level » (déjà présente avant).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 30 novembre 2026, 8 h 15 · Actualité VTC n° 9 (tâche du lundi)
 
 - Page : https://revision-vtc.fr/actualite/2026-11-30.html (période du 24 au 30 novembre 2026)
