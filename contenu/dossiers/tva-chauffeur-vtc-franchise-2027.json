@@ -1,0 +1,366 @@
+{
+ "numero": 17,
+ "slug": "tva-chauffeur-vtc-franchise-2027",
+ "date": "2026-12-01",
+ "domaine": "B",
+ "titre": "TVA du chauffeur VTC : seuil de 37 500 €, dépassement et fin du régime simplifié en 2027",
+ "titre_page": "TVA chauffeur VTC : seuil 37 500 €, dépassement, 2027",
+ "description": "TVA du chauffeur VTC : franchise jusqu'à 37 500 €, TVA due au-delà de 41 250 €, taux de 10 %, fin du régime simplifié au 1er janvier 2027. Calcul.",
+ "mots_cles": [
+  "TVA chauffeur VTC",
+  "seuil TVA VTC",
+  "franchise en base TVA VTC",
+  "dépassement seuil TVA micro-entreprise",
+  "37 500 € TVA",
+  "fin régime simplifié TVA 2027",
+  "déclaration TVA trimestrielle 2027",
+  "récupérer TVA voiture VTC"
+ ],
+ "chapeau": "Tant que son chiffre d'affaires reste sous le seuil de la franchise, un chauffeur VTC ne facture pas de TVA. Au-delà, il la doit. Seuils, date de bascule, calcul de ce qu'elle coûte, TVA récupérable et nouvelles déclarations de 2027.",
+ "en_bref": [
+  "Yanis, chauffeur VTC en micro-entreprise, termine 2026 à 39 000 € de chiffre d'affaires : il dépasse **37 500 €**, le seuil de la franchise de TVA. À partir du **1er janvier 2027**, ses courses sont soumises à la TVA de **10 %**. S'il encaisse 42 000 € en 2027 à prix inchangés, la TVA nette lui retire **2 918 €** dans notre calcul, après récupération de la TVA de son carburant et de son entretien.",
+  "La règle : un chauffeur VTC est en **franchise en base de TVA** tant que son chiffre d'affaires hors taxes ne dépasse pas **37 500 €** l'année précédente et **41 250 €** l'année en cours (seuils en vigueur depuis le 1er janvier 2025). Au-delà de 37 500 € sur une année, il doit la TVA **au 1er janvier suivant** ; au-delà de 41 250 € en cours d'année, **dès le jour du dépassement**. Il reste micro-entrepreneur. Nouveauté : le régime simplifié de TVA est **supprimé au 1er janvier 2027** ; les nouveaux redevables déclarent leur TVA **chaque trimestre** (déclaration CA3), sans les acomptes de juillet et de décembre."
+ ],
+ "sections": [
+  {
+   "id": "exemple",
+   "titre": "Deux chauffeurs, deux dates de bascule : l'exemple de Yanis et de Sarah",
+   "blocs": [
+    "Yanis et Sarah sont chauffeurs VTC en micro-entreprise. En 2025, chacun a fait moins de 37 500 € de chiffre d'affaires : en 2026, ils sont en franchise de TVA.",
+    "**Yanis** termine 2026 à **39 000 €**. Il a dépassé 37 500 €, mais pas 41 250 €. Il garde la franchise jusqu'au 31 décembre 2026 et doit la TVA **à partir du 1er janvier 2027**.",
+    "**Sarah** atteint **41 250 €** au cours de novembre 2026, puis continue de rouler. Elle n'attend pas janvier : elle doit la TVA **dès le jour où elle dépasse ce montant**.",
+    "Ni l'un ni l'autre ne quitte la micro-entreprise pour autant. Le seuil de la TVA et le plafond de la micro-entreprise sont deux limites différentes, qui ne se déclenchent pas au même montant."
+   ]
+  },
+  {
+   "id": "franchise",
+   "titre": "La franchise en base : pas de TVA jusqu'à 37 500 €",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "37 500 €",
+        "texte": "de chiffre d'affaires hors taxes l'année précédente : le seuil de la franchise pour un prestataire de services"
+       },
+       {
+        "valeur": "41 250 €",
+        "texte": "le seuil majoré, à ne pas dépasser dans l'année en cours"
+       },
+       {
+        "valeur": "10 %",
+        "texte": "le taux de TVA d'une course VTC, quand la franchise ne s'applique plus"
+       }
+      ],
+      "source": "impots.gouv.fr (espace professionnel, pages TVA et micro-entrepreneur, 2026) ; Entreprendre.Service-Public.fr, fiche F21746 ; BOFiP, BOI-TVA-LIQ-30-20-60"
+     }
+    },
+    "La **franchise en base de TVA** (article 293 B du Code général des impôts) dispense les petites entreprises de facturer la TVA. Un chauffeur VTC vend des prestations de services : il en bénéficie tant que son chiffre d'affaires hors taxes n'a pas dépassé **37 500 €** l'année précédente et ne dépasse pas **41 250 €** l'année en cours. Ces seuils s'appliquent depuis le 1er janvier 2025, selon l'administration fiscale.",
+    "Dans ce régime, trois règles s'appliquent :",
+    {
+     "liste": [
+      "**Pas de TVA sur vos factures** : vous facturez vos courses sans TVA.",
+      "**Une mention obligatoire** sur chaque facture : « TVA non applicable, art. 293 B du CGI ». Les références de la TVA changent de code au 1er janvier 2027 ; ce que cela change pour la mention est expliqué dans notre question [« TVA VTC : quel taux sur une course ? »](../questions/2026-11-13-tva-vtc-taux-course.html).",
+      "**Pas de TVA récupérable** : la TVA comprise dans vos achats (carburant, entretien, voiture) reste à votre charge."
+     ]
+    },
+    "La franchise est le régime normal des micro-entrepreneurs dont le chiffre d'affaires respecte ces seuils : vous n'avez alors aucune déclaration de TVA à faire. Le plafond de la micro-entreprise, plus élevé, est donné dans notre réponse [« Micro-entreprise VTC : quel est le plafond de chiffre d'affaires ? »](../questions/2026-11-10-plafond-micro-entreprise-vtc.html)."
+   ]
+  },
+  {
+   "id": "depassement",
+   "titre": "Dépasser le seuil : à partir de quand vous devez la TVA",
+   "blocs": [
+    "Deux seuils, deux dates. Le premier regarde l'année écoulée, le second l'année en cours.",
+    {
+     "tableau": {
+      "legende": "Quand un chauffeur VTC en franchise doit-il la TVA ? (seuils des prestations de services)",
+      "colonnes": [
+       "Votre chiffre d'affaires hors taxes",
+       "Conséquence"
+      ],
+      "lignes": [
+       [
+        "37 500 € au plus l'année précédente, 41 250 € au plus cette année",
+        "Franchise : pas de TVA"
+       ],
+       [
+        "Plus de 37 500 € sur l'année, sans dépasser 41 250 €",
+        "TVA due à partir du 1er janvier de l'année suivante"
+       ],
+       [
+        "Plus de 41 250 € en cours d'année",
+        "TVA due dès le jour du dépassement"
+       ]
+      ]
+     }
+    },
+    "Le piège est le second cas. Un chauffeur qui roule beaucoup en fin d'année peut franchir 41 250 € en novembre ou en décembre : il doit alors la TVA sur ses courses dès ce jour-là, sans attendre janvier. **Suivez votre total cumulé chaque mois**, pas seulement à la fin de l'année.",
+    "Devenir redevable de la TVA ne vous fait pas quitter la micro-entreprise. L'administration fiscale prévoit d'ailleurs qu'un micro-entrepreneur peut choisir de payer la TVA tout en gardant ce statut. Vos factures portent alors la TVA au taux de **10 %**, celui des transports de voyageurs (article 279 du Code général des impôts, point b quater), et plus la mention de l'article 293 B.",
+    {
+     "idee_recue": {
+      "idee": "Dépasser le seuil de TVA fait sortir de la micro-entreprise",
+      "realite": "Ce sont deux régimes distincts : la **franchise de TVA** se perd au-delà de 37 500 € ou de 41 250 €, alors que le **régime micro** a son propre plafond, plus élevé. Vous pouvez être micro-entrepreneur **et** redevable de la TVA."
+     }
+    }
+   ]
+  },
+  {
+   "id": "calcul",
+   "titre": "Ce que la TVA change sur vos recettes : le calcul",
+   "blocs": [
+    "Reprenons Yanis en 2027. Il encaisse **42 000 €** sur l'année, et les prix payés par ses clients ne changent pas. En franchise, il aurait gardé les 42 000 €. Redevable, ce montant devient un prix toutes taxes comprises : il contient de la TVA à 10 %, qu'il faut reverser.",
+    "Pour la retrouver, on divise par 1,10 : 42 000 € TTC donnent **38 182 €** hors taxes (arrondi à l'euro) et **3 818 €** de TVA collectée. Ce n'est pas 10 % de 42 000 €, qui ferait 4 200 €.",
+    "En contrepartie, Yanis récupère la TVA de ses dépenses. Hypothèses de notre calcul : **4 200 €** de carburant et **1 200 €** d'entretien par an, toutes taxes comprises, au taux normal de 20 %, pour une voiture affectée uniquement au transport de clients (voir la section suivante). La TVA comprise dans ces dépenses est de **700 €** et **200 €** (on divise par 6), soit **900 €** récupérables.",
+    "TVA nette à reverser : 3 818 € moins 900 €, soit **2 918 €**, environ 6,9 % des sommes encaissées. Il lui reste **39 082 €** au lieu de 42 000 €.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Sur 42 000 € encaissés dans l'année, ce que garde le chauffeur avant et après la TVA (notre calcul)",
+      "lecture": "À prix inchangés, la TVA nette retire 2 918 € dans notre exemple, malgré les 900 € récupérés sur le carburant et l'entretien.",
+      "series": [
+       "Montant"
+      ],
+      "max": 42000,
+      "groupes": [
+       {
+        "libelle": "En franchise : rien à reverser",
+        "valeurs": [
+         42000
+        ],
+        "affiche": [
+         "42 000 €"
+        ]
+       },
+       {
+        "libelle": "Redevable : après la TVA nette",
+        "valeurs": [
+         39082
+        ],
+        "affiche": [
+         "39 082 €"
+        ]
+       }
+      ],
+      "source": "Notre calcul : TVA de 10 % sur les courses, 20 % sur le carburant et l'entretien, hypothèses écrites dans le texte",
+      "tableau": {
+       "legende": "Détail du calcul de la TVA nette",
+       "colonnes": [
+        "Étape",
+        "Calcul",
+        "Montant"
+       ],
+       "lignes": [
+        [
+         "Sommes encaissées (TTC)",
+         "",
+         "42 000 €"
+        ],
+        [
+         "Chiffre d'affaires hors taxes",
+         "42 000 € ÷ 1,10",
+         "38 182 €"
+        ],
+        [
+         "TVA collectée sur les courses",
+         "42 000 € − 38 182 €",
+         "3 818 €"
+        ],
+        [
+         "TVA récupérable sur les dépenses",
+         "4 200 € ÷ 6 + 1 200 € ÷ 6",
+         "900 €"
+        ],
+        [
+         "TVA nette à reverser",
+         "3 818 € − 900 €",
+         "2 918 €"
+        ],
+        [
+         "Ce qui reste",
+         "42 000 € − 2 918 €",
+         "39 082 €"
+        ]
+       ]
+      }
+     }
+    },
+    "Ce calcul suppose des prix inchangés. Si vous fixez vous-même vos prix, avec une clientèle directe par exemple, vous pouvez aussi choisir de les relever : c'est une décision commerciale, à prendre en regardant vos concurrents. Dans tous les cas, refaites le calcul avec vos propres dépenses, et faites-le valider par un expert-comptable si vous avez un doute.",
+    "Le revenu net qui reste après la voiture et les cotisations se calcule avec notre [simulateur de coût de revient et de revenu net](../simulateurs/cout-revient-revenu-net-vtc.html)."
+   ]
+  },
+  {
+   "id": "recuperer",
+   "titre": "La TVA que vous pouvez récupérer : la voiture et le carburant",
+   "blocs": [
+    "En règle générale, la TVA des voitures conçues pour transporter des personnes ne se récupère pas, ni celle de leurs pièces détachées et accessoires. Le transport de personnes fait exception, et la doctrine fiscale vise expressément les VTC.",
+    {
+     "liste": [
+      "**La voiture.** Une entreprise de transport public de personnes peut déduire la TVA des véhicules qu'elle **affecte exclusivement** à cette activité. La doctrine applique cette règle aux taxis, aux VTC et aux véhicules à deux ou trois roues (BOFiP, BOI-TVA-DED-30-30-20, § 120 à 140). La déduction ne vaut que pour les véhicules réellement utilisés pour ce service.",
+      "**Le carburant.** Pour une voiture qui ouvre droit à déduction, la TVA du carburant se déduit selon le droit commun. Pour une voiture exclue du droit à déduction, la TVA du gazole, du superéthanol E85 et des essences (E5, E10) n'est déductible qu'à **80 %** (BOFiP, BOI-TVA-DED-30-30-40).",
+      "**En franchise**, rien de tout cela : aucune TVA ne se récupère, ni sur la voiture, ni sur le carburant."
+     ]
+    },
+    "Le mot qui compte est **exclusivement**. Une voiture qui sert aussi à vos trajets personnels n'est pas affectée exclusivement au transport de clients : la TVA de son achat n'est pas récupérable. Pour un achat ou une location de voiture, faites vérifier le montage avant de signer ; les formules d'achat et de location sont comparées dans notre guide [« Acheter, louer à la semaine, LLD ou LOA »](acheter-louer-loa-voiture-vtc.html)."
+   ]
+  },
+  {
+   "id": "fin-regime-simplifie",
+   "titre": "Fin du régime simplifié au 1er janvier 2027 : déclarer chaque trimestre",
+   "blocs": [
+    "Jusqu'en 2026, le **régime simplifié d'imposition** de la TVA prévoyait une déclaration annuelle (la CA12) à télétransmettre au plus tard le deuxième jour ouvré qui suit le 1er mai, et deux acomptes, en juillet (**55 %** de la TVA de l'année précédente) et en décembre (**40 %**). Aucun acompte n'était demandé quand la TVA de l'année précédente était inférieure à 1 000 €.",
+    "L'article 38 de la loi de finances pour 2025 **supprime ce régime au 1er janvier 2027**, a annoncé l'administration fiscale le 22 septembre 2026. Il est remplacé par le **régime réel normal**, avec la déclaration CA3 :",
+    {
+     "liste": [
+      "**Chaque trimestre**, si votre chiffre d'affaires (majoré des acquisitions taxables) ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours : c'est le cas de tout chauffeur VTC en micro-entreprise. Vous pouvez demander à déclarer chaque mois.",
+      "**Pas de démarche** : l'administration fait la bascule elle-même ; sans déclaration annuelle de référence, c'est le rythme trimestriel qui s'applique.",
+      "**Première déclaration** : au titre du premier trimestre 2027 pour une entreprise dont l'exercice suit l'année civile, ou de janvier 2027 si elle déclare chaque mois.",
+      "**Dernière CA12** : pour un exercice clos le 31 décembre 2026, au plus tard le **4 mai 2027**. Pour ces exercices, aucun acompte n'est dû en juillet ni en décembre 2027."
+     ]
+    },
+    {
+     "flux": {
+      "titre": "Ce que le chauffeur redevable déclare au service des impôts, avant et après le 1er janvier 2027",
+      "lecture": "Les acomptes de 55 % et de 40 % et la déclaration annuelle laissent la place à une déclaration CA3 par trimestre (ou par mois sur demande).",
+      "etats": [
+       {
+        "quand": "Régime simplifié, jusqu'à l'année 2026",
+        "liens": [
+         [
+          "Vous",
+          "Service des impôts",
+          "acompte de juillet (55 %) et de décembre (40 %)"
+         ],
+         [
+          "Vous",
+          "Service des impôts",
+          "déclaration annuelle CA12 au printemps, et solde"
+         ]
+        ]
+       },
+       {
+        "quand": "À partir du 1er janvier 2027",
+        "nouveau": true,
+        "liens": [
+         [
+          "Vous",
+          "Service des impôts",
+          "déclaration CA3 et paiement de la TVA nette, chaque trimestre"
+         ]
+        ]
+       }
+      ],
+      "alerte": "Un chauffeur en franchise n'est pas concerné : il ne dépose aucune déclaration de TVA. La réforme ne s'applique à lui que le jour où il devient redevable.",
+      "source": "impots.gouv.fr, actualité du 22 septembre 2026 ; impots.gouv.fr, espace professionnel, page TVA"
+     }
+    },
+    "Pour un chauffeur qui perd la franchise au 1er janvier 2027, comme Yanis, cela veut dire **quatre déclarations par an** dès sa première année de TVA. Les déclarations et les paiements se font en ligne, depuis l'espace professionnel du site impots.gouv.fr. Comptez les trois mois de TVA dans votre trésorerie : l'argent encaissé pendant le trimestre n'est pas entièrement à vous."
+   ]
+  },
+  {
+   "id": "option",
+   "titre": "Choisir de payer la TVA sans dépasser le seuil",
+   "blocs": [
+    "Un chauffeur en franchise peut aussi **opter** pour la TVA, sans attendre de dépasser le seuil. L'intérêt possible : récupérer la TVA d'un gros achat, une voiture par exemple, si elle est affectée exclusivement au transport de clients. La contrepartie : facturer 10 % de TVA sur toutes ses courses.",
+    {
+     "liste": [
+      "**Date d'effet** : le premier jour du mois où vous demandez l'option, auprès du service des impôts des entreprises.",
+      "**Durée** : l'année en cours et l'année suivante, puis l'option se renouvelle tacitement. Exemple de l'administration : une option déclarée le 4 juillet 2026 s'applique du 1er juillet 2026 au 31 décembre 2027.",
+      "**Statut** : l'option pour la TVA se prend en gardant le statut de micro-entrepreneur."
+     ]
+    },
+    "Ce choix se calcule : la TVA récupérée sur l'achat doit être comparée à la TVA reversée sur les courses pendant au moins deux ans. C'est un calcul à faire sur vos chiffres, avec un expert-comptable, et non une règle générale."
+   ]
+  },
+  {
+   "id": "liste",
+   "titre": "Avant le 1er janvier 2027 : cinq vérifications",
+   "blocs": [
+    {
+     "liste": [
+      "**Votre total de 2026** : s'il dépasse 37 500 € hors taxes, vous devez la TVA au 1er janvier 2027.",
+      "**Votre total en cours d'année** : surveillez-le chaque mois ; au-delà de 41 250 €, la TVA est due dès le jour du dépassement.",
+      "**Vos factures** : avec la franchise, la mention de l'article 293 B ; sans la franchise, la TVA à 10 % sur chaque course.",
+      "**Votre espace professionnel** sur impots.gouv.fr : c'est là que se feront vos déclarations trimestrielles et vos paiements.",
+      "**Vos justificatifs d'achats** : gardez les factures de carburant, d'entretien et de la voiture, qui portent la TVA que vous pourrez récupérer."
+     ]
+    },
+    "Les autres prélèvements qui changent en 2027 sont expliqués dans nos guides sur [le précompte des cotisations par les plateformes](precompte-cotisations-vtc-plateformes-2027.html) et sur [l'impôt sur le revenu en micro-entreprise](impot-revenu-chauffeur-vtc-versement-liberatoire.html). Pour les factures, voir aussi [« Facture électronique : un chauffeur VTC est-il concerné ? »](../questions/2026-11-29-facture-electronique-vtc-obligatoire.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un chauffeur VTC est en franchise de TVA tant que son chiffre d'affaires hors taxes ne dépasse pas 37 500 € l'année précédente et 41 250 € l'année en cours ; il ne facture pas de TVA et ne récupère pas celle de ses achats.",
+  "Au-delà de 37 500 € sur une année, la TVA est due au 1er janvier suivant ; au-delà de 41 250 € en cours d'année, dès le jour du dépassement. Les courses sont alors soumises à 10 %.",
+  "Perdre la franchise de TVA ne fait pas sortir de la micro-entreprise : ce sont deux seuils différents.",
+  "La TVA d'une voiture VTC n'est récupérable que si elle est affectée exclusivement au transport de personnes (BOFiP, BOI-TVA-DED-30-30-20, § 120 à 140).",
+  "Le régime simplifié de TVA est supprimé au 1er janvier 2027 : les nouveaux redevables déclarent leur TVA chaque trimestre (CA3), sans acomptes de juillet et de décembre ; la dernière CA12, pour 2026, est à déposer au plus tard le 4 mai 2027."
+ ],
+ "wiki": [],
+ "fiches": [
+  [
+   "B4.3",
+   "La franchise en base de TVA"
+  ],
+  [
+   "B4.4",
+   "Dépasser un seuil de TVA"
+  ],
+  [
+   "B4.5",
+   "La TVA d'une course et de la commission"
+  ],
+  [
+   "B2.1",
+   "Micro ou réel : quelles obligations ?"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "impots.gouv.fr, « Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 » (actualité publiée le 22 septembre 2026)",
+   "url": "https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "impots.gouv.fr, « Je suis micro-entrepreneur ou à la tête d'une micro-entreprise. Ai-je des obligations déclaratives en matière de TVA ? » (modifié le 14 octobre 2026)",
+   "url": "https://www.impots.gouv.fr/professionnel/questions/je-suis-micro-entrepreneur-ou-la-tete-dune-micro-entreprise-ai-je-des",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "impots.gouv.fr, espace professionnel, page « TVA » : seuils de la franchise, régimes, acomptes, CA12 (modifiée le 21 mai 2026)",
+   "url": "https://www.impots.gouv.fr/professionnel/tva",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, fiche F21746 « Franchise en base de TVA » (vérifiée le 1er janvier 2026), version anglaise",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746?lang=en",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-TVA-DED-30-30-20-20250723, véhicules de transport de personnes, § 1 et § 120 à 140 (transports publics particuliers de personnes : taxis et VTC)",
+   "url": "https://bofip.impots.gouv.fr/bofip/1192-PGP.html/identifiant%3DBOI-TVA-DED-30-30-20-20250723",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-TVA-DED-30-30-40-20210224, TVA sur les produits pétroliers (gazole, essences, E85)",
+   "url": "https://bofip.impots.gouv.fr/doctrine/pgp/1194-PGP",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-TVA-LIQ-30-20 (version du 26 août 2026) et BOI-TVA-LIQ-30-20-60 : taux réduit de 10 % des transports de voyageurs (article 279, b quater, du CGI)",
+   "url": "https://bofip.impots.gouv.fr/bofip/1496-PGP.html/identifiant%3DBOI-TVA-LIQ-30-20-20260826",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "DGFiP, « Livret fiscal du créateur d'entreprise », bénéfices industriels et commerciaux (octobre 2025) : régime simplifié, acomptes, option pour la TVA",
+   "url": "https://www.impots.gouv.fr/portail/node/12248",
+   "date": "consulté le 1er décembre 2026"
+  },
+  {
+   "nom": "LégiFiscal, « La réforme du régime simplifié de TVA », concordant avec l'actualité de la DGFiP",
+   "url": "https://www.legifiscal.fr/tva/declarations-tva/regime-simplifie/reforme-regime-simplifie-tva.html",
+   "date": "consulté le 1er décembre 2026"
+  }
+ ],
+ "verifie": "1er décembre 2026"
+}

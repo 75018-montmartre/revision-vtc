@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 1er décembre 2026, 10 h 40 · Article n° 17 (tâche tous les deux jours)
+
+- Titre : « TVA du chauffeur VTC : seuil de 37 500 €, dépassement et fin du régime simplifié en 2027 »
+- Page : https://revision-vtc.fr/dossiers/tva-chauffeur-vtc-franchise-2027.html (environ 2 430 mots, épreuve B, sans photo)
+- En bref : franchise en base tant que le chiffre d'affaires hors taxes ne dépasse pas 37 500 € l'année précédente et 41 250 € l'année en cours (seuils depuis le 1er janvier 2025) ; TVA due au 1er janvier suivant au-delà de 37 500 €, dès le jour du dépassement au-delà de 41 250 € ; courses à 10 % ; le chauffeur reste micro-entrepreneur. Le régime simplifié de TVA est supprimé au 1er janvier 2027 (article 38 de la loi de finances pour 2025) : CA3 trimestrielle, plus d'acomptes, dernière CA12 au 4 mai 2027. Exemple chiffré : 2 918 € de TVA nette sur 42 000 € encaissés à prix inchangés.
+- Nouveau : premier contenu du site sur la fin du régime simplifié de TVA et sur la TVA récupérable (voiture affectée exclusivement, BOI-TVA-DED-30-30-20 § 120 à 140 ; carburant, BOI-TVA-DED-30-30-40).
+- Infographies : 3 (chiffres clés des seuils et du taux, graphique en barres du calcul, schéma flux avant / après le 1er janvier 2027).
+- Relecture indépendante : 38 points contrôlés, aucun contredit sur le fond, calculs justes ; corrigés : « pour les courses suivantes » retiré, « la plupart des petites entreprises » et « tous les chauffeurs VTC indépendants » reformulés, « deux ou trois roues » (BOFiP), date de la fiche LégiFiscal retirée.
+- Sources lues ce jour : impots.gouv.fr (actualité du 22 septembre 2026, page TVA, FAQ micro-entrepreneur du 14 octobre 2026), F21746 (version anglaise, vérifiée le 1er janvier 2026), BOFiP DED-30-30-20, DED-30-30-40, LIQ-30-20 et LIQ-30-20-60, livret fiscal du créateur (BIC, octobre 2025), LégiFiscal. Non lus : Légifrance (article 293 B, 279 du CGI : client_error), BOI-TVA-DECLA-40-10-10.
+- Écarté : sujet « programme de l'examen VTC » (annexe I de l'arrêté du 6 avril 2017 illisible sur Légifrance) ; seuils du régime réel normal (sources divergentes) ; TVA de l'électricité et du GPL ; projet de loi de finances pour 2027 (aucune source officielle lue).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (article et index des guides), aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 1er décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Inscription à l'examen VTC : quelles pièces fournir ? »
