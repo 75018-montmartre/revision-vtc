@@ -6,6 +6,20 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 1er décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Inscription à l'examen VTC : quelles pièces fournir ? »
+- Page : https://revision-vtc.fr/questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html
+- Réponse courte : l'arrêté du 6 avril 2017 (article 4) fixe la liste : la demande d'inscription, la pièce d'identité en cours de validité (recto verso), un justificatif de domicile de moins de trois mois, le permis B (recto verso), une photo d'identité récente, la signature et le paiement des droits ; une autorisation de travail en plus pour un candidat hors Union européenne.
+- Nouveau (premier contenu du site sur le dossier d'inscription à l'examen) : les neuf pièces de l'article 4, tableau des exigences du règlement des CMA (décembre 2024) pièce par pièce (attestation de perte refusée, document périmé avec demande de renouvellement, hébergé, permis hors UE, stage post-permis), calcul des trois mois du justificatif, 5 jours ouvrés d'étude, garantie de 4 mois, rejet et nouveau dépôt, remboursement, rappel des trois interdictions de R3120-7, passerelle taxi.
+- Infographie : chiffres clés (3 mois, 5 jours ouvrés, 4 mois). Script du réel : `reseaux/reels/2026-12-01-inscription-examen-vtc-pieces-a-fournir.txt`.
+- Relecture indépendante : 51 points, 49 confirmés, aucun contredit, 2 dates de vigueur non relues ce jour (wiki seulement) ; corrigés : date de vigueur de l'article 4 retirée du texte, permis hors UE accepté sous conditions ajouté, conseil sur la date limite d'inscription, paiement par chèque possible et tarif propre à chaque CMA, titre exact du règlement, écrans du réel (« Attestation refusée », « Dossier étudié en 5 jours ouvrés »).
+- Sources lues ce jour : règlement de l'examen des CMA (version de décembre 2024, exament3p.fr), règlement CMA France de novembre 2021 (artisanat.fr, concordant), page de la CMA Nouvelle-Aquitaine (mise à jour du 26 novembre 2026), fiche F31027 (vérifiée le 12 août 2026). Non lus : arrêté du 6 avril 2017 et R3120-7 sur Légifrance (refus « client_error ») : texte du wiki (vérifié le 25 octobre 2026), concordant avec le règlement des CMA et la page de la CMA Nouvelle-Aquitaine.
+- Écarté : pièces exactes pour une réinscription à la seule épreuve pratique (non précisées par les sources) ; tarif de Service-public (« 200 € environ ») au profit du tarif publié par une CMA.
+- Correction technique : `outils/generer.py` coupait la liste « Autres questions » à 4 000 caractères au milieu d'un lien (HTML cassé dès la 32e question) ; la coupe se fait désormais entre deux éléments de liste.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil. Accueil : alerte axe « landmark-complementary-is-top-level » (déjà présente avant).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 30 novembre 2026, 9 h 20 · Question VTC du jour
 
 - Question : « Course VTC qui se passe mal : la plateforme est-elle responsable envers le client ? »

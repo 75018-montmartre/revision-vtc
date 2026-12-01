@@ -1,0 +1,38 @@
+RÉEL · Inscription à l'examen VTC : quelles pièces fournir ?
+Page : https://revision-vtc.fr/questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Carte d'identité perdue ? Attestation refusée
+  Voix : Vous avez perdu votre carte d'identité et vous voulez vous inscrire à l'examen VTC ? L'attestation de perte ne suffit pas.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : La liste est fixée par arrêté
+    Voix : Les pièces du dossier sont fixées par l'article 4 de l'arrêté du 6 avril 2017. On y trouve notamment la pièce d'identité, un justificatif de domicile, le permis B, une photo d'identité récente, la signature et le paiement des droits.
+  Plan 2
+    Écran : Pas d'attestation de perte
+    Voix : Le règlement des chambres de métiers demande une pièce d'identité en cours de validité. Les attestations de perte ou de vol ne sont pas acceptées à l'inscription.
+  Plan 3
+    Écran : Justificatif de moins de 3 mois
+    Voix : Le justificatif de domicile doit avoir moins de trois mois au moment de l'inscription. Pour une inscription le 1er décembre 2026, une quittance de loyer du 20 août 2026 est trop ancienne.
+  Plan 4
+    Écran : Permis hors période probatoire
+    Voix : Le permis B doit être en bon état, non déchiré, non scotché, et sa période probatoire doit être arrivée à terme.
+  Plan 5
+    Écran : Dossier étudié en 5 jours ouvrés
+    Voix : La chambre de métiers dispose de cinq jours ouvrés pour étudier les pièces. Une pièce non conforme, et le dossier est rejeté.
+
+CHUTE
+  Écran : Vérifiez chaque pièce avant de déposer
+  Voix : À retenir : une pièce d'identité valide, un justificatif de moins de trois mois, un permis hors période probatoire. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Examen VTC : la liste des pièces du dossier d'inscription, fixée par l'arrêté du 6 avril 2017, et les exigences des chambres de métiers qui font rejeter un dossier. Le calcul des trois mois du justificatif de domicile et les délais après le dépôt :
+  https://revision-vtc.fr/questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html
+  #examenvtc #chauffeurvtc #vtc #devenirvtc #inscriptionexamen #cartevtc #formationvtc
+
+SOURCES
+  - Arrêté du 6 avril 2017, article 4 (Légifrance) : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034379046/
+  - CMA France, règlement de l'examen taxi, VTC et VMDTR (décembre 2024) : https://www.exament3p.fr/media/pdf/cma_reglement_examen_taxi.pdf
+  - CMA Nouvelle-Aquitaine, Examen Taxi et VTC (mise à jour du 26 novembre 2026) : https://cma-nouvelleaquitaine.fr/ressources/examen-taxi-et-vtc
+  - Service-public.fr, Devenir chauffeur de VTC (F31027) : https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr

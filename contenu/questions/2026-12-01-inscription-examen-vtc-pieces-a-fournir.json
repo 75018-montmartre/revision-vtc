@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-01",
+ "slug": "inscription-examen-vtc-pieces-a-fournir",
+ "domaine": "X",
+ "question": "Inscription à l'examen VTC : quelles pièces fournir ?",
+ "reponse_courte": "L'arrêté du 6 avril 2017 (article 4) fixe la liste : la demande d'inscription, la pièce d'identité en cours de validité (recto verso), un justificatif de domicile de moins de trois mois, le permis B (recto verso), une photo d'identité récente, la signature et le paiement des droits ; une autorisation de travail en plus pour un candidat hors Union européenne.",
+ "sections": [
+  {
+   "titre": "La liste officielle : l'article 4 de l'arrêté du 6 avril 2017",
+   "texte": [
+    "Le dossier d'inscription à l'examen de conducteur de VTC est fixé par l'article 4 de l'arrêté du 6 avril 2017. Il comporte :",
+    "1. une **demande d'inscription** présentée par le candidat, qui comprend la date de la session souhaitée ;",
+    "2. une photocopie recto verso de la **carte nationale d'identité ou du passeport** en cours de validité ;",
+    "3. pour les étrangers ressortissants d'un État non membre de l'Union européenne, l'**autorisation de travail** mentionnée au 2° de l'article L5221-2 du Code du travail ;",
+    "4. un **justificatif de domicile de moins de trois mois** ;",
+    "5. une photocopie recto verso du **permis de conduire de la catégorie B** ;",
+    "6. une **photographie d'identité récente** ;",
+    "7. la **signature** du candidat ;",
+    "8. le **paiement des droits d'examen** ;",
+    "9. pour un candidat qui passe par la passerelle entre les examens de taxi et de VTC, une **attestation de réussite à l'épreuve d'admissibilité**.",
+    "L'inscription se fait en ligne, sur le site de la chambre de métiers et de l'artisanat (CMA) de votre région, comme l'indique Service-public.fr. Les « photocopies » du texte sont donc, en pratique, des documents numérisés : la CMA Nouvelle-Aquitaine demande par exemple un « scan recto-verso » de la pièce d'identité et du permis."
+   ]
+  },
+  {
+   "titre": "Ce que les chambres de métiers vérifient, pièce par pièce",
+   "texte": [
+    "Le règlement de l'examen des CMA (version de décembre 2024) précise chaque pièce. Le tableau reprend ses exigences.",
+    {
+     "tableau": {
+      "legende": "Les exigences du règlement de l'examen des CMA (version de décembre 2024) pour chaque pièce",
+      "colonnes": [
+       "Pièce",
+       "Ce qui est demandé",
+       "À savoir"
+      ],
+      "lignes": [
+       [
+        "Pièce d'identité",
+        "Carte nationale d'identité ou passeport, recto verso, en couleur, en cours de validité au moment de l'inscription",
+        "Les attestations de perte ou de vol ne sont pas acceptées. Un document périmé délivré par une autorité française peut être accepté s'il est accompagné d'une demande de renouvellement nominative"
+       ],
+       [
+        "Justificatif de domicile",
+        "De moins de trois mois au moment de l'inscription",
+        "Candidat hébergé : copie recto verso de la pièce d'identité de l'hébergeur, lettre de l'hébergeur datée et signée, justificatif de moins de trois mois au nom de l'hébergeur"
+       ],
+       [
+        "Permis de conduire",
+        "Photocopie recto verso du permis B de l'Union européenne ou de l'Espace économique européen, dont la période probatoire est arrivée à terme",
+        "En bon état, non déchiré, non abîmé, non scotché, signature visible. Un permis délivré hors Union européenne ou Espace économique européen depuis au moins trois ans est accepté pour une inscription dans l'année qui suit l'installation de la résidence normale en France. Période probatoire réduite par un stage après le permis : fournir l'attestation de l'auto-école. Le permis international ne peut être accepté isolément"
+       ],
+       [
+        "Photo d'identité",
+        "Récente, nette, sans pliure ni trace, en couleur, aux normes officielles françaises",
+        "La photo est exigée par l'article 4 de l'arrêté ; le règlement en précise la qualité"
+       ],
+       [
+        "Signature",
+        "À l'encre noire ou bleue, sur une feuille à fond blanc",
+        "Exigée par l'article 4 de l'arrêté (« la signature du candidat »)"
+       ],
+       [
+        "Candidat hors Union européenne",
+        "Titre de séjour ou récépissé autorisant l'exercice d'une activité professionnelle, ou autorisation de travail (article L5221-2 du Code du travail)",
+        "Document délivré par une autorité française"
+       ]
+      ]
+     }
+    },
+    "**Erreur fréquente** : s'inscrire avec l'attestation de perte de sa carte d'identité. Elle ne suffit pas pour le dossier d'inscription. Le règlement ne l'accepte que le jour des épreuves écrites, et seulement accompagnée d'un autre document officiel délivré par l'État français qui porte votre photo."
+   ]
+  },
+  {
+   "titre": "Le justificatif de domicile : faire le calcul des trois mois",
+   "texte": [
+    "Le délai de 3 mois se compte à la date de l'inscription, pas à la date de l'examen. Pour une inscription déposée le 1er décembre 2026, la limite est le 1er septembre 2026 :",
+    "1. une facture d'électricité datée du 15 septembre 2026 a moins de trois mois : elle convient ;",
+    "2. une quittance de loyer datée du 20 août 2026 a plus de trois mois : le dossier sera rejeté.",
+    "Le règlement ajoute que les dossiers doivent être valides à la date limite d'inscription pour être intégrés à la session d'examen : si vous déposez votre dossier longtemps avant cette date limite, prenez un justificatif récent. Si votre dossier est rejeté et que vous le déposez de nouveau plus tard, vérifiez de nouveau la date de vos justificatifs."
+   ]
+  },
+  {
+   "titre": "Après le dépôt : 5 jours ouvrés d'étude, 4 mois garantis",
+   "texte": [
+    {
+     "chiffres": {
+      "titre": "Le dossier d'inscription en trois délais",
+      "lecture": "Un justificatif de moins de trois mois, une réponse de la CMA sous cinq jours ouvrés, puis quatre mois au plus pour passer l'examen et avoir le résultat de la pratique.",
+      "items": [
+       {
+        "valeur": "3 mois",
+        "texte": "âge maximum du justificatif de domicile au moment de l'inscription"
+       },
+       {
+        "valeur": "5 jours ouvrés",
+        "texte": "délai de la CMA pour étudier les pièces après le dépôt"
+       },
+       {
+        "valeur": "4 mois",
+        "texte": "délai garanti, depuis le dépôt d'un dossier validé, pour passer les épreuves et obtenir le résultat de l'épreuve pratique"
+       }
+      ],
+      "source": "Règlement de l'examen des CMA (décembre 2024) et arrêté du 6 avril 2017, article 4"
+     }
+    },
+    "À compter du dépôt, la CMA dispose de 5 jours ouvrés pour étudier les pièces. Si une pièce n'est pas conforme, elle rejette le dossier ; un nouveau dépôt ouvre un nouveau délai de 5 jours ouvrés.",
+    "Une fois le dossier validé, la CMA garantit la possibilité de se présenter aux épreuves et d'obtenir les résultats de l'épreuve d'admission dans un délai de 4 mois à partir de la date du dépôt. Après un rejet, ce délai de 4 mois court à partir de la nouvelle date de dépôt.",
+    "Les droits d'examen se paient en ligne par carte ; la CMA Nouvelle-Aquitaine accepte aussi le chèque, avec un traitement plus long. Le tarif est fixé par chaque CMA : en Nouvelle-Aquitaine, l'examen complet coûte 241 € pour un dossier payé en 2026 et 246 € pour un dossier payé en 2027. Le règlement prévoit qu'une demande d'annulation et de remboursement est possible avant la validation du dossier par la CMA ; une fois le dossier validé, aucun remboursement ne peut être accordé, sauf cas de force majeure. Le [budget complet pour devenir chauffeur VTC](../dossiers/cout-pour-devenir-chauffeur-vtc.html) détaille les autres frais."
+   ]
+  },
+  {
+   "titre": "Avant de constituer le dossier : qui peut s'inscrire",
+   "texte": [
+    "Un dossier complet ne suffit pas. L'article R3120-7 du Code des transports interdit l'inscription au candidat dont le délai probatoire du permis n'est pas expiré, à celui qui a fait l'objet d'un retrait définitif de sa carte professionnelle dans les dix ans, et à celui qui a été exclu pour fraude à l'un de ces examens dans les cinq ans. La page de la CMA Nouvelle-Aquitaine, mise à jour le 26 novembre 2026, reprend ces trois cas.",
+    "Pour le permis, voir [peut-on devenir chauffeur VTC avec un permis probatoire ?](../questions/2026-10-29-vtc-permis-probatoire.html). Pour un ancien chauffeur, voir [retrait définitif de la carte VTC : peut-on repasser l'examen ?](../questions/2026-11-24-retrait-carte-vtc-repasser-examen.html).",
+    "Un candidat déjà admissible à l'examen de taxi depuis moins de trois ans passe par la passerelle : il joint la preuve de son admissibilité (le règlement des CMA demande le relevé des notes de l'admissibilité de moins de trois ans à partir de la publication des résultats). L'article [taxi ou VTC : quelles différences](../dossiers/taxi-ou-vtc-differences.html) explique ce parcours."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Le dossier d'inscription à l'examen VTC comprend la demande d'inscription, la pièce d'identité, un justificatif de domicile de moins de trois mois, le permis B, une photo d'identité récente, la signature et le paiement des droits (arrêté du 6 avril 2017, article 4).",
+  "Les CMA refusent les attestations de perte ou de vol à l'inscription et demandent un permis B dont la période probatoire est arrivée à terme, en bon état.",
+  "La CMA étudie le dossier en 5 jours ouvrés ; un dossier validé garantit de passer les épreuves et d'avoir le résultat de l'épreuve pratique dans les 4 mois suivant le dépôt."
+ ],
+ "wiki": [
+  "arrete-6-avril-2017-examen",
+  "r3120-7",
+  "r3120-6"
+ ],
+ "fiches": [
+  [
+   "A2.4",
+   "L'examen, seule porte d'entrée"
+  ],
+  [
+   "A2.5",
+   "Titre de séjour et droit d'exercer"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Arrêté du 6 avril 2017 relatif aux programmes et à l'évaluation des épreuves des examens d'accès aux professions de conducteur de taxi et de VTC, article 4 (en vigueur depuis le 10 août 2018 selon la copie de Légifrance du wiki ; texte recopié dans le wiki du site, vérifié le 25 octobre 2026 ; page Légifrance non lisible automatiquement le 1er décembre 2026, liste concordante avec le règlement des CMA lu ce jour)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034379046/",
+   "date": "25 octobre 2026"
+  },
+  {
+   "nom": "CMA France, « Règlement de l'examen d'accès aux professions de chauffeur de taxi/VTC/VMDTR » (version de décembre 2024), articles II, III et IV",
+   "url": "https://www.exament3p.fr/media/pdf/cma_reglement_examen_taxi.pdf",
+   "date": "1er décembre 2026"
+  },
+  {
+   "nom": "CMA Nouvelle-Aquitaine, « Examen Taxi et VTC » (mise à jour du 26 novembre 2026 : pièces, tarifs 2026 et 2027, remboursement)",
+   "url": "https://cma-nouvelleaquitaine.fr/ressources/examen-taxi-et-vtc",
+   "date": "1er décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, fiche F31027 « Devenir chauffeur de VTC » (vérifiée le 12 août 2026) : inscription sur le site de la CMA de votre région",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+   "date": "1er décembre 2026"
+  },
+  {
+   "nom": "Code des transports, article R3120-7 (en vigueur depuis le 25 février 2021 ; texte du wiki du site, concordant avec la page de la CMA Nouvelle-Aquitaine lue ce jour)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043177694",
+   "date": "25 octobre 2026"
+  }
+ ],
+ "verifie": "1er décembre 2026"
+}

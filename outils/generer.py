@@ -1371,7 +1371,14 @@ def questions(qs, w):
         wiki = "".join(f'<li><a href="../wiki/{s}.html">{ty(arts[s]["num"] if not arts[s].get("arrete") else "Arrêté")} · {ty(arts[s]["titre"])}</a></li>' for s in q.get("wiki", []))
         livre = "".join(f"<li><b>Fiche {ty(c)}</b> · {ty(t)}</li>" for c, t in q.get("fiches", []))
         src = "".join(f'<li><a href="{html.escape(x["url"])}">{ty(x["nom"])}</a>' + (f", {ty(x['date'])}" if x.get("date") else "") + "</li>" for x in q["sources"])
-        autres = "".join(f'<li><a href="{x["date"]}-{x["slug"]}.html">{ty(x["question"])}</a></li>' for x in qs if x is not q)[:4000]
+        autres = ""   # au plus 4 000 caractères, coupés entre deux éléments de liste (une coupe au caractère cassait le HTML)
+        for x in qs:
+            li = f'<li><a href="{x["date"]}-{x["slug"]}.html">{ty(x["question"])}</a></li>'
+            if x is q:
+                continue
+            if len(autres) + len(li) > 4000:
+                break
+            autres += li
         corps = f'''    <nav class="fil" aria-label="Fil d'Ariane"><ol><li><a href="index.html">FAQ VTC</a></li></ol></nav>
     <p class="surtitre">Question VTC n° {q["numero"]}</p>
     <h1>{ty(q["question"])}</h1>
