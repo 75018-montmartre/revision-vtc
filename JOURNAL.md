@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 2 décembre 2026, 8 h 55 · Question VTC du jour
+
+- Question : « Paiement en espèces en VTC : quel montant maximum ? »
+- Page : https://revision-vtc.fr/questions/2026-12-02-paiement-especes-vtc-plafond.html
+- Réponse courte : 1 000 € : une course de plus de 1 000 € ne peut pas être payée en espèces quand le client a son domicile fiscal en France ou paie pour son activité professionnelle (article D112-3 du Code monétaire et financier). Le plafond passe à 10 000 € ou 15 000 € pour un client domicilié à l'étranger qui paie une dépense personnelle.
+- Nouveau (premier contenu du site sur les espèces, fiche F4.6) : critères de L112-6 et montants de D112-3 (1 000 €, 3 000 € en monnaie électronique, 10 000 € ou 15 000 € selon L561-2), domicile fiscal et non nationalité, client étranger en voyage professionnel, exception du client sans compte de dépôt (III), amende de 5 % au plus et solidarité (L112-7), exemple chiffré d'une mise à disposition à 1 200 € (60 €), refus des espèces (R642-3, 150 €, exceptions), loyer de la voiture de location non payable en espèces même sous 1 000 € (II ter de L112-6).
+- Infographie : chiffres clés (1 000 €, 10 000 €, 5 %, 150 €). Script du réel : `reseaux/reels/2026-12-02-paiement-especes-vtc-plafond.txt`.
+- Relecture indépendante : 40 points, 39 confirmés, 1 contredit corrigé (« ce plafond s'applique à toutes ses courses ») ; ajouts : exception du III de L112-6 (client sans compte de dépôt), liste des refus permis présentée comme non exhaustive, réserve du III pour la location.
+- Sources lues ce jour : Légifrance, sections L112-6 à L112-8 (version du 18 novembre 2026) et D112-3 à R112-5 (version du 13 novembre 2026), L112-7, R642-3 du Code pénal ; fiche F10999 (vérifiée le 26 juin 2026), fiche F22929 (vérifiée le 4 août 2023), page « Moyens de paiement obligatoires » du ministère de l'Économie. Non lus : L112-5 et L112-5-1 (Légifrance client_error), page Banque de France (lue tronquée).
+- Écarté : obligation pour le VTC d'accepter la carte bancaire (seule la fiche F22929 de 2023 l'affirme, aucun texte lu) ; pièce d'identité au-delà de 1 000 € (une seule source) ; paiement fractionné d'une dette de plus de 1 000 € (aucune source).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 2 décembre 2026, 8 h 12 · Veille du wiki (tâche du mercredi)
 
 - **PROBLÈME : 76 textes sur 78 confirmés identiques à Légifrance au 2 décembre 2026 ; 2 non confirmés** (Légifrance a refusé les pages, client_error répétés, même en seconde passe espacée). Date « vérifié » laissée au 25 octobre 2026.

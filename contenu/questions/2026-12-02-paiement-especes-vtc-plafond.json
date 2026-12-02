@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-02",
+ "slug": "paiement-especes-vtc-plafond",
+ "question": "Paiement en espèces en VTC : quel montant maximum ?",
+ "reponse_courte": "1 000 € : une course de plus de 1 000 € ne peut pas être payée en espèces quand le client a son domicile fiscal en France ou paie pour son activité professionnelle (article D112-3 du Code monétaire et financier). Le plafond passe à 10 000 € ou 15 000 € pour un client domicilié à l'étranger qui paie une dépense personnelle.",
+ "sections": [
+  {
+   "titre": "La règle : 1 000 € pour un client domicilié en France",
+   "texte": [
+    "L'article L112-6 du Code monétaire et financier interdit de payer en espèces une dette supérieure à un montant fixé par décret. Ce montant tient compte du lieu du domicile fiscal de celui qui paie, de la finalité professionnelle ou non de l'opération et de la personne qui reçoit le paiement.",
+    "L'article D112-3 du même code fixe ce montant à 1 000 € pour les paiements en espèces, et à 3 000 € pour les paiements en monnaie électronique, quand le client a son domicile fiscal en France ou agit pour les besoins d'une activité professionnelle. C'est le cas d'un particulier qui habite en France, mais aussi d'une entreprise ou d'un client en déplacement professionnel, même s'il vient de l'étranger.",
+    "Le chauffeur VTC est un professionnel : ce plafond s'applique à ses courses dès que le client a son domicile fiscal en France ou paie pour son activité professionnelle. Service-public.fr (fiche « Paiement en espèces », vérifiée le 26 juin 2026) le résume ainsi : le paiement en espèces d'un particulier à un professionnel ou entre professionnels est limité à 1 000 €.",
+    "Une exception figure au III de l'article L112-6 : ces plafonds ne s'appliquent pas aux paiements faits par des personnes incapables de s'obliger par chèque ou par un autre moyen de paiement, ni par celles qui n'ont pas de compte de dépôt.",
+    {"chiffres": {
+      "items": [
+       {"valeur": "1 000 €", "texte": "au plus en espèces : client domicilié en France ou qui paie pour son activité professionnelle"},
+       {"valeur": "10 000 €", "texte": "ou 15 000 € selon le professionnel : client domicilié à l'étranger, dépense personnelle"},
+       {"valeur": "5 %", "texte": "des sommes payées en violation : amende au plus"},
+       {"valeur": "150 €", "texte": "d'amende encourue pour un refus injustifié des espèces"}
+      ],
+      "source": "Code monétaire et financier, articles L112-6, L112-7 et D112-3 ; Code pénal, article R642-3 ; service-public.fr, fiche F10999, vérifiée le 26 juin 2026"
+     }}
+   ]
+  },
+  {
+   "titre": "Le touriste domicilié à l'étranger : 10 000 € ou 15 000 €",
+   "texte": [
+    "Le plafond est plus élevé quand le client justifie qu'il n'a pas son domicile fiscal en France et qu'il n'agit pas pour les besoins d'une activité professionnelle. C'est le cas d'un touriste qui paie une course pour ses vacances.",
+    "L'article D112-3 prévoit alors deux montants : 10 000 € quand le professionnel payé n'est pas une personne mentionnée à l'article L561-2 du Code monétaire et financier (la liste des professionnels soumis aux obligations de lutte contre le blanchiment), et 15 000 € quand il en fait partie. Dans les deux cas, une course de quelques centaines d'euros reste très en dessous.",
+    "Attention aux deux conditions : c'est le domicile fiscal qui compte, pas la nationalité, et le texte demande au client de justifier qu'il n'est pas domicilié en France. Un client étranger qui voyage pour son travail reste au plafond de 1 000 €, car il agit pour les besoins d'une activité professionnelle."
+   ]
+  },
+  {
+   "titre": "Payer au-delà du plafond : une amende pour le client et pour le chauffeur",
+   "texte": [
+    "L'article L112-7 du Code monétaire et financier prévoit une amende dont le montant peut atteindre 5 % des sommes payées en violation de l'article L112-6. Le client qui paie et le professionnel qui encaisse sont solidairement responsables de cette amende.",
+    "Service-public.fr le traduit ainsi : le client paie la moitié de l'amende, l'autre moitié est payée par le professionnel. Encaisser en espèces une course trop chère n'est donc pas un risque pour le seul client.",
+    "**Exemple** : une entreprise réserve une mise à disposition d'une journée facturée 1 200 € pour un client qui habite en France. La dette dépasse 1 000 € : elle ne peut pas être payée en espèces. Si elle l'est quand même, l'amende peut atteindre 5 % de 1 200 €, soit 60 €, dont le chauffeur et l'entreprise répondent solidairement. Pour la même journée réservée par un touriste domicilié aux États-Unis, pour ses vacances, le paiement de 1 200 € en espèces est possible s'il justifie de son domicile fiscal à l'étranger, puisqu'il reste sous 10 000 €."
+   ]
+  },
+  {
+   "titre": "Sous le plafond, le chauffeur peut-il refuser les espèces ?",
+   "texte": [
+    "En principe, non. L'article R642-3 du Code pénal punit de l'amende prévue pour les contraventions de la 2e classe le fait de refuser des pièces ou des billets qui ont cours légal en France. Service-public.fr et le ministère de l'Économie indiquent que le professionnel qui refuse un paiement en espèces s'expose à une amende de 150 €.",
+    "Service-public.fr cite notamment ces cas où le refus est permis : les devises étrangères, les billets ou pièces en mauvais état, la fausse monnaie, un paiement de plus de 50 pièces, et le client qui ne fait pas l'appoint quand le vendeur ne peut pas rendre la monnaie.",
+    "La fiche d'Entreprendre.Service-Public.fr sur les paiements qu'un professionnel peut refuser (vérifiée le 4 août 2023) le dit aussi pour le métier : le chauffeur de taxi ou le VTC a l'obligation d'accepter les paiements en espèces. L'erreur fréquente : afficher « carte uniquement » dans sa voiture et refuser par principe tout billet. Hors des exceptions prévues, ce refus est sanctionné."
+   ]
+  },
+  {
+   "titre": "Et votre location de voiture ? Pas en espèces",
+   "texte": [
+    "Le plafond de 1 000 € ne vaut pas pour tout. Le II ter de l'article L112-6 prévoit que, nonobstant le plafond, le paiement des opérations afférentes à la location de véhicules automobiles ne peut pas être effectué en espèces.",
+    "Pour un chauffeur VTC qui loue sa voiture à la semaine ou au mois, cela veut dire que le loyer se paie par un autre moyen que les espèces, même s'il est inférieur à 1 000 €, sauf exception du III de l'article (personne sans compte de dépôt, par exemple). Sur les formules de location et leur coût, lisez le guide [« Voiture VTC : acheter, louer à la semaine, LLD ou LOA ? »](../dossiers/acheter-louer-loa-voiture-vtc.html).",
+    "Sur les factures, lisez aussi [« Facture électronique : un chauffeur VTC est-il concerné, et à partir de quand ? »](../questions/2026-11-29-facture-electronique-vtc-obligatoire.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Une course de plus de 1 000 € ne peut pas être payée en espèces quand le client a son domicile fiscal en France ou paie pour les besoins d'une activité professionnelle (article D112-3 du Code monétaire et financier).",
+  "Un client qui justifie d'un domicile fiscal à l'étranger et paie une dépense personnelle peut payer en espèces jusqu'à 10 000 €, ou 15 000 € si le professionnel est soumis aux obligations de lutte contre le blanchiment.",
+  "Payer au-delà du plafond expose le client et le chauffeur à une amende pouvant atteindre 5 % des sommes payées ; sous le plafond, refuser des espèces sans motif prévu expose à une amende de 150 €."
+ ],
+ "wiki": [],
+ "fiches": [["F4.6", "Les espèces : plafonds"], ["F4.5", "Moyens de paiement et terminal"], ["F4.2", "Les mentions obligatoires d'une facture"]],
+ "sources": [
+  {"nom": "Code monétaire et financier, article L112-6 (Légifrance, section « Interdiction du paiement en espèces de certaines créances », en vigueur depuis le 15 juin 2025, modifié par la loi n° 2025-532 du 13 juin 2025)", "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006169848/", "date": "2 décembre 2026"},
+  {"nom": "Code monétaire et financier, article L112-7 (Légifrance, en vigueur depuis le 1er novembre 2017)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033461943", "date": "2 décembre 2026"},
+  {"nom": "Code monétaire et financier, article D112-3 (Légifrance, en vigueur depuis le 1er octobre 2018, décret n° 2018-284 du 18 avril 2018)", "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000019265478/", "date": "2 décembre 2026"},
+  {"nom": "Code pénal, article R642-3 (Légifrance, en vigueur depuis le 21 juin 2010)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022375969", "date": "2 décembre 2026"},
+  {"nom": "Service-public.fr, « Paiement en espèces », fiche F10999, vérifiée le 26 juin 2026", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999", "date": "2 décembre 2026"},
+  {"nom": "Entreprendre.Service-Public.fr, « Quel paiement un professionnel peut-il refuser (espèce, chèque, carte bancaire) ? », fiche F22929, vérifiée le 4 août 2023", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22929", "date": "2 décembre 2026"},
+  {"nom": "Ministère de l'Économie, « Moyens de paiement obligatoires » (Bercy Infos Entreprises)", "url": "https://www.economie.gouv.fr/entreprises/moyens-paiement-obligatoires", "date": "2 décembre 2026"}
+ ],
+ "verifie": "2 décembre 2026"
+}
