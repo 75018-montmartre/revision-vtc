@@ -636,7 +636,7 @@
    "source": "Code des transports",
    "theme": "exploitant",
    "titre": "Les frais d'inscription au registre",
-   "en_clair": "Les frais d'inscription sont fixés par arrêté, dans la limite de 250 € par exploitant.",
+   "en_clair": "Registre VTC : les frais d'inscription de l'exploitant sont fixés par arrêté, dans la limite de 250 € par exploitant. L'arrêté est pris conjointement par les ministres chargés du budget et des transports.",
    "concretement": "Le montant exact en vigueur est celui fixé par l'arrêté ; le décret ne fixe qu'un plafond.",
    "fiches": [
     [
@@ -1818,7 +1818,7 @@
    "source": "Code des transports",
    "theme": "sanctions",
    "titre": "Les sanctions liées à la carte professionnelle",
-   "en_clair": "Carte non apposée : 1re classe. Carte non présentée immédiatement : 2e classe. Carte non présentée dans les cinq jours après y avoir été invité : 4e classe. Exercer sans carte valide, ou faire travailler un conducteur sans carte valable : 5e classe. Faire réaliser des courses sans carte est par ailleurs un délit (L3124-12).",
+   "en_clair": "Carte professionnelle (carte VTC) non apposée, non présentée au contrôle ou absente : contravention de la 1re à la 5e classe selon le manquement. Carte non apposée : 1re classe. Carte non présentée immédiatement : 2e classe. Carte non présentée dans les cinq jours après y avoir été invité : 4e classe. Exercer sans carte valide, ou faire travailler un conducteur sans carte valable : 5e classe. Faire réaliser des courses sans carte est par ailleurs un délit (L3124-12).",
    "concretement": "Carte laissée dans la boîte à gants : contravention de 1re classe.",
    "fiches": [
     [
@@ -2061,7 +2061,7 @@
    "source": "Arrêté du 11 août 2017 relatif à la formation continue des conducteurs de taxi et des conducteurs de voiture de transport avec chauffeur et à la mobilité des conducteurs de taxi",
    "theme": "conducteur",
    "titre": "La formation continue",
-   "en_clair": "Il fixe le stage de formation continue : 14 heures en présentiel, fractionnables en quatre périodes sur deux mois au plus, dans un centre agréé, en sessions propres aux VTC, avec trois modules obligatoires (droit du T3P, réglementation VTC, sécurité routière) et un module au choix (anglais, gestion et développement commercial, ou prévention et secours civiques).",
+   "en_clair": "Formation continue VTC : un stage de 14 heures en présentiel dans un centre agréé, avec trois modules obligatoires et un module au choix. Les 14 heures peuvent être fractionnées en quatre périodes de trois heures trente, sur deux mois au plus ; chaque session est organisée spécifiquement pour des conducteurs de VTC (ou de taxi). Modules obligatoires : droit du T3P, réglementation VTC, sécurité routière ; module au choix : anglais, gestion et développement commercial, ou prévention et secours civiques.",
    "concretement": "À la fin du stage, le centre remet une attestation à joindre au renouvellement de la carte.",
    "fiches": [
     [
