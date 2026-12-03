@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 3 décembre 2026, 10 h 35 · Article n° 18 (tâche tous les deux jours)
+
+- Titre : « Permis à points du chauffeur VTC : retrait de points, récupération, stage et invalidation »
+- Page : https://revision-vtc.fr/dossiers/permis-a-points-chauffeur-vtc.html (environ 2 600 mots, épreuve C, sans photo)
+- En bref : 12 points (6 au départ en probatoire) ; 1 à 6 points retirés en général selon l'infraction (9 pour stupéfiants avec alcool), retirés quand l'infraction est établie (paiement de l'amende) ; récupération automatique en 6 mois (un point), 2 ans ou 3 ans sans nouvelle infraction ; stage : jusqu'à 4 points, un par an, avec au moins 1 point ; à zéro, lettre 48SI, remise du permis dans les 10 jours, 6 mois (1 an si invalidation dans les 5 ans) avant de redemander un permis ; un délit qui retire 6 points, inscrit au bulletin n° 2, interdit d'exercer (R3120-8).
+- Nouveau : premier guide du site sur le permis à points (barème, amendes forfaitaires par classe, délais de récupération, stage, invalidation étape par étape, lien avec la carte VTC par R3120-6 et R3120-8).
+- Infographies : 4 (chiffres clés 12 / 6 / 4 points ; barres des points retirés ; barres des délais de récupération ; flux des étapes après la lettre 48SI).
+- Relecture indépendante : 65 points contrôlés, aucun calcul faux ; corrigés : « 1 à 6 points » nuancé (9 pour stupéfiants avec alcool), « excès de 20 km/h et plus » limité à moins de 50 km/h, condition des 2 ans, conditions des 10 ans, lettres 48N et 48SI, inscription à l'examen non attribuée à l'ANTS, non-remboursement limité au contrôle médical et aux examens, exemple daté précisé, R3120-7 ajouté ; retiré : le téléphone « à l'arrêt dans un bouchon » (non vérifié ce jour).
+- Sources lues ce jour : Service-public F31551, F1685, F37180, F1704, F18509, F17970, F31027 ; justice.fr (barème). Non lus sur Légifrance ce jour : R3120-6, R3120-7, R3120-8 (textes du wiki confirmés par la veille du 2 décembre 2026), L223-1 et L223-2 du Code de la route (version en vigueur non lue).
+- Écarté : plafond de 8 points en cas d'infractions simultanées (texte en vigueur non lu) ; montant de l'amende pour stage probatoire non suivi (F1685 et F37180 divergent) ; sort exact de la carte VTC après une invalidation (aucun texte lu ne le précise, renvoi à la préfecture). Premier sujet abandonné : protection sociale du chauffeur VTC micro-entrepreneur (indemnités journalières et trimestres de retraite propres au micro-entrepreneur introuvables dans une source officielle lisible).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (article et index des guides), aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 3 décembre 2026, 8 h 55 · Question VTC du jour
 
 - Question : « Accident en VTC : le client blessé est-il indemnisé ? »
