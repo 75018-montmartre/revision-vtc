@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-03",
+ "slug": "accident-vtc-client-blesse-indemnisation",
+ "question": "Accident en VTC : le client blessé est-il indemnisé ?",
+ "reponse_courte": "Oui. Le client, passager, est indemnisé de ses blessures sans que sa propre faute puisse lui être opposée, sauf faute inexcusable qui a été la cause exclusive de l'accident (article 3 de la loi du 5 juillet 1985, dite loi Badinter). Le chauffeur, lui, est conducteur : sa faute peut limiter ou exclure l'indemnisation de ses propres dommages (article 4).",
+ "sections": [
+  {
+   "titre": "La règle : le passager est indemnisé de ses blessures",
+   "texte": [
+    "La loi n° 85-677 du 5 juillet 1985, dite loi Badinter, s'applique aux victimes d'un accident de la circulation dans lequel est impliqué un véhicule terrestre à moteur (article 1er), « même lorsqu'elles sont transportées en vertu d'un contrat ». Une voiture de transport avec chauffeur est un véhicule terrestre à moteur, et le client qui a réservé sa course est transporté en vertu d'un contrat. Le client à bord est une victime qui n'est pas conductrice.",
+    "Pour ces victimes, l'article 3 pose la règle : « Les victimes, hormis les conducteurs de véhicules terrestres à moteur » sont indemnisées des dommages résultant des atteintes à leur personne, « sans que puisse leur être opposée leur propre faute à l'exception de leur faute inexcusable si elle a été la cause exclusive de l'accident ». Les deux conditions sont cumulatives : une faute inexcusable, et qui soit la seule cause de l'accident.",
+    "L'article 2 ajoute que les victimes, « y compris les conducteurs », ne peuvent se voir opposer la force majeure ou le fait d'un tiers par le conducteur ou le gardien du véhicule impliqué. Le chauffeur et son assureur ne peuvent donc pas opposer au client que l'accident vient d'un autre automobiliste.",
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "16 ans",
+        "texte": "en dessous de cet âge, la victime non conductrice est indemnisée dans tous les cas"
+       },
+       {
+        "valeur": "70 ans",
+        "texte": "au-dessus de cet âge, même règle"
+       },
+       {
+        "valeur": "80 %",
+        "texte": "taux d'incapacité ou d'invalidité reconnu qui ouvre la même protection"
+       },
+       {
+        "valeur": "8 mois",
+        "texte": "délai maximum, à compter de l'accident, pour l'offre d'indemnité de l'assureur"
+       }
+      ],
+      "source": "Loi n° 85-677 du 5 juillet 1985, articles 3 et 12 (Légifrance)"
+     }
+    }
+   ]
+  },
+  {
+   "titre": "Moins de 16 ans, plus de 70 ans, 80 % d'incapacité : indemnisés dans tous les cas",
+   "texte": [
+    "Le deuxième alinéa de l'article 3 protège davantage trois catégories de victimes non conductrices. Celles qui ont moins de 16 ans ou plus de 70 ans, et celles qui sont titulaires, au moment de l'accident, d'un titre leur reconnaissant un taux d'incapacité permanente ou d'invalidité au moins égal à 80 %, sont « dans tous les cas » indemnisées des atteintes à leur personne. Même une faute inexcusable ne peut alors leur être opposée.",
+    "Une seule limite vaut pour toutes les victimes non conductrices : elles ne sont pas indemnisées par l'auteur de l'accident de leurs blessures lorsqu'elles ont « volontairement recherché le dommage » qu'elles ont subi (troisième alinéa de l'article 3)."
+   ]
+  },
+  {
+   "titre": "Quatre situations, ce que dit la loi",
+   "texte": [
+    "Le tableau applique les articles 3, 4 et 5 de la loi. Il ne dit rien du montant : celui-ci dépend des préjudices de chaque victime.",
+    {
+     "tableau": {
+      "legende": "Accident d'une VTC : qui est indemnisé, selon la loi du 5 juillet 1985",
+      "colonnes": [
+       "Victime",
+       "Ce que prévoit la loi",
+       "Article"
+      ],
+      "lignes": [
+       [
+        "Client de 35 ans blessé",
+        "Indemnisé de ses blessures ; ne peuvent lui être opposés que sa faute inexcusable, cause exclusive de l'accident, ou le fait d'avoir volontairement recherché le dommage",
+        "Article 3, premier alinéa"
+       ],
+       [
+        "Client de 72 ans ou enfant de 12 ans blessé",
+        "Indemnisé de ses blessures dans tous les cas, sauf s'il a volontairement recherché le dommage",
+        "Article 3, deuxième et troisième alinéas"
+       ],
+       [
+        "Bagages ou téléphone du client abîmés",
+        "Dommages aux biens : la faute de la victime peut limiter ou exclure leur indemnisation (les fournitures et appareils délivrés sur prescription médicale sont indemnisés selon les règles des blessures)",
+        "Article 5"
+       ],
+       [
+        "Chauffeur VTC blessé",
+        "Il est conducteur : sa faute peut limiter ou exclure l'indemnisation de ses propres dommages",
+        "Article 4"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titre": "Et le chauffeur VTC blessé ?",
+   "texte": [
+    "Le chauffeur n'a pas la protection de son client. L'article 4 prévoit que la faute commise par le conducteur du véhicule terrestre à moteur « a pour effet de limiter ou d'exclure l'indemnisation des dommages qu'il a subis ».",
+    "**Erreur fréquente** : croire que l'assurance de responsabilité civile de la voiture couvre aussi les blessures du chauffeur. Le site officiel justice.fr et service-public.fr l'indiquent : la responsabilité civile ne couvre pas les blessures du conducteur lui-même s'il est responsable. Pour cela, il faut une garantie dommages corporels du conducteur, qui est facultative. Le chauffeur non responsable est indemnisé par l'assureur du responsable.",
+    "Les assurances obligatoires du chauffeur VTC sont détaillées dans le guide [Assurance VTC : quelles assurances sont obligatoires pour un chauffeur ?](../dossiers/assurance-vtc-obligations-chauffeur.html)."
+   ]
+  },
+  {
+   "titre": "L'offre d'indemnité : 8 mois au plus",
+   "texte": [
+    "L'article 12 de la loi oblige l'assureur qui garantit la responsabilité civile du fait d'un véhicule terrestre à moteur à présenter à la victime d'une atteinte à sa personne une offre d'indemnité dans un délai maximum de 8 mois à compter de l'accident.",
+    "Justice.fr et service-public.fr précisent qu'une offre d'indemnisation doit être formulée dans un délai de 3 mois à compter de la demande. Si le préjudice ne peut pas encore être entièrement évalué ou si la responsabilité n'est pas établie, l'offre arrive au plus tard 8 mois après l'accident. Le délai le plus favorable à la victime s'applique.",
+    "Autre règle utile quand un client monte avec un enfant : [siège auto en VTC, est-il obligatoire ?](2026-11-04-siege-auto-vtc-obligatoire.html). Et si la course elle-même est mal exécutée, voir [la responsabilité de la plateforme envers le client](2026-11-30-plateforme-vtc-responsable-client-course.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un client blessé dans un accident de la circulation est indemnisé de ses blessures sans que sa faute lui soit opposée, sauf faute inexcusable qui a été la cause exclusive de l'accident (article 3 de la loi du 5 juillet 1985).",
+  "Une victime non conductrice de moins de 16 ans, de plus de 70 ans ou titulaire d'un taux d'incapacité d'au moins 80 % est indemnisée de ses blessures dans tous les cas, sauf si elle a volontairement recherché le dommage.",
+  "Le chauffeur VTC est conducteur : sa faute peut limiter ou exclure l'indemnisation de ses propres dommages (article 4), et la responsabilité civile ne couvre pas ses blessures s'il est responsable."
+ ],
+ "wiki": [
+  "l3120-4",
+  "r3120-4"
+ ],
+ "fiches": [
+  [
+   "A4.4",
+   "Accident avec un client à bord"
+  ],
+  [
+   "A4.2",
+   "Les deux assurances du chauffeur"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Loi n° 85-677 du 5 juillet 1985 tendant à l'amélioration de la situation des victimes d'accidents de la circulation, articles 1 à 6 (en vigueur depuis le 1er janvier 1986), Légifrance",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000693454",
+   "date": "3 décembre 2026"
+  },
+  {
+   "nom": "Loi n° 85-677 du 5 juillet 1985, article 3, Légifrance",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006839422",
+   "date": "3 décembre 2026"
+  },
+  {
+   "nom": "Loi n° 85-677 du 5 juillet 1985, article 12 (offre d'indemnité dans les 8 mois), Légifrance",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006839463",
+   "date": "3 décembre 2026"
+  },
+  {
+   "nom": "Justice.fr (ministère de la Justice), Accident de la route : indemnisation des victimes de dommages corporels (mise à jour du 30 avril 2025)",
+   "url": "https://www.justice.fr/fiche/accident-route-indemnisation-victimes-dommages-corporels",
+   "date": "3 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, fiche F2677 « Accident de la route : indemnisation des victimes de dommages corporels »",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2677",
+   "date": "3 décembre 2026"
+  }
+ ],
+ "verifie": "3 décembre 2026"
+}

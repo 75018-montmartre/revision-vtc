@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 3 décembre 2026, 8 h 55 · Question VTC du jour
+
+- Question : « Accident en VTC : le client blessé est-il indemnisé ? »
+- Page : https://revision-vtc.fr/questions/2026-12-03-accident-vtc-client-blesse-indemnisation.html
+- Réponse courte : oui. Le client, passager, est indemnisé de ses blessures sans que sa propre faute puisse lui être opposée, sauf faute inexcusable qui a été la cause exclusive de l'accident (article 3 de la loi du 5 juillet 1985, dite loi Badinter). Le chauffeur, conducteur, peut voir sa faute limiter ou exclure l'indemnisation de ses propres dommages (article 4).
+- Nouveau (premier contenu du site sur la loi Badinter, fiche A4.4) : articles 1 à 5 et 12 de la loi n° 85-677, protection renforcée des moins de 16 ans, plus de 70 ans et titulaires d'un taux d'incapacité d'au moins 80 %, dommage volontairement recherché, force majeure et fait d'un tiers inopposables (article 2), tableau de quatre situations (client, enfant ou personne âgée, bagages, chauffeur), responsabilité civile qui ne couvre pas les blessures du conducteur responsable, offre de l'assureur (8 mois au plus, 3 mois à compter de la demande).
+- Infographie : chiffres clés (16 ans, 70 ans, 80 %, 8 mois). Script du réel : `reseaux/reels/2026-12-03-accident-vtc-client-blesse-indemnisation.txt`.
+- Relecture indépendante : 40 points confirmés, 0 non trouvé, 0 contredit ; corrigés : condition des 3 mois reformulée comme justice.fr et service-public.fr (les mots « responsabilité non contestée, dommage entièrement quantifié » venaient de L211-9 du Code des assurances, non lu par la rédaction), transport « en vertu d'un contrat » (article 1er), dommage volontairement recherché ajouté au tableau, appareils sur prescription médicale (article 5), « au moins 80 % » dans le réel.
+- Sources lues ce jour : Légifrance, loi n° 85-677 (texte consolidé, articles 1 à 6 en vigueur depuis le 1er janvier 1986), pages des articles 1, 3 et 12 ; justice.fr (mise à jour du 30 avril 2025) ; service-public.fr F2677. Non lus par la rédaction : article 6 seul et L211-9 du Code des assurances (client_error ; L211-9 lu par le relecteur).
+- Écarté : exemples de faute inexcusable (jurisprudence, non publiée) ; délai de déclaration de 5 jours ouvrés (destinataire non précisé par les sources pour un passager).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 2 décembre 2026, 8 h 55 · Question VTC du jour
 
 - Question : « Paiement en espèces en VTC : quel montant maximum ? »
