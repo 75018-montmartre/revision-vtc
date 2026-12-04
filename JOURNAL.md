@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 4 décembre 2026, 9 h 25 · Question VTC du jour
+
+- Question : « Déclaration de sinistre en VTC : quel délai pour prévenir l'assureur ? »
+- Page : https://revision-vtc.fr/questions/2026-12-04-declaration-sinistre-vtc-delai-assureur.html
+- Réponse courte : dès que vous en avez connaissance, et au plus tard dans le délai fixé par votre contrat, qui ne peut pas être inférieur à 5 jours ouvrés, ni à 2 jours ouvrés en cas de vol (article L113-2 du Code des assurances). En cas de retard, l'assureur ne peut opposer la déchéance que si le contrat la prévoit et s'il prouve que le retard lui a causé un préjudice.
+- Nouveau (premier contenu du site sur la déclaration de sinistre, fiche A4.5) : 4° de L113-2 et prolongation d'un commun accord, définition du jour ouvré par service-public.fr, point de départ du délai en cas de vol, tableau de quatre situations (constat papier, e-constat, constat non signé, vol), trois conditions de la déchéance (clause, préjudice prouvé par l'assureur, pas de cas fortuit ni de force majeure).
+- Infographie : chiffres clés (5 jours ouvrés, 2 jours ouvrés). Script du réel : `reseaux/reels/2026-12-04-declaration-sinistre-vtc-delai-assureur.txt`.
+- Relecture indépendante : 48 points, 47 confirmés, 0 non trouvé, 1 contredit corrigé (titre de la fiche F34300) ; corrigés aussi : exclusion des assurances sur la vie (1°, 3° et 4°), « cas fortuit » ajouté à la force majeure (À retenir, réel), ligne e-constat harmonisée.
+- Sources lues ce jour : Légifrance, article L113-2 du Code des assurances (en vigueur depuis le 1er avril 2018) et chapitre III (version en vigueur au 3 décembre 2026) ; service-public.fr F34300 (vérifiée le 14 septembre 2026), F2684 (26 novembre 2025), F2683 (22 avril 2025) ; justice.fr (26 novembre 2025).
+- Écarté : délai d'indemnisation d'un véhicule volé non retrouvé (« en général 30 jours » ou « 1 mois » selon les fiches) ; L113-11 (clauses nulles), non nécessaire à la réponse ; calcul d'une date limite précise (jours fériés et jour de départ non fixés par les sources). Sujet abandonné avant rédaction : calculatrice à l'examen VTC (absente des règlements des CMA lus).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 3 décembre 2026, 10 h 35 · Article n° 18 (tâche tous les deux jours)
 
 - Titre : « Permis à points du chauffeur VTC : retrait de points, récupération, stage et invalidation »

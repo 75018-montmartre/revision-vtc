@@ -1,0 +1,40 @@
+RÉEL · Déclaration de sinistre en VTC : quel délai pour prévenir l'assureur ?
+Page : https://revision-vtc.fr/questions/2026-12-04-declaration-sinistre-vtc-delai-assureur.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Accident ou vol : combien de jours pour déclarer ?
+  Voix : Accident ou vol de votre VTC : combien de temps pour prévenir l'assureur ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Le délai est dans votre contrat
+    Voix : Le délai est fixé par votre contrat. Mais la loi lui impose un minimum : article L113-2 du Code des assurances.
+  Plan 2
+    Écran : 5 jours ouvrés au minimum
+    Voix : Pour un sinistre, ce délai ne peut pas être inférieur à 5 jours ouvrés.
+  Plan 3
+    Écran : Vol : 2 jours ouvrés
+    Voix : En cas de vol, le minimum tombe à 2 jours ouvrés. Et il faut porter plainte rapidement.
+  Plan 4
+    Écran : Constat non signé ? Déclarez quand même
+    Voix : L'autre conducteur refuse de signer le constat ? Vous devez quand même informer votre assureur.
+  Plan 5
+    Écran : En retard : pas de refus automatique
+    Voix : En retard, l'assureur ne peut vous opposer la déchéance que si le contrat la prévoit et s'il prouve un préjudice. Jamais si le retard est dû à un cas fortuit ou à la force majeure.
+
+CHUTE
+  Écran : Prévenez dès que vous savez
+  Voix : Prévenez votre assureur dès que vous avez connaissance du sinistre. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Accident ou vol : votre contrat fixe le délai pour prévenir l'assureur, mais la loi impose au moins 5 jours ouvrés, et 2 jours ouvrés en cas de vol. Une déclaration tardive ne fait perdre la garantie que sous conditions. Les règles et les sources :
+  https://revision-vtc.fr/questions/2026-12-04-declaration-sinistre-vtc-delai-assureur.html
+  #examenvtc #chauffeurvtc #vtc #assurance #sinistre #accident #T3P
+
+SOURCES
+  - Code des assurances, article L113-2 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302/2026-02-11
+  - Code des assurances, articles L113-1 à L113-17 (Légifrance) : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006157200
+  - Service-public.fr, « Que faire en cas de vol d'un véhicule ? » : https://www.service-public.gouv.fr/particuliers/vosdroits/F34300/22?idFicheParent=N367
+  - Service-public.fr, « Vol de véhicule : démarches à effectuer auprès de l'assurance » : https://www.service-public.gouv.fr/particuliers/vosdroits/F2684
+  - Service-public.fr, « Assurance auto : remplir le "constat amiable" après un accident » : https://www.service-public.gouv.fr/particuliers/vosdroits/F2683
+  - Justice.fr, « Vol de véhicule : démarches à effectuer auprès de l'assurance » : https://www.justice.fr/fiche/vol-vehicule-demarches-effectuer-aupres-lassurance

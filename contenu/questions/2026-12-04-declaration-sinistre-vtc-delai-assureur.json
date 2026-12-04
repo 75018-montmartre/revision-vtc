@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-04",
+ "slug": "declaration-sinistre-vtc-delai-assureur",
+ "question": "Déclaration de sinistre en VTC : quel délai pour prévenir l'assureur ?",
+ "reponse_courte": "Dès que vous en avez connaissance, et au plus tard dans le délai fixé par votre contrat, qui ne peut pas être inférieur à 5 jours ouvrés, ni à 2 jours ouvrés en cas de vol (article L113-2 du Code des assurances). En cas de retard, l'assureur ne peut vous opposer la déchéance que si le contrat la prévoit et s'il prouve que le retard lui a causé un préjudice.",
+ "sections": [
+  {
+   "titre": "La règle : 5 jours ouvrés au minimum, 2 en cas de vol",
+   "texte": [
+    "L'article L113-2 du Code des assurances fixe les obligations de l'assuré. Son 4° l'oblige à « donner avis à l'assureur, dès qu'il en a eu connaissance et au plus tard dans le délai fixé par le contrat, de tout sinistre de nature à entraîner la garantie de l'assureur ».",
+    "Le même 4° encadre ce délai contractuel : il « ne peut être inférieur à cinq jours ouvrés », et ce délai minimal « est ramené à deux jours ouvrés en cas de vol ». Votre contrat peut donc vous laisser plus de temps, jamais moins. Le texte ajoute que ces délais « peuvent être prolongés d'un commun accord entre les parties contractantes ».",
+    {
+     "chiffres": {
+      "titre": "Prévenir l'assureur : les deux délais minimaux",
+      "lecture": "Votre contrat fixe le délai ; la loi lui interdit de descendre sous ces deux minimums.",
+      "items": [
+       {
+        "valeur": "5 jours ouvrés",
+        "texte": "délai minimal pour déclarer un sinistre (accident, dégâts)"
+       },
+       {
+        "valeur": "2 jours ouvrés",
+        "texte": "délai minimal en cas de vol"
+       }
+      ],
+      "source": "Code des assurances, article L113-2, 4° (Légifrance, version en vigueur depuis le 1er avril 2018)"
+     }
+    },
+    "Cette version de l'article est en vigueur depuis le 1er avril 2018 (ordonnance n° 2017-1433 du 4 octobre 2017). Le dernier alinéa de l'article écarte le 4° (comme le 1° et le 3°) pour les seules assurances sur la vie. L'assurance de votre voiture et votre responsabilité civile professionnelle ne sont pas des assurances sur la vie."
+   ]
+  },
+  {
+   "titre": "Jours ouvrés : ce que cela veut dire",
+   "texte": [
+    "Le délai se compte en jours ouvrés, pas en jours de calendrier. Service-public.fr définit le jour ouvré comme un « jour effectivement travaillé dans une entreprise ou une administration », et précise : « On en compte 5 par semaine. »",
+    "Pour un vol, service-public.fr précise que le délai court « depuis les faits ou depuis le moment où vous en avez eu connaissance ». Une voiture volée pendant la nuit et dont vous découvrez la disparition le matin : le délai part de cette découverte.",
+    "Ces délais sont des minimums imposés au contrat. Le délai qui s'applique à vous est celui écrit dans vos conditions générales ou particulières : si vous avez plusieurs contrats, lisez le délai de chacun."
+   ]
+  },
+  {
+   "titre": "Accident, constat, vol : ce qu'il faut faire, cas par cas",
+   "texte": [
+    "Le tableau reprend les délais de l'article L113-2 et les démarches indiquées par service-public.fr.",
+    {
+     "tableau": {
+      "legende": "Prévenir son assureur après un sinistre : délais minimaux et démarches",
+      "colonnes": [
+       "Situation",
+       "Délai minimal pour prévenir l'assureur",
+       "Démarche à faire"
+      ],
+      "lignes": [
+       [
+        "Accident avec un autre véhicule, constat papier",
+        "5 jours ouvrés (ou le délai plus long du contrat)",
+        "Envoyer ou remettre le constat à votre assureur, par mail, par courrier ou en mains propres"
+       ],
+       [
+        "Accident avec un autre véhicule, e-constat",
+        "5 jours ouvrés (ou le délai plus long du contrat)",
+        "Après signature, le constat est envoyé par voie électronique aux assureurs des deux conducteurs"
+       ],
+       [
+        "L'autre conducteur refuse de signer le constat",
+        "5 jours ouvrés (ou le délai plus long du contrat)",
+        "Informer quand même votre assureur"
+       ],
+       [
+        "Vol de la voiture",
+        "2 jours ouvrés (ou le délai plus long du contrat)",
+        "Porter plainte rapidement auprès de la police ou de la gendarmerie, et prévenir l'assureur"
+       ]
+      ]
+     }
+    },
+    "**Erreur fréquente** : attendre que l'autre conducteur signe le constat, ou attendre de savoir qui est responsable, avant de prévenir son assureur. Service-public.fr est clair : « Vous devez informer votre assureur même si l'autre conducteur a refusé de signer le constat. »"
+   ]
+  },
+  {
+   "titre": "Déclaration en retard : l'assureur peut-il refuser de payer ?",
+   "texte": [
+    "Pas automatiquement. L'avant-dernier alinéa de l'article L113-2 encadre la déchéance, c'est-à-dire la perte de la garantie pour ce sinistre. Trois conditions doivent être réunies pour qu'elle vous soit opposée :",
+    "1. **le contrat la prévoit** : la déchéance pour déclaration tardive n'existe que « lorsqu'elle est prévue par une clause du contrat » ;",
+    "2. **l'assureur prouve un préjudice** : elle ne peut être opposée à l'assuré « que si l'assureur établit que le retard dans la déclaration lui a causé un préjudice ». C'est à l'assureur de le démontrer, pas à vous de prouver le contraire ;",
+    "3. **le retard n'est pas dû à un cas fortuit ou à la force majeure** : dans ce cas, la déchéance ne peut jamais être opposée.",
+    "Service-public.fr le résume pour le vol : l'assurance « peut refuser de vous indemniser si elle prouve que ce retard lui a porté préjudice ». Déclarer dans le délai évite cette discussion."
+   ]
+  },
+  {
+   "titre": "Pour un chauffeur VTC : un délai dans chaque contrat",
+   "texte": [
+    "Les assurances obligatoires du chauffeur VTC sont présentées dans le guide [Assurance VTC : quelles assurances sont obligatoires pour un chauffeur ?](../dossiers/assurance-vtc-obligations-chauffeur.html). Chaque contrat fixe son propre délai de déclaration, qui ne peut pas être inférieur aux minimums de la loi.",
+    "Si un client a été blessé pendant la course, ses droits à indemnisation sont expliqués dans la question [Accident en VTC : le client blessé est-il indemnisé ?](2026-12-03-accident-vtc-client-blesse-indemnisation.html). Si la course elle-même s'est mal passée, voir [la responsabilité de la plateforme envers le client](2026-11-30-plateforme-vtc-responsable-client-course.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un sinistre se déclare à l'assureur dès qu'on en a connaissance, au plus tard dans le délai du contrat, qui ne peut pas être inférieur à 5 jours ouvrés (article L113-2 du Code des assurances).",
+  "En cas de vol, ce délai minimal est de 2 jours ouvrés, et il faut aussi porter plainte rapidement.",
+  "Une déclaration tardive ne fait perdre la garantie que si le contrat le prévoit et si l'assureur prouve que le retard lui a causé un préjudice, jamais si le retard est dû à un cas fortuit ou à la force majeure."
+ ],
+ "wiki": [
+  "l3120-4",
+  "r3120-4"
+ ],
+ "fiches": [
+  [
+   "A4.5",
+   "Déclarer un sinistre à temps"
+  ],
+  [
+   "A4.2",
+   "Les deux assurances du chauffeur"
+  ],
+  [
+   "A4.4",
+   "Accident avec un client à bord"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des assurances, article L113-2 (en vigueur depuis le 1er avril 2018, modifié par l'ordonnance n° 2017-1433 du 4 octobre 2017), Légifrance",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731302/2026-02-11",
+   "date": "4 décembre 2026"
+  },
+  {
+   "nom": "Code des assurances, chapitre III « Obligations de l'assureur et de l'assuré » (articles L113-1 à L113-17, version en vigueur au 3 décembre 2026), Légifrance",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006157200",
+   "date": "4 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Que faire en cas de vol d'un véhicule ? » (vérifié le 14 septembre 2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34300/22?idFicheParent=N367",
+   "date": "4 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Vol de véhicule : démarches à effectuer auprès de l'assurance » (vérifié le 26 novembre 2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2684",
+   "date": "4 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Assurance auto : remplir le \"constat amiable\" après un accident » (vérifié le 22 avril 2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
+   "date": "4 décembre 2026"
+  },
+  {
+   "nom": "Justice.fr (ministère de la Justice), « Vol de véhicule : démarches à effectuer auprès de l'assurance » (mise à jour du 26 novembre 2025)",
+   "url": "https://www.justice.fr/fiche/vol-vehicule-demarches-effectuer-aupres-lassurance",
+   "date": "4 décembre 2026"
+  }
+ ],
+ "verifie": "4 décembre 2026"
+}
