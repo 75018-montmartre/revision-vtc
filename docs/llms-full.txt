@@ -1620,6 +1620,120 @@ Dans le livre Machine à Réussite · Examen VTC 2027 : fiche A5.4 (Avertissemen
 
 ## Guides VTC
 
+### Régime réel du chauffeur VTC : quand quitter la micro-entreprise, frais déductibles et calcul
+
+Page : https://revision-vtc.fr/dossiers/regime-reel-chauffeur-vtc-micro-entreprise.html
+Publié le 5 décembre 2026, chiffres vérifiés le 5 décembre 2026.
+
+En micro-entreprise, l'impôt est calculé sur la moitié du chiffre d'affaires, quelles que soient vos dépenses. Au régime réel, sur vos vraies charges. Quand on y passe, comment le choisir, ce qu'on déduit, et le calcul pour savoir lequel vous avantage.
+En micro-entreprise, un chauffeur VTC est imposé sur son chiffre d'affaires moins un abattement forfaitaire de 50 %. Au régime réel, il est imposé sur son chiffre d'affaires moins ses charges réelles justifiées. Le réel fait baisser le bénéfice imposable seulement si les charges déductibles dépassent la moitié du chiffre d'affaires : pour 50 000 € de chiffre d'affaires et 32 000 € de charges, le bénéfice imposable passe de 25 000 € à 18 000 € dans notre calcul.
+On passe au réel de deux façons : automatiquement, au 1er janvier qui suit deux années civiles de suite au-dessus de 83 600 € de chiffre d'affaires hors taxes (seuil des prestations de services pour 2026 à 2028), ou par option, au plus tard dans le délai de la déclaration des résultats de l'année précédente, au printemps. L'option vaut un an et se renouvelle seule. Le réel entraîne la sortie du régime micro-social, une comptabilité et une déclaration n° 2031 chaque année.
+50 000 € de chiffre d'affaires, deux bénéfices imposables : l'exemple de Samir
+Samir est chauffeur VTC en micro-entreprise. En 2026, il encaisse 50 000 € de chiffre d'affaires hors taxes. Sa voiture, son carburant, son assurance, son entretien, son téléphone, sa CFE et ses autres charges déductibles atteignent 32 000 € sur l'année.
+En micro-entreprise, l'administration ne regarde pas ces 32 000 € de dépenses. Elle retire un abattement forfaitaire de 50 % du chiffre d'affaires : Samir est imposé sur 25 000 €, même si, en réalité, ses recettes ne dépassent ses charges que de 18 000 €.
+Au régime réel, c'est l'inverse : on part du chiffre d'affaires et on retire les vraies dépenses, justifiées par des factures. Le bénéfice imposable de Samir serait de 18 000 €, soit 7 000 € de moins.
+Mais le réel demande une vraie comptabilité et change aussi le calcul des cotisations sociales.
+Micro-entreprise ou régime réel : forfait d'un côté, frais réels de l'autre
+50 % l'abattement forfaitaire du micro-BIC pour une prestation de services comme une course VTC
+83 600 € de chiffre d'affaires hors taxes par an : le seuil du micro pour les prestations de services, de 2026 à 2028
+286 000 € au-delà, le régime réel normal remplace le réel simplifié pour les prestations de services
+L'activité de VTC est artisanale (ou commerciale au-delà de 10 salariés), selon Bpifrance Création : ses revenus sont des bénéfices industriels et commerciaux (BIC), ceux d'une activité commerciale, industrielle ou artisanale. Un chauffeur VTC en entreprise individuelle est imposé de l'une de deux façons.
+Le micro-BIC (celui de la micro-entreprise) : vous déclarez votre chiffre d'affaires, l'administration retire 50 % (au minimum 305 €), et le reste s'ajoute à vos autres revenus. Les charges réelles ne sont pas déduites : l'abattement est censé les couvrir.
+Le régime réel : vous déclarez votre chiffre d'affaires et vos charges réelles. Le bénéfice imposable est la différence. Pour les prestations de services, c'est le réel simplifié quand le chiffre d'affaires hors taxes est compris entre 83 600 € et 286 000 €, le réel normal au-delà de 286 000 €.
+Le micro est possible tant que le chiffre d'affaires hors taxes ne dépasse pas 83 600 € par an pour les prestations de services, seuil fixé pour 2026, 2027 et 2028 (il était de 77 700 € de 2023 à 2025). Le régime réel, lui, est ouvert à tout le monde, quel que soit le chiffre d'affaires.
+Changer de régime fiscal ne change pas de statut : selon impots.gouv.fr, la sortie du micro « est sans incidence sur le statut juridique » choisi. Vous restez entrepreneur individuel, sans créer de société. Les sociétés (EURL, SASU) sont présentées dans notre guide des statuts.
+Passer au réel sans l'avoir choisi : deux années de suite au-dessus de 83 600 €
+Dépasser le seuil une seule année ne fait pas sortir de la micro-entreprise. Il faut le dépasser deux années civiles consécutives. Le passage au régime réel a lieu le 1er janvier de l'année qui suit la deuxième année de dépassement.
+L'exemple donné par Service-Public, pour une activité de vente (la règle des deux années est la même pour les services) : une micro-entreprise créée le 8 mai 2025 qui dépasse le seuil en 2025 et en 2026 sort du régime micro à partir du 1er janvier 2027. La première année, le seuil est calculé au prorata du nombre de jours d'activité.
+Ce passage est automatique et touche trois choses à la fois :
+l'impôt : vous passez au régime réel d'imposition des bénéfices ;
+les cotisations sociales : vous ne pouvez plus bénéficier du régime micro-social, vous passez au régime social de l'entrepreneur individuel ;
+la comptabilité : vous ne pouvez plus tenir une comptabilité aussi simplifiée, des obligations comptables s'ajoutent.
+Détails du seuil, année par année : notre question sur le plafond de la micro-entreprise VTC.
+Choisir le réel : l'option, sa date limite et sa durée
+Un micro-entrepreneur peut aussi choisir le régime réel, même sous le seuil.
+Quand opter : au plus tard dans le délai de dépôt de la déclaration des résultats de l'année précédente (BOFiP, règle applicable aux options exercées depuis le 1er janvier 2022). Pour être au réel en 2027, l'option se fait donc au plus tard à la date limite de la déclaration des revenus de 2026, au printemps 2027 (mai-juin).
+À la création : l'option se prend au moment de la déclaration de revenus faite au titre de la première année d'activité.
+Combien de temps : l'option vaut un an et se reconduit automatiquement chaque année.
+Revenir au micro : il faut renoncer à l'option, dans le délai de dépôt de la déclaration des résultats de l'année précédente, auprès de votre service des impôts des entreprises (SIE).
+Opter pour le réel fiscal fait aussi perdre le régime micro-social : le régime micro-social cesse notamment quand le régime micro-fiscal ne s'applique plus « du fait du dépassement des seuils ou d'option pour un régime réel d'imposition » (fiche d'impots.gouv.fr « Les régimes réservés aux petites entreprises », mars 2026). Les deux vont ensemble.
+Le calcul : le réel fait baisser l'impôt quand les charges dépassent la moitié du chiffre d'affaires
+Le repère est simple. En micro-BIC, vos charges sont comptées forfaitairement pour la moitié de votre chiffre d'affaires. Le réel fait donc baisser votre bénéfice imposable seulement si vos charges déductibles dépassent 50 % de votre chiffre d'affaires.
+Notre calcul, pour 50 000 € de chiffre d'affaires hors taxes, avec trois niveaux de charges (hypothèse : le montant indiqué regroupe toutes les charges déductibles de l'année, justifiées par des pièces) :
+Bénéfice imposable pour 50 000 € de chiffre d'affaires, en micro et au réel (notre calcul)
+Avec 32 000 € de charges, le réel donne un bénéfice imposable de 18 000 €, contre 25 000 € en micro ; avec 15 000 € de charges, c'est le micro qui est le plus bas.
+15 000 € 25 000 € 35 000 € +10 000 € au réel
+25 000 € 25 000 € 25 000 € aucun
+32 000 € 25 000 € 18 000 € −7 000 € au réel
+Avec une voiture déjà payée, l'abattement de 50 % dépasse souvent les dépenses. Avec une voiture louée ou financée, un gros kilométrage et une assurance chère, les charges peuvent dépasser la moitié du chiffre d'affaires.
+Ce bénéfice imposable s'ajoute aux autres revenus du foyer et suit le barème de l'impôt : l'économie réelle dépend donc de votre taux d'imposition. Les règles du micro (barème ou versement libératoire) sont détaillées dans notre guide de l'impôt sur le revenu du chauffeur VTC.
+Si les charges dépassent le chiffre d'affaires, le régime réel fait apparaître un déficit. Celui d'une activité exercée à titre professionnel est imputable sur le revenu global (BOFiP, BOI-BIC-DEF-10).
+Ce que vous pouvez déduire au réel, et ce que vous ne pouvez pas
+Une charge est déductible si elle remplit ces conditions, rappelées par impots.gouv.fr et Service-Public :
+elle est engagée dans l'intérêt direct de l'activité et relève d'une gestion normale (ni excessive, ni fictive) ;
+elle est justifiée par une pièce, en particulier une facture ;
+elle est comptabilisée dans l'exercice qu'elle concerne ;
+elle n'est pas la contrepartie d'une immobilisation (un bien durable, comme la voiture achetée), qui s'amortit au lieu de se déduire en une fois.
+Cela recouvre par exemple l'entretien et les réparations, les frais généraux et certaines taxes, dont la CFE (notre question sur la CFE). Le petit matériel, le matériel de bureau et les logiciels d'une valeur unitaire d'au plus 500 € hors taxes peuvent être déduits tout de suite.
+Ne sont pas déductibles :
+l'impôt sur le revenu ;
+la rémunération que vous vous versez : en entreprise individuelle, ce que vous prélevez pour vivre n'est pas une charge ;
+les dépenses personnelles (habitation, impôts personnels, déplacements sans lien avec l'activité).
+Une dépense mixte, comme un abonnement téléphonique, n'est déductible que pour sa part professionnelle.
+La voiture : amortie, pas déduite d'un coup, et parfois plafonnée
+Acheter sa voiture n'est pas une charge de l'année : c'est une immobilisation. Son coût est amorti, c'est-à-dire réparti sur plusieurs exercices. Le carburant, l'entretien et l'assurance restent déductibles chaque année.
+Pour les voitures particulières, la loi plafonne l'amortissement déductible selon le taux d'émission de CO2 du modèle. Pour une voiture acquise depuis le 1er janvier 2021, le BOFiP fixe ces plafonds :
+Prix de la voiture pris en compte au plus pour l'amortissement, selon ses émissions de CO2
+Plus la voiture émet de CO2, plus la part de son prix qui peut être amortie est faible : 30 000 € sous 20 g/km, 9 900 € au-delà de 130 g/km.
+Moins de 20 g/km 30 000 €
+De 20 à 59 g/km 20 300 €
+De 60 à 130 g/km 18 300 €
+Plus de 130 g/km 9 900 €
+Au-delà du plafond, l'amortissement n'est pas déductible. La même logique vaut pour une voiture louée longtemps ou en crédit-bail : la part du loyer qui correspond à l'amortissement au-delà du plafond n'est pas déductible.
+Le BOFiP précise que ce plafond ne s'applique pas aux entreprises pour lesquelles les véhicules sont nécessaires à l'activité en raison même de son objet, « essentiellement les entreprises de transport de personnes (notamment exploitants de taxis, ambulanciers) ». Les VTC n'y sont pas cités expressément, alors qu'ils font du transport de personnes (ils relèvent du transport public particulier de personnes). Avant de compter sur cette exception, faites confirmer votre cas par un expert-comptable ou par votre service des impôts des entreprises.
+Le choix de la formule (achat, location, LLD ou LOA) est détaillé dans notre guide pour acheter ou louer sa voiture VTC.
+Les cotisations sociales : calculées sur le revenu, plus sur le chiffre d'affaires
+En micro-entreprise, les cotisations d'un chauffeur VTC sont égales à 21,2 % du chiffre d'affaires, quelles que soient ses dépenses. Pour Samir, 21,2 % de 50 000 €, soit 10 600 € par an (notre question sur les cotisations).
+Hors du régime micro-social, l'entrepreneur individuel cotise sur ses revenus professionnels : les charges d'exploitation sont déduites, puis l'Urssaf applique un abattement forfaitaire. Le paiement change aussi :
+en décembre, l'Urssaf envoie un appel de cotisations provisionnelles pour l'année suivante ;
+en octobre, elle régularise les cotisations de l'année précédente d'après les revenus réels ;
+les versements sont mensuels (le 5 ou le 20) ou trimestriels (5 février, 5 mai, 5 août, 5 novembre).
+Avec des charges élevées, le réel fait donc baisser l'assiette des cotisations ; avec des charges faibles, il peut la faire monter. Demandez une estimation à l'Urssaf ou à un expert-comptable avant de vous décider.
+Comptabilité et déclarations : ce que le réel ajoute
+En micro, la comptabilité se limite à un livre-journal des recettes et à un registre des achats. Au réel simplifié, l'entrepreneur individuel tient une comptabilité et dépose chaque année :
+la déclaration de résultats n° 2031, avec la liasse des tableaux annexes n° 2033-A à 2033-G (bilan, compte de résultat, amortissements…) ;
+au plus tard 15 jours après le 2e jour ouvré qui suit le 1er mai ;
+en ligne, depuis l'espace professionnel d'impots.gouv.fr ou par un partenaire EDI.
+L'impôt sur ce bénéfice est payé par acomptes prélevés automatiquement, au plus tard le 15 du mois (ou chaque trimestre, sur option).
+Si vous confiez cette comptabilité à un expert-comptable, ses honoraires sont un coût à prévoir dans votre calcul.
+La TVA : un autre seuil, une autre règle
+Le régime d'imposition des bénéfices et la TVA sont deux sujets distincts. impots.gouv.fr le rappelle : les seuils du micro-entrepreneur sont « déconnectés de ceux de la franchise en base de TVA ».
+Un chauffeur VTC reste en franchise de TVA tant que son chiffre d'affaires ne dépasse pas 37 500 € l'année précédente et 41 250 € l'année en cours, qu'il soit au micro ou au réel. Voir notre guide de la TVA du chauffeur VTC.
+Avant de choisir : cinq questions à vous poser
+Le bon régime dépend de votre situation. Ces questions préparent le rendez-vous avec un expert-comptable.
+Mes charges dépassent-elles la moitié de mon chiffre d'affaires ? Additionnez une année de factures : voiture, carburant, assurance, entretien, téléphone, CFE.
+Ma voiture est-elle sous le plafond d'amortissement ? Regardez son prix et ses émissions de CO2 (rubrique V.7 de la carte grise).
+Que deviennent mes cotisations ? Demandez une estimation au réel, pas seulement l'impôt.
+Suis-je prêt à tenir une comptabilité, ou à payer quelqu'un pour le faire ?
+Ai-je noté les dates ? L'option se prend au plus tard au printemps, et vaut un an renouvelable.
+Le régime réel pour un chauffeur VTC : ce qu'il apporte, ce qu'il demande
+Un bénéfice imposable calculé sur vos vraies charges, plus bas que le micro quand elles dépassent 50 % du chiffre d'affaires
+Des cotisations sociales calculées sur le revenu, et non sur le chiffre d'affaires
+Pas de plafond de chiffre d'affaires
+Un déficit professionnel imputable sur le revenu global
+Une comptabilité et une liasse 2031 et 2033 chaque année
+Le plus souvent, les honoraires d'un expert-comptable
+Un amortissement de la voiture qui peut être plafonné
+Moins d'avantage, voire plus d'impôt, quand les charges sont faibles
+En micro-BIC, le bénéfice imposable d'un chauffeur VTC est son chiffre d'affaires moins 50 % ; au régime réel, c'est son chiffre d'affaires moins ses charges réelles justifiées.
+Le réel fait baisser le bénéfice imposable seulement si les charges déductibles dépassent la moitié du chiffre d'affaires.
+On sort du micro au 1er janvier qui suit deux années civiles consécutives au-dessus de 83 600 € de chiffre d'affaires hors taxes (seuil de 2026 à 2028), ou en optant pour le réel au plus tard dans le délai de la déclaration des résultats de l'année précédente.
+L'option pour le réel vaut un an et se reconduit automatiquement ; elle fait aussi sortir du régime micro-social.
+Au réel, la voiture achetée s'amortit ; pour une voiture particulière, l'amortissement déductible est plafonné de 9 900 € à 30 000 € selon le CO2, sauf exception visant les entreprises de transport de personnes, à faire confirmer pour un VTC.
+Le régime réel ne change ni le statut d'entrepreneur individuel, ni les seuils de la franchise de TVA.
+
+Sources : Impots.gouv.fr, « Pour rester micro-entrepreneur, quel montant de chiffre d'affaires ou de recettes ne dois-je pas dépasser ? » (modifié le 14 octobre 2026) : seuils 2026-2028, deux années consécutives, statut juridique inchangé, seuils de TVA déconnectés (https://www.impots.gouv.fr/professionnel/questions/pour-rester-micro-entrepreneur-quel-montant-de-chiffre-daffaires-ou-de) ; Impots.gouv.fr, « Que puis-je déduire de mes résultats professionnels ? » (modifié le 14 octobre 2026) : abattements du micro, conditions de déduction, CFE, impôt sur le revenu non déductible, 500 € HT (https://www.impots.gouv.fr/professionnel/questions/que-puis-je-deduire-de-mes-resultats-professionnels) ; Impots.gouv.fr, fiche « Les régimes réservés aux petites entreprises » (mars 2026) : abattement de 50 %, obligations comptables du micro, sortie du micro-social en cas d'option pour le réel (seuils de cette édition : revenus 2025) (https://www.impots.gouv.fr/sites/default/files/media/3_Documentation/depliants/pro_fiche_regimes_reserves_aux_petites_entreprises_2026.pdf) ; Entreprendre.Service-Public.fr, « Bénéfices industriels et commerciaux (BIC) : régime réel d'imposition » (fiche F32919, vérifiée le 21 février 2026) : seuils du réel simplifié et normal, option, 2031 et 2033, date de dépôt, acomptes, majoration (https://entreprendre.service-public.gouv.fr/vosdroits/F32919) ; Entreprendre.Service-Public.fr, « Quelles conséquences pour un micro-entrepreneur qui dépasse les seuils de chiffre d'affaires ? » (fiche F32353, vérifiée le 21 février 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F32353) ; Entreprendre.Service-Public.fr, « Régime fiscal de la micro-entreprise » (fiche F23267, vérifiée le 13 mai 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F23267) ; Entreprendre.Service-Public.fr, « Charges déductibles du résultat fiscal d'une entreprise » (fiche F31973, vérifiée le 2 juin 2023) (https://entreprendre.service-public.gouv.fr/vosdroits/F31973) ; Entreprendre.Service-Public.fr, « Cotisations sociales d'un micro-entrepreneur » (fiche F36232, vérifiée le 1er janvier 2026) : 21,2 % (https://entreprendre.service-public.gouv.fr/vosdroits/F36232) ; Entreprendre.Service-Public.fr, « Cotisations sociales d'un entrepreneur individuel » (fiche F36238, vérifiée le 2 juin 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F36238) ; BOFiP, BOI-BIC-DECLA-10-30, option des micro-entreprises pour un régime réel (version du 11 mai 2022, en vigueur) : délai, durée d'un an, reconduction, renonciation (https://bofip.impots.gouv.fr/bofip/1886-PGP) ; Bpifrance Création, « Voiture de transport avec chauffeur (VTC) - Réglementation » : activité artisanale ou commerciale (https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc) ; BOFiP, BOI-BIC-AMT-20-40-50, amortissement des véhicules de tourisme (version du 18 décembre 2019, en vigueur) (https://bofip.impots.gouv.fr/bofip/4582-PGP.html) ; BOFiP, BOI-BIC-DEF-10, déficits des activités professionnelles (version en vigueur depuis le 9 janvier 2013) (https://bofip.impots.gouv.fr/doctrine/pgp/1943-PGP).
+
 ### Permis à points du chauffeur VTC : retrait de points, récupération, stage et invalidation
 
 Page : https://revision-vtc.fr/dossiers/permis-a-points-chauffeur-vtc.html

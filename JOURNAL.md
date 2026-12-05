@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 5 décembre 2026, 10 h 45 · Article n° 19 (tâche tous les deux jours)
+
+- Titre : « Régime réel du chauffeur VTC : quand quitter la micro-entreprise, frais déductibles et calcul »
+- Page : https://revision-vtc.fr/dossiers/regime-reel-chauffeur-vtc-micro-entreprise.html (environ 2 670 mots au compte du générateur, épreuve B, sans photo)
+- En bref : en micro-BIC, bénéfice imposable = chiffre d'affaires moins 50 % ; au réel, chiffre d'affaires moins les charges déductibles justifiées. Le réel ne fait baisser le bénéfice imposable que si les charges dépassent la moitié du chiffre d'affaires (50 000 € de CA et 32 000 € de charges : 18 000 € au lieu de 25 000 €, notre calcul). Passage au réel au 1er janvier qui suit deux années civiles au-dessus de 83 600 € (seuil 2026-2028), ou par option dans le délai de la déclaration des résultats de l'année précédente (un an, reconduction tacite) ; sortie du micro-social, comptabilité, déclaration 2031 et annexes 2033-A à G.
+- Nouveau : premier guide du site sur le régime réel de l'entrepreneur individuel (seuils du réel simplifié 83 600 € à 286 000 € et du réel normal, option et renonciation, charges déductibles et non déductibles, plafonds d'amortissement des voitures selon le CO2, exception du BOFiP pour le transport de personnes, déficit professionnel imputable sur le revenu global, cotisations calculées sur le revenu, acomptes).
+- Infographies : 3 (chiffres clés 50 % / 83 600 € / 286 000 € ; barres du bénéfice imposable micro et réel ; barres des plafonds d'amortissement selon le CO2).
+- Relecture indépendante : 32 points contrôlés, calculs justes ; corrigés : règle des 50 % formulée en « charges déductibles » (déductibilité des cotisations personnelles non lue ce jour), date limite de l'option sourcée par le BOFiP BOI-BIC-DECLA-10-30, exception du plafond d'amortissement nuancée pour les VTC, exemple de Service-Public présenté comme portant sur une activité de vente, abattement forfaitaire de l'Urssaf ajouté ; retirés : « on ne peut pas opter pour un régime moins contraignant », sanctions pécuniaires, « aucune loi ne l'exclut », 2042-C-PRO, majoration de 40 % (sources lues de façon divergente).
+- Sources lues ce jour : impots.gouv.fr (deux pages modifiées le 14 octobre 2026, fiche « Les régimes réservés aux petites entreprises » de mars 2026), Service-Public F32919, F32353, F23267, F31973, F36232, F36238, BOFiP BOI-BIC-AMT-20-40-50, BOI-BIC-DEF-10, BOI-BIC-DECLA-10-30 (lu par la relecture), Bpifrance Création (fiche VTC). Non lus : article 50-0 du CGI sur Légifrance, F33814 à jour (seule une copie de 2017 lisible), BOI-IR-BASE-10-20-10 à jour.
+- Écarté : déductibilité des cotisations sociales personnelles au réel (article 154 bis du CGI non lu) ; taux des cotisations de l'entrepreneur individuel ; barème kilométrique carburant (source de 2017) ; durée d'amortissement d'une voiture.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (article et index des guides), aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 5 décembre 2026, 8 h 59 · Question VTC du jour
 
 - Question : « Station de taxis : un VTC peut-il s'y arrêter pour déposer un client ? »
