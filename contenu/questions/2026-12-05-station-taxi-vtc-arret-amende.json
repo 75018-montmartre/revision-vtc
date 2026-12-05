@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-05",
+ "slug": "station-taxi-vtc-arret-amende",
+ "question": "Station de taxis : un VTC peut-il s'y arrêter pour déposer un client ?",
+ "reponse_courte": "Non : un emplacement réservé aux taxis ne l'est pas aux VTC, et s'y arrêter, même quelques instants pour déposer ou prendre un client, est un arrêt gênant, puni d'une amende forfaitaire de 35 € (article R417-10 du Code de la route, contravention de deuxième classe). Seule exception : les horaires pendant lesquels un arrêté de l'autorité de police y autorise le stationnement.",
+ "sections": [
+  {
+   "titre": "Ce que dit le Code de la route",
+   "texte": [
+    "L'article R417-10 du Code de la route (version en vigueur depuis le 16 janvier 2022) range dans l'arrêt ou le stationnement « gênant » celui qui est fait « sur les emplacements réservés à l'arrêt ou au stationnement des véhicules de transport public de voyageurs, des taxis », ainsi que de quelques autres catégories de véhicules (2° du II de l'article).",
+    "Les voitures de transport avec chauffeur ne figurent pas dans cette liste. L'interdiction vient de cet article du Code de la route : un VTC n'est pas un taxi, même en service et même avec un client à bord. Le Code des transports les distingue d'ailleurs nettement : le VTC ne travaille que sur réservation préalable ([article L3120-2](../wiki/l3120-2.html)), et le ministère chargé des transports rappelle que le droit de marauder est réservé au taxi qui exploite une autorisation de stationnement.",
+    "Le même 2° prévoit une exception : l'autorité investie du pouvoir de police « peut toutefois définir par arrêté les horaires pendant lesquels le stationnement est autorisé » sur ces emplacements. Hors de ces horaires, ou si aucun arrêté n'en fixe, l'arrêt comme le stationnement y sont gênants.",
+    "La fiche de justice.fr sur le stationnement (mise à jour le 20 mai 2025) le confirme : les arrêts et stationnements « sur les emplacements réservés aux véhicules de transport public de voyageurs, aux taxis » sont considérés comme gênants."
+   ]
+  },
+  {
+   "titre": "Arrêt ou stationnement : la règle est la même",
+   "texte": [
+    "Beaucoup de chauffeurs pensent qu'un simple arrêt, moteur tournant, le temps que le client descende, ne compte pas. C'est faux ici. Le II de l'article R417-10 vise « l'arrêt ou le stationnement d'un véhicule ». Un arrêt de quelques instants pour déposer ou prendre un client sur un emplacement réservé aux taxis est donc lui aussi un arrêt gênant.",
+    "La règle n'est pas la même pour toutes les infractions de l'article : son III ne vise que le stationnement (double file, entrée de garage, emplacement de livraison, borne de recharge, par exemple). Pour les emplacements réservés aux taxis, placés au II, l'arrêt est interdit comme le stationnement.",
+    {"tableau": {"legende": "Emplacement réservé aux taxis, en dehors des horaires où un arrêté y autorise le stationnement : ce que risque le chauffeur VTC (Code de la route, article R417-10 ; Code des transports, article L3120-2)", "colonnes": ["Situation", "Ce que c'est", "Sanction"], "lignes": [
+     ["Le chauffeur s'arrête quelques instants sur l'emplacement pour laisser descendre son client", "Arrêt gênant (2° du II de R417-10)", "Amende forfaitaire de 35 €"],
+     ["Le chauffeur y attend, au volant, un client qui a réservé", "Stationnement gênant (2° du II de R417-10)", "Amende forfaitaire de 35 €"],
+     ["Le chauffeur laisse la voiture sur l'emplacement et s'éloigne", "Stationnement gênant, conducteur absent", "Amende forfaitaire de 35 €, immobilisation et mise en fourrière possibles (V de R417-10)"],
+     ["Le chauffeur y attend sans réservation, en espérant qu'un client se présente", "Stationnement gênant, et stationnement en quête de clients interdit par le 2° du II de L3120-2", "Les deux règles s'appliquent (voir plus bas)"]
+    ]}},
+    "Le dernier cas cumule deux infractions : l'emplacement est réservé aux taxis, et le Code des transports interdit au VTC de s'arrêter, de stationner ou de circuler sur la voie publique en quête de clients. Les sanctions de cette seconde règle sont détaillées dans [« Maraude VTC : quelle sanction pour un client pris sans réservation ? »](../questions/2026-11-19-maraude-vtc-sanction.html)."
+   ]
+  },
+  {
+   "titre": "Combien coûte l'amende ?",
+   "texte": [
+    "Le IV de l'article R417-10 punit tout arrêt ou stationnement gênant prévu par cet article de l'amende prévue pour les contraventions de la deuxième classe. Selon service-public.fr (fiche « Amende forfaitaire en cas de contravention au code de la route », vérifiée le 20 novembre 2026), une contravention de deuxième classe donne lieu à une amende forfaitaire de 35 €, à payer dans un délai de 45 jours (60 jours en télépaiement). Passé ce délai, l'amende forfaitaire majorée est de 75 €.",
+    {"chiffres": {
+      "items": [
+       {"valeur": "35 €", "texte": "amende forfaitaire pour un arrêt ou un stationnement gênant"},
+       {"valeur": "45 jours", "texte": "pour la payer (60 jours en télépaiement)"},
+       {"valeur": "75 €", "texte": "amende forfaitaire majorée, passé ce délai"}
+      ],
+      "source": "Code de la route, article R417-10 ; service-public.fr, fiche F18509, vérifiée le 20 novembre 2026 ; justice.fr, mise à jour le 20 mai 2025"
+     }},
+    "Le V de l'article ajoute une mesure qui coûte souvent plus cher que l'amende : lorsque le conducteur ou le propriétaire est absent, ou refuse, malgré l'injonction des agents, de faire cesser le stationnement gênant, l'immobilisation et la mise en fourrière du véhicule peuvent être prescrites (articles L325-1 à L325-3 du Code de la route). Pour un chauffeur VTC, c'est aussi une journée de travail perdue.",
+    "Sur l'emplacement lui-même, ce n'est pas un arrêt ou un stationnement « très gênant » : l'article R417-11, qui prévoit une contravention de quatrième classe (amende forfaitaire de 135 € selon justice.fr), ne cite pas les emplacements réservés aux taxis. Attention en revanche aux voies réservées : le 1° du I de l'article R417-11 classe comme très gênant l'arrêt ou le stationnement d'un véhicule « sur les chaussées et voies réservées à certaines catégories de véhicules, sauf en cas de nécessité absolue ». Déposer un client sur une voie réservée (justice.fr cite les taxis parmi ces catégories) expose donc à une amende forfaitaire de 135 €, et non de 35 €."
+   ]
+  },
+  {
+   "titre": "Où déposer le client, alors ?",
+   "texte": [
+    "Le chauffeur VTC dépose et prend en charge ses clients là où l'arrêt est permis par le Code de la route et la signalisation, comme n'importe quel conducteur : pas sur l'emplacement réservé aux taxis, même s'il est vide et même s'il est le plus proche de l'entrée, sauf aux horaires où un arrêté y autorise le stationnement.",
+    "Une fois la course terminée, il ne reste pas non plus sur place : sauf s'il justifie d'une nouvelle réservation préalable ou d'un contrat avec le client final, il doit retourner au lieu d'établissement de son exploitant ou dans un lieu, hors de la chaussée, où le stationnement est autorisé. Le détail est dans [« Retour à la base VTC : où attendre entre deux courses ? »](../questions/2026-11-26-retour-a-la-base-vtc-entre-deux-courses.html). Devant une gare ou un aéroport, une durée d'attente maximale s'ajoute : lisez [« Combien de temps un VTC peut-il attendre devant une gare ou un aéroport ? »](../questions/2026-10-25-vtc-attente-gare-aeroport.html).",
+    "Le ministère chargé des transports (page sur la réglementation des taxis, VTC, VMDTR et CPA, mise à jour le 3 février 2026) rappelle la logique de ces règles : les VTC interviennent uniquement sur réservation préalable, et seuls les taxis peuvent être hélés sur la voie publique."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un emplacement réservé aux taxis n'est pas ouvert aux VTC : s'y arrêter ou y stationner est un arrêt ou un stationnement gênant (article R417-10 du Code de la route), sauf aux horaires où un arrêté de l'autorité de police y autorise le stationnement.",
+  "L'interdiction vise aussi l'arrêt de quelques instants pour déposer ou prendre un client, et l'amende forfaitaire est de 35 €, 75 € si elle est majorée.",
+  "Si le conducteur est absent ou refuse de déplacer la voiture, l'immobilisation et la mise en fourrière peuvent être prescrites."
+ ],
+ "wiki": ["l3120-2", "l3122-9", "r3124-11"],
+ "fiches": [["A3.8", "Voies réservées et emplacements des taxis"], ["A3.3", "Où attendre entre deux courses"], ["A5.7", "Immobilisation et fourrière"]],
+ "sources": [
+  {"nom": "Code de la route, article R417-10 (Légifrance, en vigueur depuis le 16 janvier 2022, modifié par le décret n° 2022-31 du 14 janvier 2022)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278148/", "date": "5 décembre 2026"},
+  {"nom": "Code de la route, section « Arrêt ou stationnement dangereux, gênant ou abusif », articles R417-9 à R417-13 (Légifrance, version en vigueur au 29 novembre 2026 ; R417-11 en vigueur depuis le 8 juillet 2023)", "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006177136/", "date": "5 décembre 2026"},
+  {"nom": "Service-public.fr, « Amende forfaitaire en cas de contravention au code de la route », fiche F18509, vérifiée le 20 novembre 2026", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509", "date": "5 décembre 2026"},
+  {"nom": "Justice.fr, fiche sur l'amende pour stationnement interdit (abusif, gênant, très gênant, dangereux), mise à jour le 20 mai 2025", "url": "https://www.justice.fr/fiche/amende-stationnement-interdit-abusif-genant-genant-dangereux", "date": "5 décembre 2026"},
+  {"nom": "Ministère chargé des transports, page sur la réglementation des transports publics particuliers de personnes (taxi, VTC, VMDTR, CPA), mise à jour le 3 février 2026", "url": "https://www.ecologie.gouv.fr/politiques-publiques/taxi-vtc-vmdtr-cpa-reglementation-transports-publics-particuliers-personnes", "date": "5 décembre 2026"},
+  {"nom": "Code des transports, article L3120-2 (texte du wiki du site, vérifié sur Légifrance le 2 décembre 2026)", "url": "https://revision-vtc.fr/wiki/l3120-2.html", "date": "5 décembre 2026"},
+  {"nom": "Code des transports, article L3122-9 (texte du wiki du site, en vigueur depuis le 3 octobre 2014, vérifié sur Légifrance le 2 décembre 2026)", "url": "https://revision-vtc.fr/wiki/l3122-9.html", "date": "5 décembre 2026"}
+ ],
+ "verifie": "5 décembre 2026"
+}

@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 5 décembre 2026, 8 h 59 · Question VTC du jour
+
+- Question : « Station de taxis : un VTC peut-il s'y arrêter pour déposer un client ? »
+- Page : https://revision-vtc.fr/questions/2026-12-05-station-taxi-vtc-arret-amende.html
+- Réponse courte : non. Un emplacement réservé aux taxis ne l'est pas aux VTC, et s'y arrêter, même quelques instants pour déposer ou prendre un client, est un arrêt gênant, puni d'une amende forfaitaire de 35 € (article R417-10 du Code de la route, contravention de deuxième classe). Seule exception : les horaires pendant lesquels un arrêté de l'autorité de police y autorise le stationnement.
+- Nouveau (premier contenu du site sur les emplacements réservés aux taxis, fiche A3.8) : 2° du II de R417-10 (arrêt et stationnement visés, VTC non nommés), exception des horaires fixés par arrêté, III limité au stationnement, IV (2e classe : 35 €, 75 € majorée, 45 jours, 60 en télépaiement), V (immobilisation et fourrière si conducteur absent ou refus), voies réservées très gênantes (R417-11, I 1°, 135 €), tableau de quatre situations, cumul avec le 2° du II de L3120-2 (quête de clients).
+- Infographie : chiffres clés (35 €, 45 jours, 75 €). Script du réel : `reseaux/reels/2026-12-05-station-taxi-vtc-arret-amende.txt`.
+- Relecture indépendante : 49 points confirmés, 0 contredit, 1 non vérifiable (numéro, épreuve et fiches du livre) ; corrigés : exception des horaires fixés par arrêté (réponse courte, À retenir, tableau, réel), voies réservées en très gênant (R417-11), interdiction rattachée à R417-10 et non à L3120-2, exception du contrat avec le client final (L3122-9), « amende forfaitaire de 135 € ».
+- Sources lues ce jour : Légifrance, article R417-10 (en vigueur depuis le 16 janvier 2022, décret n° 2022-31) et section R417-9 à R417-13 (version au 29 novembre 2026, R417-11 en vigueur depuis le 8 juillet 2023) ; service-public.fr F18509 (vérifiée le 20 novembre 2026) ; justice.fr (mise à jour du 20 mai 2025) ; page du ministère chargé des transports (mise à jour du 3 février 2026). L3120-2 et L3122-9 : textes du wiki (veille du 2 décembre 2026).
+- Écarté : amende minorée (exclue pour le stationnement interdit par F18509, mais la ligne « gênant » du barème de l'ANTAI de 2021 ne l'exclut pas) ; montant maximal devant le juge (non lu) ; retrait de points (aucune source ne l'écarte explicitement) ; l'arrêt aux horaires où le stationnement est autorisé (le texte ne parle que du stationnement).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 4 décembre 2026, 9 h 25 · Question VTC du jour
 
 - Question : « Déclaration de sinistre en VTC : quel délai pour prévenir l'assureur ? »
