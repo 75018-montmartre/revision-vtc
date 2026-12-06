@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-06",
+ "slug": "pneus-hiver-chaines-vtc-obligatoire",
+ "question": "Pneus hiver ou chaînes : sont-ils obligatoires pour un VTC ?",
+ "reponse_courte": "Oui, du 1er novembre au 31 mars, dans les communes de montagne listées par arrêté du préfet : le VTC doit avoir à bord des chaînes ou chaussettes à neige pour au moins deux roues motrices, ou porter des pneus hiver (symbole alpin et M+S) sur au moins deux roues de chaque essieu, soit quatre pneus (article D314-8 du Code de la route).",
+ "sections": [
+  {
+   "titre": "Ce que dit le Code de la route",
+   "texte": [
+    "L'article D314-8 du Code de la route, créé par le décret n° 2020-1264 du 16 octobre 2020, s'applique dans les massifs montagneux mentionnés à l'article 5 de la loi n° 85-30 du 9 janvier 1985. Dans ces massifs, « le préfet de département détermine, par arrêté pris après avis du comité de massif, la liste des communes » où des obligations d'équipement des véhicules s'appliquent en période hivernale. Bison Futé cite les Alpes, la Corse, le Massif central, le massif jurassien, les Pyrénées et le massif vosgien.",
+    "Le IV de l'article fixe la période : elle « débute le 1er novembre et se termine le 31 mars de l'année suivante ». L'hiver 2026-2027 compte donc 151 jours d'obligation, du 1er novembre 2026 au 31 mars 2027 (notre calcul).",
+    "La règle ne vise pas les VTC en particulier : elle s'applique aux véhicules des catégories M1, N1, M2, M3, N2 et N3 énumérées au II de l'article, qui circulent dans ces communes. Mais elle concerne bien la voiture du chauffeur VTC. Une voiture de transport avec chauffeur compte au plus neuf places, conducteur compris (article R3122-6 du Code des transports). Or l'article R311-1 du Code de la route classe en catégorie M1 le véhicule « conçu et construit pour le transport de personnes et comportant, outre le siège du conducteur, huit places assises au maximum ». C'est la catégorie visée par le 1° du II de l'article D314-8."
+   ]
+  },
+  {
+   "titre": "Chaînes ou pneus hiver : les deux choix possibles",
+   "texte": [
+    "Pour une voiture de catégorie M1, le 1° du II de l'article D314-8 laisse le choix entre deux solutions. La première : la détention de dispositifs antidérapants amovibles « permettant d'équiper au moins deux roues motrices ». Ce sont les chaînes à neige, métalliques ou textiles (les « chaussettes »), comme le précisent Bison Futé et la brochure de la Sécurité routière. Il suffit de les avoir dans la voiture, de quoi équiper 2 roues motrices au moins : l'article parle de leur détention.",
+    "La seconde : le port, « sur au moins deux roues de chaque essieu », de pneus hiver. Une voiture a deux essieux : il faut donc 4 pneus hiver. Deux pneus hiver montés seulement à l'avant ne suffisent pas.",
+    {"chiffres": {
+      "items": [
+       {"valeur": "151 jours", "texte": "d'obligation pendant l'hiver 2026-2027, du 1er novembre au 31 mars"},
+       {"valeur": "2 roues motrices", "texte": "à pouvoir équiper de chaînes ou de chaussettes à neige gardées à bord"},
+       {"valeur": "4 pneus hiver", "texte": "sur une voiture à deux essieux, à défaut de chaînes ou de chaussettes à bord"}
+      ],
+      "source": "Code de la route, article D314-8 (Légifrance, en vigueur depuis le 1er novembre 2024) ; calcul de revision-vtc.fr pour le nombre de jours"
+     }},
+    "Le III de l'article ajoute une exception : ces obligations ne s'appliquent pas aux véhicules qui portent des dispositifs antidérapants inamovibles définis par arrêté du ministre chargé des transports."
+   ]
+  },
+  {
+   "titre": "Quels pneus comptent comme pneus hiver ?",
+   "texte": [
+    "Le V de l'article D314-8 donne la définition. Les pneus hiver sont identifiés par la présence conjointe du marquage du « symbole alpin » et de l'un des marquages « M + S », « M. S » ou « M & S ». Cette version du texte est en vigueur depuis le 1er novembre 2024, comme le prévoit l'article 4 du décret du 16 octobre 2020.",
+    "Conséquence : depuis le 1er novembre 2024, un pneu marqué seulement M+S, sans le symbole alpin, ne compte plus comme pneu hiver. On peut continuer à rouler avec, mais il faut alors avoir des chaînes ou des chaussettes à bord. À l'inverse, le V définit le pneu hiver par son marquage, pas par son nom commercial : un pneu vendu comme « toutes saisons » compte donc s'il porte le symbole alpin et le marquage M+S.",
+    {"tableau": {"legende": "Votre VTC (voiture de catégorie M1, deux essieux) dans une commune listée par arrêté du préfet, entre le 1er novembre et le 31 mars : est-il en règle ? (Code de la route, article D314-8)", "colonnes": ["Équipement de la voiture", "En règle ?"], "lignes": [
+     ["Quatre pneus marqués symbole alpin et M+S", "Oui"],
+     ["Pneus d'été, et chaînes ou chaussettes pour deux roues motrices dans le coffre", "Oui"],
+     ["Quatre pneus marqués seulement M+S, sans symbole alpin", "Non, sauf chaînes ou chaussettes à bord"],
+     ["Deux pneus hiver à l'avant, deux pneus d'été à l'arrière", "Non, sauf chaînes ou chaussettes à bord : il faut au moins deux pneus hiver par essieu"],
+     ["Pneus d'été, sans chaînes ni chaussettes", "Non"]
+    ]}}
+   ]
+  },
+  {
+   "titre": "Sur la route : panneaux, chaînes et préfet",
+   "texte": [
+    "Un panneau marque l'entrée dans une zone où l'équipement est obligatoire (brochure de la Sécurité routière, Bison Futé). L'obligation tient pendant toute la période, qu'il neige ou non : c'est la détention des chaînes, ou le port des pneus hiver, qui est exigé.",
+    "Attention à ne pas confondre avoir des chaînes et rouler avec. L'article R314-3 du Code de la route précise que « l'usage des chaînes n'est autorisé que sur les routes enneigées ». Et un autre panneau peut imposer de monter des chaînes à neige sur au moins deux roues motrices (Bison Futé) : là, les pneus hiver ne suffisent plus. La brochure de la Sécurité routière précise aussi que, sur une route signalée « équipements spéciaux obligatoires » et enneigée, une voiture sans pneus hiver doit avoir ses chaînes montées, et pas seulement rangées à bord.",
+    "Le VI de l'article D314-8 rappelle enfin que ces règles s'appliquent sans préjudice des interdictions, restrictions et conditions de circulation que le préfet peut prendre (articles R411-17 à R411-21-1 du Code de la route).",
+    "Nous ne donnons pas de montant d'amende : l'article D314-8 n'en prévoit pas lui-même, et aucune source officielle lue ce jour ne rattache clairement une amende à ce manquement. La brochure de la Sécurité routière annonçait seulement que les manquements ne seraient pas sanctionnés la première année, du 1er novembre 2021 au 31 mars 2022, sans donner de montant."
+   ]
+  },
+  {
+   "titre": "En pratique pour un chauffeur VTC",
+   "texte": [
+    "Les communes concernées ne sont pas les mêmes d'un département à l'autre : la liste est dans l'arrêté du préfet de chaque département de massif. Avant d'accepter une course vers une station de ski ou un col, vérifiez si le trajet traverse une commune listée, et si votre voiture est équipée.",
+    "Si vous choisissez les chaînes ou les chaussettes, vérifiez qu'elles correspondent à la dimension de vos pneus et que vous savez les monter : un panneau peut vous obliger à le faire sur la route. Pour les autres règles qui touchent l'équipement de la voiture, lisez [« Vitres teintées sur une VTC : qu'est-ce qui est autorisé ? »](../questions/2026-11-28-vitres-teintees-vtc-autorise.html) et [« Contrôle technique VTC : tous les combien ? »](../questions/2026-11-07-controle-technique-vtc-tous-les-combien.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Du 1er novembre au 31 mars, dans les communes de montagne listées par arrêté du préfet, une voiture VTC doit avoir des chaînes ou chaussettes à neige pour au moins deux roues motrices, ou rouler avec des pneus hiver (article D314-8 du Code de la route).",
+  "Les pneus hiver doivent porter à la fois le symbole alpin et le marquage M+S, et équiper au moins deux roues de chaque essieu, soit quatre pneus sur une voiture.",
+  "Un pneu marqué seulement M+S ne compte plus comme pneu hiver depuis le 1er novembre 2024 : il faut alors des chaînes ou des chaussettes à bord."
+ ],
+ "wiki": ["r3122-6", "arrete-26-mars-2015-vehicules"],
+ "fiches": [["C5.4", "Pneus et vitres"], ["C5.1", "Avant de partir : vérifications et équipements"], ["G2.2", "Places, portes et âge du véhicule"]],
+ "sources": [
+  {"nom": "Code de la route, chapitre « Pneumatiques », articles R314-1 à D314-8 (Légifrance, version en vigueur au 1er décembre 2026 ; article D314-8 en vigueur depuis le 1er novembre 2024)", "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006159580", "date": "6 décembre 2026"},
+  {"nom": "Décret n° 2020-1264 du 16 octobre 2020 relatif aux équipements des véhicules en période hivernale (texte publié par la préfecture de l'Ariège)", "url": "https://www.ariege.gouv.fr/index.php/contenu/telechargement/22002/135155/file/decret_no2020-1264.pdf", "date": "6 décembre 2026"},
+  {"nom": "Code de la route, article R311-1, catégories de véhicules (Légifrance, en vigueur depuis le 25 juillet 2026)", "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006841575/2026-08-06", "date": "6 décembre 2026"},
+  {"nom": "Code des transports, article R3122-6 (texte recopié dans le wiki du site)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034389552", "date": "6 décembre 2026"},
+  {"nom": "Bison Futé, « La conduite en hiver »", "url": "https://www.bison-fute.gouv.fr/la-conduite-en-hiver%2C11597.html", "date": "6 décembre 2026"},
+  {"nom": "Bison Futé, « Adapter sa conduite aux dangers de l'hiver » (panneau d'obligation de monter des chaînes)", "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Adapter_sa_conduite-3.pdf", "date": "6 décembre 2026"},
+  {"nom": "Sécurité routière, brochure « Équipements hivernaux » (octobre 2021, publiée par la préfecture de la Lozère)", "url": "https://www.lozere.gouv.fr/content/download/27192/194906/file/depliant_equipementshivernaux.pdf.pdf", "date": "6 décembre 2026"}
+ ],
+ "verifie": "6 décembre 2026"
+}

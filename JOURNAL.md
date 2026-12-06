@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 6 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Pneus hiver ou chaînes : sont-ils obligatoires pour un VTC ? »
+- Page : https://revision-vtc.fr/questions/2026-12-06-pneus-hiver-chaines-vtc-obligatoire.html
+- Réponse courte : oui, du 1er novembre au 31 mars, dans les communes de montagne listées par arrêté du préfet : le VTC doit avoir à bord des chaînes ou chaussettes à neige pour au moins deux roues motrices, ou porter des pneus hiver (symbole alpin et M+S) sur au moins deux roues de chaque essieu, soit quatre pneus (article D314-8 du Code de la route).
+- Nouveau (premier contenu du site sur les équipements d'hiver, fiche C5.4) : article D314-8 (I à VI), rattachement de la voiture VTC à la catégorie M1 (R311-1 et R3122-6), définition du pneu hiver depuis le 1er novembre 2024, R314-3 (chaînes seulement sur route enneigée), panneau imposant de monter les chaînes, tableau de cinq équipements « en règle ou non », 151 jours d'obligation en 2026-2027 (notre calcul).
+- Infographie : chiffres clés (151 jours, 2 roues motrices, 4 pneus hiver). Script du réel : `reseaux/reels/2026-12-06-pneus-hiver-chaines-vtc-obligatoire.txt`.
+- Relecture indépendante : 46 affirmations, 43 confirmées, 0 contredite, 2 déductions justes reformulées comme lectures du texte (« toutes saisons », panneau chaînes), 1 corrigée (« tous les véhicules » remplacé par les catégories du II) ; ajoutés : chaînes à monter sur route enneigée signalée, tolérance de la première année ; script : « en zone de montagne » et « pour au moins deux roues motrices ».
+- Sources lues ce jour : Légifrance, chapitre « Pneumatiques » du Code de la route (R314-1 à D314-8, version au 1er décembre 2026, D314-8 en vigueur depuis le 1er novembre 2024) et R311-1 (en vigueur depuis le 25 juillet 2026) ; décret n° 2020-1264 (copie de la préfecture de l'Ariège) ; Bison Futé (page « La conduite en hiver » et PDF « Adapter sa conduite aux dangers de l'hiver ») ; brochure de la Sécurité routière d'octobre 2021 (préfecture de la Lozère). R3122-6 : texte du wiki, confirmé par le recueil officiel du ministère lu par la relecture.
+- Écarté : montant d'une amende (D314-8 n'en prévoit pas ; 135 € cité par un site privé seulement) ; nombre de départements concernés (une seule source, sans date) ; exemption des pneus à clous (brochure seule). Sujet abandonné avant rédaction : compte bancaire dédié du micro-entrepreneur VTC (la fiche officielle impose un compte dès le départ pour une activité commerciale : statut exact de l'activité VTC non établi).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement « bonne pratique » landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 5 décembre 2026, 10 h 45 · Article n° 19 (tâche tous les deux jours)
 
 - Titre : « Régime réel du chauffeur VTC : quand quitter la micro-entreprise, frais déductibles et calcul »
