@@ -6,6 +6,21 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 7 décembre 2026, 8 h 00 · Actualité VTC n° 10 (tâche du lundi)
+
+- Page : https://revision-vtc.fr/actualite/2026-12-07.html (période du 1er au 7 décembre 2026)
+- Titre : « Aide carburant de 100 € et examen VTC de janvier 2027 : les dates limites »
+- Textes officiels : aucun nouveau texte VTC repéré au Journal officiel (JO des 2, 3, 5 et 6 décembre lus ; JO des 1er et 4 décembre non lisibles sur Légifrance) ; arrêté du 1er décembre 2026 (Euro 7 et Crit'Air) signalé, sans lien propre aux VTC.
+- Examen : écrit du 26 janvier 2027, inscription à Rennes jusqu'au 5 janvier 2027, écrit à Tours le même jour ; rappel de la date limite du 18 décembre 2026 à 12 h dans les Hauts-de-France ; résultats mis à jour par la CMA Hauts-de-France les 1er et 3 décembre.
+- Rémunération et plateformes : opération escargot de chauffeurs VTC à Marseille le 1er décembre 2026 ; aucune prolongation annoncée de la garantie de 32 € par heure.
+- Cotisations et statut : aide carburant de 100 € jusqu'au 31 décembre 2026 (indépendants éligibles sous conditions) ; PLFSS 2027 rejeté en commission le 2 décembre, séance à partir du 8 décembre (article 33 bis toujours un projet) ; fin du régime simplifié de TVA au 1er janvier 2027 (Service-Public, 3 décembre).
+- Europe : date limite de transposition de la directive (UE) 2024/2831 passée le 2 décembre 2026 sans loi française.
+- Infographies : 2 (brève Examen, chiffres clés des dates ; brève aide carburant, chiffres clés).
+- Relecture indépendante : toutes les affirmations retrouvées dans les sources ; corrigés avant publication : début de la séance du PLFSS (8 décembre et non 7), formulation de La Provence, critère trimestriel ou mensuel de la CA3, lien vers le texte adopté du Sénat (n° 33), conditions de l'aide carburant complétées (assurance, IFI).
+- Simulateur : prix des carburants à jour (5 décembre 2026, mise à jour automatique).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (numéro et index de l'Actualité), aucun débordement ; page dans sitemap.xml et llms.txt, titre, description et données structurées présents.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 6 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Pneus hiver ou chaînes : sont-ils obligatoires pour un VTC ? »
