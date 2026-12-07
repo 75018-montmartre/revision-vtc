@@ -6,6 +6,16 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 7 décembre 2026, 10 h 33 · Article n° 20 (tâche tous les deux jours)
+
+- Titre : « Protection sociale du chauffeur VTC indépendant : arrêt maladie, retraite, accident, chômage »
+- Page : https://revision-vtc.fr/dossiers/protection-sociale-chauffeur-vtc-independant.html
+- En bref : en micro-entreprise, les 21,2 % de cotisations (2026) couvrent maladie-maternité, retraite de base et complémentaire, invalidité-décès et CSG-CRDS, mais ni le chômage ni les accidents du travail. Indemnités journalières maladie : 12 mois d'affiliation, 1/730 du revenu annuel moyen des trois années civiles (art. D622-7), 65,84 € par jour au maximum (plafond de 48 060 €), rien sous 10 % de la moyenne des plafonds. Retraite : 1 803 € de revenu cotisé par trimestre en 2026, soit environ 3 498 € de chiffre d'affaires pour 1 trimestre et 13 992 € pour 4 (calcul du site avec la méthode de la fiche F23369). ATI : 19,73 € à 26,30 € par jour pendant 182 jours, seulement après liquidation, redressement judiciaire avec remplacement du dirigeant ou activité non viable attestée ; 10 000 € de revenus (soit 20 000 € de chiffre d'affaires en micro VTC, abattement de 50 %).
+- Infographies : 3 (chiffres clés maladie, barres des trimestres de retraite, chiffres clés ATI). Pas de photo.
+- Relecture indépendante : tous les calculs confirmés ; corrigé ou retiré à sa demande : délai de carence de 3 jours (fiches hors micro-entreprise, retiré), montants de maternité de 4 005 € et 65,84 € (fiche hors micro, retirés), plafond de 65,84 € présenté comme un maximum, option des cotisations minimales (sortie du micro-social selon Bpifrance Création, ajouté), condition de remplacement du dirigeant pour l'ATI (ajoutée).
+- Sources lues ce jour : Entreprendre.Service-Public.fr F37353, F23369, F36708, F23890 (en partie) ; Code de la sécurité sociale art. D622-7 (Légifrance) ; Bpifrance Création ; Unédic et France Travail (ATI). Non lus : pages ameli.fr sur les indemnités des indépendants (client_error), economie.gouv.fr (client_error).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 7 décembre 2026, 9 h 00 · Question VTC du jour
 
 - Question : « Note de course VTC : est-elle obligatoire pour le client ? »
