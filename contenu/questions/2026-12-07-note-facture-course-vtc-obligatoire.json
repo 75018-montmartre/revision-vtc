@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-07",
+ "slug": "note-facture-course-vtc-obligatoire",
+ "question": "Note de course VTC : est-elle obligatoire pour le client ?",
+ "reponse_courte": "Oui, dès 25 € TVA comprise : une course d'un prix supérieur ou égal à 25 € doit donner lieu à une note remise au client dès la fin de la course, et en tout cas avant le paiement (arrêté n° 83-50/A du 3 octobre 1983). En dessous de 25 €, la note est facultative, mais elle devient obligatoire si le client la demande.",
+ "sections": [
+  {
+   "titre": "Ce que dit le texte : 25 € TVA comprise",
+   "texte": [
+    "La règle vient de l'arrêté n° 83-50/A du 3 octobre 1983 relatif à la publicité des prix de tous les services, en vigueur sur Légifrance (article 1er modifié par un arrêté du 15 juillet 2010). Son article 1er pose le principe : « Toute prestation de service doit faire l'objet, dès qu'elle a été rendue et en tout état de cause avant paiement du prix », de la délivrance d'une note « lorsque le prix de la prestation est supérieur ou égal à 25 € (TVA comprise) ».",
+    "Sous ce seuil, le même article prévoit que « la délivrance d'une note est facultative, mais celle-ci doit être remise au client s'il la demande ». La fiche « Tout savoir sur la facturation » d'Entreprendre.Service-Public.fr (vérifiée le 7 août 2026) cite cet arrêté pour la « délivrance d'une note » et reprend les deux règles : note obligatoire au-delà de 25 € TVA comprise, facultative en dessous, mais obligatoire si le client la demande. La fiche écrit « supérieur à 25 € » ; le texte officiel, qui seul fait foi, dit « supérieur ou égal ».",
+    "L'article 2 ajoute que les conditions dans lesquelles la note est obligatoire ou facultative « doivent être rappelées à la clientèle par un affichage lisible au lieu où s'exécute le paiement du prix ». Les sources lues ne précisent pas comment appliquer cet affichage dans une voiture.",
+    "L'arrêté s'applique, selon son article 5, « à tous les services, sauf dispositions particulières à certains d'entre eux ». Une course de VTC est une prestation de service. Aucun des articles du Code des transports sur les VTC recopiés dans [notre wiki](../wiki/index.html) ne prévoit de règle de note propre au VTC."
+   ]
+  },
+  {
+   "titre": "Le seuil en pratique : trois courses",
+   "texte": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "25 €",
+        "texte": "TVA comprise : à partir de ce prix, la note est obligatoire"
+       },
+       {
+        "valeur": "2 ans",
+        "texte": "de conservation du double de la note par le chauffeur"
+       },
+       {
+        "valeur": "3 000 €",
+        "texte": "d'amende administrative au plus pour une personne physique qui manque aux règles d'information sur les prix"
+       }
+      ],
+      "source": "Arrêté n° 83-50/A du 3 octobre 1983, articles 1er et 4 ; Code de la consommation, article L131-5"
+     }
+    },
+    "Le texte dit « supérieur ou égal à 25 € » : une course facturée exactement 25 € TVA comprise est donc concernée. Trois exemples :",
+    "**Course de 18 € TVA comprise** : note facultative ; si le client la demande, vous devez la lui remettre.",
+    "**Course de 25 € TVA comprise** : note obligatoire, même si le client ne demande rien.",
+    "**Mise à disposition de 120 € TVA comprise** : note obligatoire, remise dès la fin de la prestation et en tout cas avant le paiement.",
+    "Erreur fréquente : croire que la note n'est due que si le client la réclame. C'est vrai sous 25 € seulement. À partir de 25 €, c'est au chauffeur de la remettre, sans attendre la demande."
+   ]
+  },
+  {
+   "titre": "Les six mentions de la note",
+   "texte": [
+    "L'article 3 de l'arrêté fixe ce que la note doit indiquer :",
+    "**1.** la date de rédaction de la note ;",
+    "**2.** le nom et l'adresse du prestataire ;",
+    "**3.** le nom du client, sauf opposition de celui-ci ;",
+    "**4.** la date et le lieu d'exécution de la prestation ;",
+    "**5.** le décompte détaillé, en quantité et prix, de chaque prestation et produit fourni ou vendu, soit dénomination, prix unitaire et désignation de l'unité à laquelle il s'applique, quantité fournie ;",
+    "**6.** la somme totale à payer hors taxes et toutes taxes comprises.",
+    "Le décompte détaillé (point 5) devient facultatif quand un devis descriptif et détaillé a été établi et accepté par le client. Le client peut aussi refuser que son nom figure sur la note : c'est le sens de « sauf opposition de celui-ci »."
+   ]
+  },
+  {
+   "titre": "Deux exemplaires, dont un gardé deux ans",
+   "texte": [
+    "Selon l'article 4 de l'arrêté, « La note doit être établie en double exemplaire. » L'original est remis au client ; le double est conservé par le prestataire pendant 2 ans, classé par ordre de date de rédaction.",
+    "Concrètement, pour une course du 7 décembre 2026, le double se garde au moins jusqu'au 7 décembre 2028 (notre calcul, à partir de la durée de deux ans de l'article 4).",
+    "Ne confondez pas la note avec le justificatif de réservation. Le justificatif prouve, avant et pendant la course, que le client a réservé : vous le présentez aux agents de contrôle ([article R3120-2](../wiki/r3120-2.html) ; ses mentions sont détaillées dans [notre réponse sur le justificatif de réservation](2026-11-11-justificatif-reservation-vtc-mentions.html)). La note, elle, détaille le prix de la prestation pour le client."
+   ]
+  },
+  {
+   "titre": "Sans note : ce que prévoit le Code de la consommation",
+   "texte": [
+    "L'article L112-1 du Code de la consommation (en vigueur depuis le 1er juillet 2016) oblige tout prestataire de services à informer le consommateur sur les prix et les conditions particulières de l'exécution des services, « selon des modalités fixées par arrêtés du ministre chargé de l'économie ».",
+    "L'article L131-5 du même code (en vigueur depuis le 1er juillet 2016) punit tout manquement à l'article L112-1 « ainsi qu'aux dispositions des arrêtés pris pour son application » d'une amende administrative dont le montant ne peut excéder 3 000 € pour une personne physique et 15 000 € pour une personne morale. Service-public.fr rattache à cet article l'amende encourue quand une note n'est pas délivrée (fiche F18960, consacrée aux hôtels et chambres d'hôtes, vérifiée le 26 avril 2024).",
+    "Ce sont des plafonds : le texte ne fixe pas de montant minimal.",
+    "Deux cas ne sont pas traités ici. Les sources lues ne disent pas si le reçu envoyé par une application de réservation tient lieu de note. Et la facture due à un client professionnel relève d'autres règles : voir [notre réponse sur la facture électronique](2026-11-29-facture-electronique-vtc-obligatoire.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Une course VTC d'un prix supérieur ou égal à 25 € TVA comprise donne lieu à une note, remise dès la fin de la course et en tout cas avant le paiement (arrêté n° 83-50/A du 3 octobre 1983).",
+  "Sous 25 €, la note est facultative, mais le chauffeur doit la remettre si le client la demande.",
+  "La note est établie en deux exemplaires : l'original pour le client, le double conservé deux ans par le chauffeur, classé par date."
+ ],
+ "wiki": [
+  "r3120-2"
+ ],
+ "fiches": [
+  [
+   "G4.4",
+   "La note ou la facture remise au client"
+  ],
+  [
+   "G4.3",
+   "Le prix, convenu dès la réservation"
+  ],
+  [
+   "F4.2",
+   "Les mentions obligatoires d'une facture"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Arrêté n° 83-50/A du 3 octobre 1983 relatif à la publicité des prix de tous les services (Légifrance, texte en vigueur, article 1er modifié par l'arrêté du 15 juillet 2010)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000494187/",
+   "date": "7 décembre 2026"
+  },
+  {
+   "nom": "Code de la consommation, article L112-1 (Légifrance, en vigueur depuis le 1er juillet 2016)",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032227360",
+   "date": "7 décembre 2026"
+  },
+  {
+   "nom": "Code de la consommation, article L131-5 (Légifrance, section « Information sur les prix et conditions de vente », en vigueur depuis le 1er juillet 2016)",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221091/",
+   "date": "7 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Tout savoir sur la facturation », fiche F23208, vérifiée le 7 août 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23208",
+   "date": "7 décembre 2026"
+  },
+  {
+   "nom": "Service-Public.fr, « Un hôtel ou un loueur de chambres d'hôtes doit-il donner une facture au client ? », fiche F18960, vérifiée le 26 avril 2024",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18960",
+   "date": "7 décembre 2026"
+  }
+ ],
+ "verifie": "7 décembre 2026"
+}

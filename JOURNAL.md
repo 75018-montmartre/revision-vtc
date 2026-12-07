@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 7 décembre 2026, 9 h 00 · Question VTC du jour
+
+- Question : « Note de course VTC : est-elle obligatoire pour le client ? »
+- Page : https://revision-vtc.fr/questions/2026-12-07-note-facture-course-vtc-obligatoire.html
+- Réponse courte : oui, dès 25 € TVA comprise : une course d'un prix supérieur ou égal à 25 € doit donner lieu à une note remise au client dès la fin de la course, et en tout cas avant le paiement (arrêté n° 83-50/A du 3 octobre 1983). En dessous de 25 €, la note est facultative, mais elle devient obligatoire si le client la demande.
+- Nouveau (premier contenu du site sur la note remise au client par un VTC, fiche G4.4) : articles 1er à 5 de l'arrêté de 1983 (seuil, remise avant paiement, affichage, six mentions, double conservé 2 ans), trois exemples de courses, différence avec le justificatif de réservation, amende administrative de L131-5 du Code de la consommation (3 000 € / 15 000 € au plus).
+- Infographie : chiffres clés (25 €, 2 ans, 3 000 €). Script du réel : `reseaux/reels/2026-12-07-note-facture-course-vtc-obligatoire.txt`.
+- Relecture indépendante : 21 points, 0 contredit, 1 page interne non vérifiée (hors mission) ; ajoutés : affichage de l'article 2, écart « supérieur à » de la fiche F23208, complément du décompte détaillé, rattachement de l'amende formulé comme celui de service-public.fr.
+- Sources lues ce jour : Légifrance, arrêté n° 83-50/A (texte en vigueur, article 1er modifié le 15 juillet 2010), L112-1 et section L131-5 à L131-7 du Code de la consommation (en vigueur depuis le 1er juillet 2016) ; Entreprendre.Service-Public.fr F23208 (vérifiée le 7 août 2026) ; Service-Public.fr F18960 (vérifiée le 26 avril 2024). Non lus : articles 2 et 3 de l'arrêté en page seule (client_error, lus dans le texte consolidé), fiche DGCCRF « L'information sur les prix » (client_error).
+- Écarté : reçu des applications de réservation valant note (aucune source) ; amende pénale ou classe de contravention (aucune dans l'arrêté) ; facture aux clients professionnels (renvoi à la question sur la facture électronique). Sujet abandonné avant rédaction : circulation d'un VTC dans les voies de bus (dépend des arrêtés locaux, jugement du tribunal administratif de Paris du 23 avril 2026 sur la rue de Rivoli).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 7 décembre 2026, 8 h 00 · Actualité VTC n° 10 (tâche du lundi)
 
 - Page : https://revision-vtc.fr/actualite/2026-12-07.html (période du 1er au 7 décembre 2026)

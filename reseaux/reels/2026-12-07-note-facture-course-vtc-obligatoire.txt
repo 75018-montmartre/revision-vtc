@@ -1,0 +1,39 @@
+RÉEL · Note de course VTC : est-elle obligatoire pour le client ?
+Page : https://revision-vtc.fr/questions/2026-12-07-note-facture-course-vtc-obligatoire.html
+
+ACCROCHE (0 à 3 s)
+  Écran : La note de course ? Seulement si on la demande ?
+  Voix : Votre client ne demande pas de note. Vous devez quand même lui en donner une ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Dès 25 € TVA comprise : obligatoire
+    Voix : Oui, si la course coûte 25 euros ou plus, TVA comprise. C'est l'arrêté du 3 octobre 1983 sur les prix de tous les services.
+  Plan 2
+    Écran : Remise avant le paiement
+    Voix : La note se remet dès la fin de la course, et en tout cas avant le paiement. Même si le client ne demande rien.
+  Plan 3
+    Écran : Sous 25 € : sur demande
+    Voix : Sous 25 euros, elle est facultative. Mais si le client la demande, vous devez la lui donner.
+  Plan 4
+    Écran : Deux exemplaires, double gardé 2 ans
+    Voix : La note se fait en deux exemplaires : l'original pour le client, le double que vous gardez 2 ans, classé par date.
+  Plan 5
+    Écran : Six mentions obligatoires
+    Voix : Elle indique notamment la date, votre nom et votre adresse, le lieu de la course, le détail du prix et le total hors taxes et TTC.
+
+CHUTE
+  Écran : 25 € ou plus : la note est due
+  Voix : Course de 25 euros ou plus : la note est due, sans attendre qu'on vous la demande. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Une course VTC de 25 € ou plus, TVA comprise, donne lieu à une note remise au client avant le paiement, même s'il ne la demande pas (arrêté n° 83-50/A du 3 octobre 1983). En dessous, elle est due seulement si le client la demande. Les six mentions et les sources :
+  https://revision-vtc.fr/questions/2026-12-07-note-facture-course-vtc-obligatoire.html
+  #examenvtc #chauffeurvtc #vtc #facture #microentrepreneur #droitdelaconsommation #cartevtc
+
+SOURCES
+  - Arrêté n° 83-50/A du 3 octobre 1983 (Légifrance) : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000494187/
+  - Code de la consommation, article L112-1 (Légifrance) : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032227360
+  - Code de la consommation, article L131-5 (Légifrance) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221091/
+  - Entreprendre.Service-Public.fr, fiche F23208 : https://entreprendre.service-public.gouv.fr/vosdroits/F23208
+  - Service-Public.fr, fiche F18960 : https://www.service-public.gouv.fr/particuliers/vosdroits/F18960
