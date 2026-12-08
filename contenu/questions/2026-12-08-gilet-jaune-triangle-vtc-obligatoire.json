@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-08",
+ "slug": "gilet-jaune-triangle-vtc-obligatoire",
+ "question": "Gilet jaune et triangle : sont-ils obligatoires dans une voiture VTC ?",
+ "reponse_courte": "Oui. Comme tout conducteur de voiture, le chauffeur VTC doit avoir à bord un triangle de présignalisation et un gilet de haute visibilité rangé à portée de main (article R416-19 du Code de la route). L'éthylotest, en revanche, n'est pas obligatoire.",
+ "sections": [
+  {
+   "titre": "Ce que dit le Code de la route",
+   "texte": [
+    "L'article R416-19 du Code de la route, dans sa version en vigueur depuis le 1er janvier 2016 (décret n° 2015-514 du 7 mai 2015), pose deux obligations. Pour le triangle de présignalisation : « En circulation, le conducteur doit disposer de ce triangle. » Pour le gilet de haute visibilité : « En circulation, le conducteur doit disposer de ce gilet à portée de main. »",
+    "Le texte ne vise pas les VTC en particulier : il s'adresse au conducteur. Les dispenses prévues ne concernent pas une voiture VTC. Pour le triangle : deux-roues et trois-roues à moteur, quadricycles à moteur non carrossés, et véhicules d'intérêt général prioritaires qui font usage de leurs avertisseurs spéciaux. Pour le gilet : véhicules agricoles, et véhicules d'intérêt général prioritaires dont les conducteurs ont une tenue de haute visibilité conforme au Code du travail ; les conducteurs de deux-roues et trois-roues gardent le gilet sur eux ou dans un rangement du véhicule. Le chauffeur VTC est donc tenu aux deux obligations dès qu'il circule, avec ou sans client à bord, puisque le texte vise tout conducteur en circulation.",
+    "Service-public.fr le dit simplement dans sa fiche sur les équipements obligatoires en voiture (vérifiée le 2 novembre 2026) : vous devez avoir dans votre voiture un gilet de haute visibilité et un triangle de présignalisation. Le gilet doit porter le marquage CE, et le triangle doit être homologué."
+   ]
+  },
+  {
+   "titre": "Quand faut-il les utiliser ?",
+   "texte": [
+    "**Le gilet** se porte dès que vous quittez la voiture immobilisée sur la chaussée ou ses abords à la suite d'un arrêt d'urgence (II de l'article R416-19). C'est pour cela qu'il doit être à portée de main : vous devez pouvoir l'enfiler avant de sortir.",
+    "**Le triangle** sert quand la voiture immobilisée sur la chaussée constitue un danger pour la circulation, notamment près d'une intersection, d'un virage, d'un sommet de côte, d'un passage à niveau ou par visibilité insuffisante. Le conducteur signale alors l'obstacle avec ses feux de détresse et le triangle (I de l'article R416-19). Le texte vise aussi le chargement tombé sur la chaussée qui ne peut pas être relevé tout de suite.",
+    "Service-public.fr précise la distance, que l'article R416-19 ne fixe pas lui-même : le triangle se place à 30 mètres ou plus de la voiture, feux de détresse allumés. La même fiche ajoute : « Vous n'êtes pas obligé de mettre en place le triangle si vous estimez que cela peut mettre votre vie en danger. »",
+    {"chiffres": {
+      "items": [
+       {"valeur": "30 m", "texte": "au moins entre la voiture immobilisée et le triangle, feux de détresse allumés"},
+       {"valeur": "135 €", "texte": "en général (amende forfaitaire de la 4e classe) pour ne pas porter le gilet ou ne pas signaler une voiture immobilisée dangereuse"},
+       {"valeur": "38 €", "texte": "au plus si vous ne présentez pas tout de suite le gilet et le triangle lors d'un contrôle"}
+      ],
+      "source": "Service-public.fr, fiche F19459 (vérifiée le 2 novembre 2026) ; Code de la route, article R416-19 (Légifrance)"
+     }}
+   ]
+  },
+  {
+   "titre": "Les amendes",
+   "texte": [
+    "Le V de l'article R416-19 prévoit deux niveaux. Ne pas porter le gilet après un arrêt d'urgence est une contravention de la 4e classe ; ne pas présignaler une voiture immobilisée qui constitue un danger, aussi. Service-public.fr indique une amende pouvant aller jusqu'à 750 €, en général une amende forfaitaire de 135 €.",
+    "Ne pas avoir le gilet à portée de main en circulation est une contravention de la 1re classe (V de l'article R416-19). Lors d'un contrôle routier, vous devez pouvoir présenter le gilet et le triangle aux forces de l'ordre ; selon service-public.fr, ne pas les présenter immédiatement est sanctionné par une amende pouvant aller jusqu'à 38 €.",
+    "**Erreur fréquente** : ranger le gilet dans le coffre, sous les bagages des clients. Le texte ne dit pas où le ranger, mais il demande que le conducteur en dispose « à portée de main » en circulation : un gilet coincé sous des valises ne l'est pas. Notre conseil : gardez-le dans l'habitacle, par exemple dans la portière ou la boîte à gants."
+   ]
+  },
+  {
+   "titre": "Cinq situations pour un chauffeur VTC",
+   "texte": [
+    {"tableau": {"legende": "Votre voiture VTC face au contrôle et à la panne : êtes-vous en règle ? (Code de la route, article R416-19 ; service-public.fr, fiche F19459)", "colonnes": ["Situation", "En règle ?"], "lignes": [
+     ["Gilet dans la portière conducteur, triangle dans le coffre, contrôle routier : vous les présentez aussitôt", "Oui"],
+     ["Gilet rangé dans le coffre sous les valises des clients", "Non, en principe : un gilet sous des valises n'est pas à portée de main (1re classe si ce n'est pas le cas)"],
+     ["Crevaison dans un virage, vous sortez sans gilet et sans poser le triangle alors que la voiture est un danger", "Non : deux manquements, chacun une contravention de la 4e classe (V de l'article R416-19)"],
+     ["Panne à un endroit où aller poser le triangle mettrait votre vie en danger : vous ne le posez pas", "Admis : service-public.fr précise que vous n'êtes pas obligé de le mettre en place dans ce cas"],
+     ["Pas d'éthylotest dans la voiture", "Oui : il n'est pas obligatoire"]
+    ]}},
+    "Le dernier cas surprend souvent : selon service-public.fr, « il n'est pas obligatoire d'avoir un éthylotest » dans sa voiture. Cela ne change rien au taux d'alcool autorisé : il est détaillé dans la question [« Alcool au volant : quel taux pour un chauffeur VTC ? »](../questions/2026-11-18-alcool-chauffeur-vtc-taux-autorise.html)."
+   ]
+  },
+  {
+   "titre": "Et les équipements propres au VTC ?",
+   "texte": [
+    "Gilet et triangle sont des obligations de tout conducteur. Une voiture VTC en ajoute d'autres, propres au métier, traitées dans d'autres questions : [la vignette VTC](../questions/2026-11-03-vignette-vtc-ou-la-coller.html), [la carte professionnelle](../questions/2026-11-09-carte-vtc-ou-la-placer.html) et [le justificatif de réservation](../questions/2026-11-11-justificatif-reservation-vtc-mentions.html).",
+    "En hiver, la voiture doit aussi être équipée dans les communes de montagne listées par arrêté du préfet : voyez [« Pneus hiver ou chaînes : sont-ils obligatoires pour un VTC ? »](../questions/2026-12-06-pneus-hiver-chaines-vtc-obligatoire.html). Avant de prendre la route, un coup d'œil suffit : gilet à portée de main, triangle à bord, feux de détresse en état de marche."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Le chauffeur VTC doit avoir à bord un triangle de présignalisation et un gilet de haute visibilité à portée de main, avec ou sans client (article R416-19 du Code de la route).",
+  "Ne pas porter le gilet après un arrêt d'urgence ou ne pas signaler une voiture immobilisée dangereuse coûte en général une amende forfaitaire de 135 € ; ne pas présenter tout de suite gilet et triangle lors d'un contrôle, jusqu'à 38 €.",
+  "L'éthylotest n'est pas obligatoire dans la voiture, selon service-public.fr."
+ ],
+ "fiches": [["C5.1", "Avant de partir : vérifications et équipements"], ["C6.1", "Protéger, alerter, secourir"]],
+ "sources": [
+  {"nom": "Code de la route, article R416-19 (Légifrance, en vigueur depuis le 1er janvier 2016, modifié par le décret n° 2015-514 du 7 mai 2015)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704", "date": "8 décembre 2026"},
+  {"nom": "Service-public.fr, « Équipements obligatoires en voiture : gilet de sécurité, triangle… » (fiche F19459, vérifiée le 2 novembre 2026)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459", "date": "8 décembre 2026"}
+ ],
+ "verifie": "8 décembre 2026"
+}

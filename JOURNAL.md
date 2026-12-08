@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 8 décembre 2026, 9 h 04 · Question VTC du jour
+
+- Question : « Gilet jaune et triangle : sont-ils obligatoires dans une voiture VTC ? »
+- Page : https://revision-vtc.fr/questions/2026-12-08-gilet-jaune-triangle-vtc-obligatoire.html
+- Réponse courte : oui. Comme tout conducteur de voiture, le chauffeur VTC doit avoir à bord un triangle de présignalisation et un gilet de haute visibilité rangé à portée de main (article R416-19 du Code de la route). L'éthylotest, en revanche, n'est pas obligatoire.
+- Nouveau (premier contenu du site sur le gilet et le triangle, fiche C5.1) : R416-19 (I, II, III, V : 4e classe pour ne pas porter le gilet ou ne pas présignaler, 1re classe pour le gilet hors de portée de main), dispenses exactes, 30 m et tolérance « vie en danger » (service-public.fr), 135 € et 38 €, éthylotest non obligatoire, tableau de cinq situations.
+- Infographie : chiffres clés (30 m, 135 €, 38 €). Script du réel : `reseaux/reels/2026-12-08-gilet-jaune-triangle-vtc-obligatoire.txt`.
+- Relecture indépendante : toutes les règles, classes, montants, citations et la date de version confirmées, 0 contredite ; corrigés : dispenses ventilées entre triangle et gilet, « ou » au lieu de « et » pour la 4e classe, deux manquements distincts dans le tableau, « pas dans le coffre » présenté comme conseil, script (gilet et triangle séparés, 30 m attribués à service-public.fr, tolérance « vie en danger »).
+- Sources lues ce jour : Légifrance, article R416-19 du Code de la route (en vigueur depuis le 1er janvier 2016, décret n° 2015-514) ; Service-Public.fr F19459 (vérifiée le 2 novembre 2026). Non lus : fiche DGCCRF « Gilet et triangle de sécurité » (client_error).
+- Écarté : montant pour un triangle absent du véhicule (le V de R416-19 ne vise pas le 2e alinéa du I). Sujet abandonné avant rédaction : géolocalisation des VTC dans les applications avant réservation (III 1° de L3120-2 jugé contraire au droit de l'Union par le Conseil d'État le 9 mars 2016, n° 388213, faute de notification à la Commission ; R3124-11 l'exclut de la 5e classe alors qu'une réponse ministérielle du 22 mai 2025 dit le contraire : réponse non certaine).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 7 décembre 2026, 10 h 33 · Article n° 20 (tâche tous les deux jours)
 
 - Titre : « Protection sociale du chauffeur VTC indépendant : arrêt maladie, retraite, accident, chômage »

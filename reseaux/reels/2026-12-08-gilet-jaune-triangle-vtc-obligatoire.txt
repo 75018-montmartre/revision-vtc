@@ -1,0 +1,36 @@
+RÉEL · Gilet jaune et triangle : sont-ils obligatoires dans une voiture VTC ?
+Page : https://revision-vtc.fr/questions/2026-12-08-gilet-jaune-triangle-vtc-obligatoire.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Votre gilet jaune est dans le coffre ?
+  Voix : Chauffeur VTC : votre gilet jaune est dans le coffre ? Mauvaise idée.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Gilet + triangle : obligatoires
+    Voix : Le Code de la route, article R416-19, l'impose à tout conducteur de voiture, donc au chauffeur VTC : un triangle à bord, et un gilet de haute visibilité.
+  Plan 2
+    Écran : Le gilet : à portée de main
+    Voix : Le gilet doit être à portée de main en circulation. Coincé sous les valises des clients dans le coffre, il ne l'est pas.
+  Plan 3
+    Écran : Gilet avant de sortir, triangle à 30 m
+    Voix : Arrêt d'urgence : gilet sur le dos avant de sortir. Voiture dangereuse pour la circulation : feux de détresse et triangle, à 30 mètres ou plus selon service-public.fr, sauf si le poser met votre vie en danger.
+  Plan 4
+    Écran : En général 135 €
+    Voix : Ne pas porter le gilet, ou ne pas signaler une voiture immobilisée dangereuse : contravention de quatrième classe, en général 135 euros d'amende forfaitaire.
+  Plan 5
+    Écran : L'éthylotest ? Pas obligatoire
+    Voix : Et l'éthylotest ? Selon service-public.fr, il n'est pas obligatoire d'en avoir un dans sa voiture.
+
+CHUTE
+  Écran : Gilet dans l'habitacle, triangle à bord
+  Voix : Gilet dans l'habitacle, triangle à bord, avec ou sans client. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Le chauffeur VTC doit avoir à bord un triangle de présignalisation et un gilet de haute visibilité à portée de main (article R416-19 du Code de la route). Les amendes, cinq situations expliquées et les sources :
+  https://revision-vtc.fr/questions/2026-12-08-gilet-jaune-triangle-vtc-obligatoire.html
+  #examenvtc #chauffeurvtc #vtc #codedelaroute #securiteroutiere #giletjaune #permisdeconduire
+
+SOURCES
+  - Code de la route, article R416-19 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704
+  - Service-public.fr, fiche F19459 : https://www.service-public.gouv.fr/particuliers/vosdroits/F19459
