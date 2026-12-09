@@ -361,7 +361,7 @@
    "source": "Code des transports",
    "theme": "conducteur",
    "titre": "La formation continue tous les cinq ans",
-   "en_clair": "Tout conducteur suit tous les cinq ans un stage de formation continue dans un centre agréé. Il reçoit une attestation valable cinq ans, nécessaire au renouvellement de la carte.",
+   "en_clair": "Formation continue VTC : tout chauffeur VTC, taxi ou de deux-roues motorisé suit tous les cinq ans un stage dans un centre agréé et reçoit une attestation valable cinq ans, nécessaire au renouvellement de la carte.",
    "concretement": "Le contenu du stage (14 heures) est fixé par l'arrêté du 11 août 2017.",
    "fiches": [
     [
@@ -758,8 +758,8 @@
    "source": "Code des transports",
    "theme": "vehicule",
    "titre": "Le nombre de places et les critères du véhicule",
-   "en_clair": "Une VTC compte de 4 à 9 places, conducteur compris. Un arrêté fixe les dimensions, la puissance minimales et l'âge maximal des véhicules, sauf pour les hybrides et électriques.",
-   "concretement": "Les critères chiffrés figurent dans l'arrêté du 26 mars 2015.",
+   "en_clair": "Voiture VTC : au moins 4 et au plus 9 places, conducteur compris. Un arrêté fixe les dimensions et la puissance minimales et l'âge maximal du véhicule, sauf pour les hybrides et électriques.",
+   "concretement": "Une berline de 5 places, conducteur compris, peut servir de VTC ; un minibus de 10 places, conducteur compris, ne le peut pas. Les critères chiffrés (âge, longueur, largeur, puissance) figurent dans l'arrêté du 26 mars 2015.",
    "fiches": [
     [
      "G2.2",
@@ -806,8 +806,8 @@
    "source": "Code des transports",
    "theme": "vehicule",
    "titre": "La vignette VTC",
-   "en_clair": "Les VTC portent une signalétique distinctive délivrée par l'Imprimerie nationale. Une signalétique temporaire est prévue en attendant les vignettes définitives.",
-   "concretement": "Rouler sans vignette, ou avec une vignette mal utilisée, est une contravention de 4e classe (R3124-6).",
+   "en_clair": "Vignette VTC : chaque voiture VTC porte une signalétique distinctive, définie par arrêté et délivrée par l'Imprimerie nationale. Une signalétique temporaire est prévue pour un véhicule utilisé à titre exceptionnel, juste inscrit au registre ou après une mise à jour du registre.",
+   "concretement": "En attendant les vignettes définitives, une vignette temporaire est imprimée sur papier libre à partir d'un exemplaire envoyé par voie électronique par l'Imprimerie nationale ; elle vaut trente jours ouvrés au plus (arrêté du 6 avril 2017). Rouler sans vignette, ou avec une vignette mal utilisée, est une contravention de 4e classe (R3124-6).",
    "fiches": [
     [
      "G3.1",
