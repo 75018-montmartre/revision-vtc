@@ -6,6 +6,17 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 9 décembre 2026, 10 h 35 · Article n° 21 (tâche tous les deux jours)
+
+- Titre : « Formation VTC : obligatoire ou non, prix, durée et financement par le CPF en 2027 »
+- Page : https://revision-vtc.fr/dossiers/formation-vtc-prix-duree-financement-cpf.html
+- En bref : la formation avant l'examen n'est pas obligatoire (« fortement recommandée », F31027) ; 50 à 300 heures et 400 € à 3 000 € environ, dans un centre agréé par le préfet pour cinq ans (R3120-9). Le CPF (500 € par an, 5 000 € au plus) peut la financer, mais depuis le 26 février 2026 il ne paie pas plus de 1 500 € pour une certification du répertoire spécifique (décret n° 2026-127), dont l'habilitation VTC (RS5637, enregistrée jusqu'au 31 décembre 2026, remplacée par RS7924). Participation forfaitaire de 150 € depuis le 2 avril 2026 (décret n° 2026-234), sauf exonération ; majoration prévue par le PLF 2027 présentée comme projet. AIF de France Travail pour les demandeurs d'emploi.
+- Nouveau : premier contenu du site sur le financement de la formation initiale (le guide du budget n'y consacrait qu'un paragraphe) ; exemple de la CMA Grand Est (161 h à 15 €/h, soit 2 415 €) ; qualification des formateurs (annexe de l'arrêté du 11 août 2017 sur l'agrément) ; six questions à poser au centre.
+- Infographies : 2 (chiffres clés prix et durée ; barres « ce que paie le CPF » pour 400 €, 2 415 € et 3 000 €) et un encadré idée reçue, un encadré avantages / limites. Pas de photo.
+- Relecture indépendante : 43 points, calculs confirmés ; corrigé à sa demande : participation de 150 € datée (indexée chaque 1er janvier, projet de majoration visant aussi les demandes validées depuis le 2 octobre 2026), exonérations « notamment », qualification des formateurs limitée à la réglementation du T3P, condition de CFP retirée du crédit CPF des indépendants, source des 14 heures (arrêté du 11 août 2017), frais non compris limités à ceux de la fiche CMA.
+- Écarté : montant 2026-2027 des droits d'examen (pages des CMA non lues ce jour, renvoi au guide du budget) ; adoption par le Sénat de l'article du PLF 2027 sur le CPF (sources non officielles seulement).
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 9 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Refuser un client en VTC : quand est-ce une discrimination punie par la loi ? »
