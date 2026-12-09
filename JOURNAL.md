@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 9 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Refuser un client en VTC : quand est-ce une discrimination punie par la loi ? »
+- Page : https://revision-vtc.fr/questions/2026-12-09-discrimination-client-vtc-refus-course.html
+- Réponse courte : quand le refus est fondé sur l'un des critères de l'article 225-1 du Code pénal (origine, sexe, handicap, nom, lieu de résidence, âge, religion, langue parlée…). Refuser un service pour l'un de ces motifs est puni de 3 ans d'emprisonnement et de 45 000 € d'amende (article 225-2).
+- Nouveau (premier contenu du site sur les discriminations, fiches A7.1, A6.3, A6.2) : versions de 225-1 (1er septembre 2022), 225-2 (29 janvier 2017) et 225-4 (14 mai 2009) ; 1° et 4° de 225-2 ; liste des 25 critères de service-public.fr ; peine aggravée de 5 ans et 75 000 € (lieu accueillant du public), personnes morales (225 000 € et 375 000 € au plus) ; plainte dans les 6 ans, Défenseur des droits (3928) ; tableau de quatre situations ; lien avec l'épreuve A (arrêté du 6 avril 2017, article 2).
+- Infographie : chiffres clés (45 000 €, 75 000 €, 6 ans). Script du réel : `reseaux/reels/2026-12-09-discrimination-client-vtc-refus-course.txt`.
+- Relecture indépendante : 34 affirmations confirmées sur 36, 0 contredite ; corrigés à sa demande : « trajet » remplacé par « distance », avec réserve sur le critère du lieu de résidence (tableau, À retenir, réel) ; amende des personnes morales présentée comme un maximum ; précision qu'aucun texte cité ne dit si une voiture VTC est un lieu accueillant du public ; nom du client « peut s'afficher » dans l'application ; légende du réel (« encourus »). Non trouvés : les numéros de fiches du livre (vérifiés dans fiches.json).
+- Sources lues ce jour : Légifrance, section « Des discriminations » du Code pénal (en vigueur au 8 décembre 2026 ; mentions de version et structure lues, texte des 1° et 4° de 225-2 confirmé aussi sur deux reproductions concordantes) ; Service-public.fr F19448 (vérifiée le 10 mars 2026) ; Justice.fr « Faire face à une discrimination » (mise à jour le 10 mars 2026). Arrêté du 6 avril 2017, article 2 : copie du wiki, confirmée sur Légifrance par la veille du wiki de ce matin.
+- Écarté : article 225-3 (exceptions, non lu) ; question de savoir si une voiture VTC est un « lieu accueillant du public » (aucun texte) ; lien avec l'honorabilité (la discrimination ne figure pas dans la liste de R3120-8).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 9 décembre 2026, 8 h 10 · Veille du wiki (tâche du mercredi)
 
 - **PROBLÈME : 54 textes sur 78 confirmés identiques sur une version actuelle de Légifrance ; 24 non lus en version actuelle** (pages actuelles refusées, client_error répétés en deux passes, puis quota de recherches web épuisé). Date « vérifié » laissée au 25 octobre 2026.
