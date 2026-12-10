@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-10",
+ "slug": "controle-vtc-agent-civil-incognito",
+ "question": "Contrôle VTC en civil : l'agent doit-il dire tout de suite qu'il est agent ?",
+ "reponse_courte": "Non, pas quand la preuve d'un délit en dépend. Depuis le 27 juin 2026, les agents habilités peuvent ne révéler leur qualité qu'au moment où ils informent le chauffeur de l'infraction constatée, par exemple une prise en charge sans réservation (article L3124-13 du Code des transports).",
+ "sections": [
+  {
+   "titre": "La règle : l'article L3124-13 du Code des transports",
+   "texte": [
+    "L'article L3124-13 du Code des transports dit : « Lorsque l'établissement de la preuve d'un des délits définis au présent chapitre en dépend, les agents habilités à constater des infractions au titre du présent code peuvent ne décliner leur qualité qu'au moment où ils informent la personne contrôlée de la constatation de l'infraction. »",
+    "Cet article a été rétabli par l'article 28 de la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, publiée au Journal officiel du 26 juin 2026. Sa version actuelle est en vigueur depuis le 27 juin 2026.",
+    "En clair : quand la preuve d'un délit en dépend, un agent de contrôle n'est pas obligé de se présenter comme agent avant d'avoir constaté ce délit. Il peut ne révéler sa qualité qu'au moment où il vous annonce l'infraction. L'article fixe seulement ce moment ; il ne détaille pas la manière dont le contrôle se déroule. C'est ce qu'on appelle souvent le contrôle « incognito » ou « contrôle mystère »."
+   ]
+  },
+  {
+   "titre": "Trois conditions écrites dans le texte",
+   "texte": [
+    "L'article ne vaut pas pour tous les contrôles. Il pose trois conditions :",
+    "**Un délit**, et seulement un délit « défini au présent chapitre », c'est-à-dire le chapitre IV « Sanctions administratives et sanctions pénales » du titre du Code des transports consacré aux transports publics particuliers (articles L3124-1 à L3124-13). Une simple contravention n'est pas visée par l'article.",
+    "**La preuve en dépend** : l'agent ne peut se taire sur sa qualité que lorsque l'établissement de la preuve du délit en dépend.",
+    "**Des agents habilités** à constater des infractions au titre du Code des transports. Ils déclinent leur qualité au plus tard au moment où ils informent la personne contrôlée de la constatation de l'infraction."
+   ]
+  },
+  {
+   "titre": "Quels délits pour un chauffeur VTC ?",
+   "texte": [
+    "Deux articles du chapitre visent directement l'activité VTC, et punissent chacun de trois ans d'emprisonnement et de 45 000 € d'amende depuis la loi du 25 juin 2026 :",
+    "**L'article L3124-12** : louer une voiture « à la place » sans réservation préalable, prendre en charge un client sur la voie publique sans réservation préalable, démarcher un client pour une telle prise en charge, proposer à la vente ou promouvoir une offre de prise en charge sans réservation, ou réaliser ou faire réaliser des courses quand le conducteur n'a pas la carte professionnelle correspondant à l'activité.",
+    "Le démarchage et la promotion d'une offre sans réservation sont des délits depuis le 27 juin 2026 ; auparavant, l'article L3124-12 ne visait, parmi ces interdictions, que la location « à la place » et la prise en charge sans réservation.",
+    "**L'article L3124-7** : exercer l'activité d'exploitant de VTC sans être inscrit au registre des VTC.",
+    "Les peines complémentaires et l'amende forfaitaire de 500 € sont détaillées dans notre question [« Maraude VTC : quelle sanction pour un client pris sans réservation ? »](2026-11-19-maraude-vtc-sanction.html)."
+   ]
+  },
+  {
+   "titre": "Cinq situations, ce que dit le texte",
+   "texte": [
+    {
+     "tableau": {
+      "legende": "Le contrôle incognito selon la situation (Code des transports, articles L3120-2, L3124-12, L3124-13 et R3124-11)",
+      "colonnes": [
+       "Situation",
+       "Qualification",
+       "L'article L3124-13 peut-il s'appliquer ?"
+      ],
+      "lignes": [
+       [
+        "Une personne vous fait signe dans la rue et vous la faites monter sans réservation",
+        "Délit : prise en charge sans réservation préalable (L3124-12)",
+        "Oui, si la preuve du délit en dépend"
+       ],
+       [
+        "À la sortie d'une gare, vous proposez « une course ? » à un voyageur",
+        "Délit : démarchage d'un client (L3124-12)",
+        "Oui, si la preuve du délit en dépend"
+       ],
+       [
+        "Une personne vous demande de la prendre tout de suite ; vous refusez faute de réservation",
+        "Aucune des interdictions de l'article L3120-2 n'est méconnue",
+        "Sans objet : le refus lui-même n'est pas une infraction"
+       ],
+       [
+        "Vous tournez dans un quartier animé en quête de clients, sans prendre personne",
+        "Contravention de la cinquième classe (R3124-11), pas un délit du chapitre",
+        "Non visé : l'article ne parle que des délits"
+       ],
+       [
+        "Vous attendez votre client devant l'aéroport plus longtemps que la durée permise",
+        "Contravention de la cinquième classe (R3124-11)",
+        "Non visé : l'article ne parle que des délits"
+       ]
+      ]
+     }
+    },
+    "Les deux dernières lignes ne veulent pas dire que ces comportements sont permis : ce sont des contraventions de la cinquième classe (article R3124-11). Elles veulent seulement dire que l'article L3124-13 ne les mentionne pas."
+   ]
+  },
+  {
+   "titre": "Erreur fréquente : « il ne m'a pas dit qu'il était agent »",
+   "texte": [
+    "Beaucoup de chauffeurs pensent qu'un contrôle ne compte pas si l'agent ne s'est pas présenté avant la course. Pour les délits du chapitre, le texte en vigueur depuis le 27 juin 2026 dit le contraire : le texte autorise l'agent à ne décliner sa qualité qu'au moment où il vous informe de la constatation de l'infraction, quand la preuve en dépend.",
+    "La seule protection fiable reste donc la règle de base : aucun client sans réservation préalable, aucune proposition de course aux passants, et votre carte professionnelle à jour. Ce qui vaut justificatif de réservation est détaillé dans notre question [« Justificatif de réservation VTC : quelles sont les mentions obligatoires ? »](2026-11-11-justificatif-reservation-vtc-mentions.html), et le mot « contrôle mystère » figure dans notre [lexique du VTC](../dossiers/lexique-vtc-mots-du-metier.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Depuis le 27 juin 2026, quand la preuve d'un délit prévu aux articles L3124-1 à L3124-13 du Code des transports en dépend, les agents habilités peuvent ne révéler leur qualité qu'au moment où ils informent le chauffeur de l'infraction (article L3124-13).",
+  "Pour un chauffeur VTC, les délits concernés sont notamment la prise en charge sans réservation préalable, le démarchage et la conduite sans carte professionnelle (L3124-12), ainsi que l'exercice sans inscription au registre (L3124-7) : trois ans d'emprisonnement et 45 000 € d'amende.",
+  "L'article ne vise que les délits : circuler en quête de clients ou attendre trop longtemps devant un aéroport sont des contraventions de la cinquième classe, qu'il ne mentionne pas."
+ ],
+ "wiki": [
+  "l3124-13",
+  "l3124-12",
+  "l3124-7",
+  "l3120-2",
+  "r3124-11"
+ ],
+ "fiches": [
+  [
+   "A5.3",
+   "Le contrôle incognito"
+  ],
+  [
+   "A3.6",
+   "Le client qui hèle et la fausse réservation"
+  ],
+  [
+   "A5.6",
+   "Exercer sans carte ou sans inscription"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, section « Dispositions communes », articles L3124-11 à L3124-13 (Légifrance, version en vigueur au 5 novembre 2026 ; L3124-12 et L3124-13 en vigueur depuis le 27 juin 2026, modifiés par la loi n° 2026-534, art. 28)",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000029530888",
+   "date": "10 décembre 2026"
+  },
+  {
+   "nom": "Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, article 28 (texte publié au Journal officiel du 26 juin 2026, copie diffusée par l'AFG)",
+   "url": "https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf",
+   "date": "10 décembre 2026"
+  },
+  {
+   "nom": "Code des transports, articles L3124-13, L3124-7 et L3120-2, textes recopiés de Légifrance dans le wiki du site (confirmés sur une version actuelle le 9 décembre 2026)",
+   "url": "https://revision-vtc.fr/wiki/l3124-13.html",
+   "date": "10 décembre 2026"
+  },
+  {
+   "nom": "Code des transports, article R3124-11, texte recopié de Légifrance dans le wiki du site (confirmé le 2 décembre 2026)",
+   "url": "https://revision-vtc.fr/wiki/r3124-11.html",
+   "date": "10 décembre 2026"
+  }
+ ],
+ "verifie": "10 décembre 2026"
+}

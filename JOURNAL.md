@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 10 décembre 2026, 9 h 00 · Question VTC du jour
+
+- Question : « Contrôle VTC en civil : l'agent doit-il dire tout de suite qu'il est agent ? »
+- Page : https://revision-vtc.fr/questions/2026-12-10-controle-vtc-agent-civil-incognito.html
+- Réponse courte : non, pas quand la preuve d'un délit en dépend. Depuis le 27 juin 2026, les agents habilités peuvent ne révéler leur qualité qu'au moment où ils informent le chauffeur de l'infraction constatée, par exemple une prise en charge sans réservation (article L3124-13 du Code des transports).
+- Nouveau (premier contenu du site consacré à L3124-13, fiche A5.3) : texte de l'article rétabli par l'article 28 de la loi n° 2026-534, ses trois conditions (délit du chapitre IV, preuve qui en dépend, agents habilités), délits visés pour un VTC (L3124-12 et L3124-7, 3 ans et 45 000 €), démarchage et promotion devenus délits le 27 juin 2026, tableau de cinq situations (délit ou contravention de 5e classe non visée par l'article).
+- Infographie : non (aucun chiffre nouveau à comparer ; les peines sont déjà illustrées sur la question de la maraude). Script du réel : `reseaux/reels/2026-12-10-controle-vtc-agent-civil-incognito.txt`.
+- Relecture indépendante : 26 affirmations confirmées, 0 contredite, 4 non trouvées ; corrigés ou retirés : exemple de l'agent qui « demande une course comme un passant » (le texte ne règle que le moment où l'agent se présente), « aucune infraction à constater » remplacé par « le refus lui-même n'est pas une infraction » (page et réel), formulation de l'erreur fréquente, renvoi aux articles L3124-1 à L3124-13 ; ajouté : démarchage et promotion délits depuis le 27 juin 2026 ; accroche du réel reformulée.
+- Sources lues ce jour : Légifrance, section « Dispositions communes » L3124-11 à L3124-13 (version en vigueur au 5 novembre 2026 : L3124-12 et L3124-13 en vigueur depuis le 27 juin 2026) ; loi n° 2026-534 du 25 juin 2026, article 28 (texte du JO, copie de l'AFG). Textes du wiki : L3124-13, L3124-12, L3124-7, L3120-2 (veille du 9 décembre), R3124-11 (veille du 2 décembre ; confirmé par la relecture sur le recueil du ministère). Non lus : pages article par article de Légifrance, vie-publique.fr et economie.gouv.fr (client_error ou erreur du serveur).
+- Écarté : ce que l'agent peut faire pendant le contrôle (se faire passer pour un client : non écrit dans le texte) ; loyauté de la preuve et provocation (jurisprudence) ; état du droit avant le 27 juin 2026. Sujets abandonnés avant rédaction : fumer dans un VTC (cas des clients majeurs non tranché par un texte lu : voiture VTC « lieu de travail » ou non) ; taximètre et lumineux sur une VTC (déjà traités par le guide « Taxi ou VTC »).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 9 décembre 2026, 10 h 35 · Article n° 21 (tâche tous les deux jours)
 
 - Titre : « Formation VTC : obligatoire ou non, prix, durée et financement par le CPF en 2027 »

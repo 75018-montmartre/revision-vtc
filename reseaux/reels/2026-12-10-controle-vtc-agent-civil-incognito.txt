@@ -1,0 +1,38 @@
+RÉEL · Contrôle VTC en civil : l'agent doit-il dire qu'il est agent ?
+Page : https://revision-vtc.fr/questions/2026-12-10-controle-vtc-agent-civil-incognito.html
+Durée visée : 35 à 40 secondes
+
+ACCROCHE (0 à 3 s)
+  Texte à l'écran : Contrôle VTC : l'agent se présente parfois à la fin
+  Voix : Un agent de contrôle peut, dans certains cas, ne se présenter qu'à la fin.
+
+DÉROULÉ
+  Plan 1
+    Texte à l'écran : Article L3124-13, depuis le 27 juin 2026
+    Voix : Depuis le 27 juin 2026, l'article L3124-13 du Code des transports le permet.
+  Plan 2
+    Texte à l'écran : Il se présente à la fin
+    Voix : Quand la preuve d'un délit en dépend, l'agent peut ne dire qui il est qu'au moment où il vous annonce l'infraction.
+  Plan 3
+    Texte à l'écran : Client pris sans réservation : délit
+    Voix : Faire monter quelqu'un sans réservation préalable, ou démarcher un passant, c'est un délit.
+  Plan 4
+    Texte à l'écran : 3 ans et 45 000 € au plus
+    Voix : Jusqu'à trois ans d'emprisonnement et 45 000 euros d'amende.
+  Plan 5
+    Texte à l'écran : Refuser n'est pas une infraction
+    Voix : Refuser une course faute de réservation, ce n'est pas une infraction.
+
+CHUTE
+  Texte à l'écran : Pas de réservation, pas de course
+  Voix : Pas de réservation préalable, pas de course. Réponse complète et sources sur revision-vtc.fr.
+
+LÉGENDE DE PUBLICATION
+  Depuis le 27 juin 2026, quand la preuve d'un délit en dépend, un agent de contrôle peut ne révéler sa qualité qu'au moment où il vous informe de l'infraction (article L3124-13 du Code des transports). Prendre un client sans réservation préalable est un délit : 3 ans d'emprisonnement et 45 000 € d'amende au plus. Cinq situations expliquées sur revision-vtc.fr.
+  #examenvtc #chauffeurvtc #vtc #controlevtc #maraude #codedestransports #cartevtc
+  https://revision-vtc.fr/questions/2026-12-10-controle-vtc-agent-civil-incognito.html
+
+SOURCES
+  - Code des transports, articles L3124-11 à L3124-13 (Légifrance) : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000029530888
+  - Loi n° 2026-534 du 25 juin 2026, article 28 (texte publié au Journal officiel du 26 juin 2026) : https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf
+  - Code des transports, articles L3124-13, L3124-7, L3120-2 et R3124-11 (wiki du site) : https://revision-vtc.fr/wiki/l3124-13.html
