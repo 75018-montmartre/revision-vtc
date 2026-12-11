@@ -6,6 +6,16 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 11 décembre 2026, 10 h 40 · Article n° 22 (tâche tous les deux jours)
+
+- Titre : « Commission Uber, Bolt, Heetch : combien les plateformes VTC prennent sur chaque course en 2026 »
+- Page : https://revision-vtc.fr/dossiers/commission-plateformes-vtc-uber-bolt-heetch.html
+- En bref : aucun texte ne fixe la commission (« cette commission peut varier selon la plateforme », F31027). Au 11 décembre 2026, Bolt annonce 24 % du prix final de chaque course, Heetch 18 % (variable de 0 à 23 % hors taxes pour les indépendants depuis le 29 avril 2024), Uber des frais de service variables de 3 % à 45 % (annoncés le 7 novembre 2024), sans moyenne publiée. Commission déduite, une course rapporte au moins 9 €, avec 1 € par km et 30 € par heure d'activité (décisions de l'ARPE publiées au JO du 26 mars 2024) ; le prix minimal garanti est affiché commission déduite avant chaque course (L1326-2). Exception signalée par le rapport de novembre 2026 : chauffeurs de flotte, accords plus appliqués par la plupart des plateformes depuis l'été 2025.
+- Nouveau : premier contenu du site consacré à la commission ; tableau des taux annoncés et de ce sur quoi ils portent ; calculs (course de 20 € à 3, 18, 24 et 45 % ; seuils où le minimum de 9 € s'applique : 10,98 €, 11,84 €, 16,36 € ; commission annuelle pour 47 000 € reçus : 10 317 €, 11 750 €, 14 842 €) ; position de la Direction de la sécurité sociale sur la commission et les cotisations (rapport de novembre 2026) ; méthode pour recalculer son taux.
+- Infographies : 3 (barres « course de 20 € », chiffres clés 9 € / 1 € / 30 €, barres « commission sur l'année ») et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : tous les calculs confirmés, aucune affirmation contredite ; corrigés à sa demande : fonctionnement de la garantie horaire (approche comptée selon le rapport ; calcul mensuel attribué aux pages d'Uber et de Heetch), contexte du « environ 20 % » (chauffeurs de flotte), source des 7,65 € (A17305), montants fixes par catégorie du guide Bolt signalés, numéros de page du rapport retirés.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 11 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Flashé avec une voiture VTC de société : faut-il désigner le conducteur ? »
