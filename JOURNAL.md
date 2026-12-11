@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 11 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Flashé avec une voiture VTC de société : faut-il désigner le conducteur ? »
+- Page : https://revision-vtc.fr/questions/2026-12-11-flashe-radar-vtc-societe-designer-conducteur.html
+- Réponse courte : oui. Si la voiture est au nom d'une société (SASU, EURL…), son représentant légal doit désigner le conducteur, lui-même compris, dans les 45 jours (article L121-6 du Code de la route). À défaut, la société s'expose à une amende forfaitaire de 675 € quand l'infraction est une contravention.
+- Nouveau (premier contenu du site sur la désignation du conducteur, fiches C7.1, C7.3, B1.4, B1.2) : L121-6 dans sa version du 31 décembre 2025 (loi n° 2025-622, nouvel alinéa sur la personne physique ayant immatriculé le véhicule en tant que personne morale) ; montants de service-public.fr (675 €, 1 000 €, 3 750 €, 7 500 €, 750 € pour le représentant légal, 135 € pour la personne physique) ; cumul avec l'amende initiale et réorientation des points (ANTAI) ; cas du micro-entrepreneur (ANTAI, Cass. 21 avril 2020, n° 19-86.467) ; tableau de cinq situations.
+- Infographie : chiffres clés (45 jours, 675 €, 3 750 €). Script du réel : `reseaux/reels/2026-12-11-flashe-radar-vtc-societe-designer-conducteur.txt`.
+- Relecture indépendante : 41 affirmations confirmées, 0 contredite, 2 non trouvées ; corrigés : « président de SASU ou gérant d'EURL » remplacé par le « dirigeant » de service-public.fr, définition du micro-entrepreneur sourcée (fiche F37398), plan 5 du réel complété (immatriculation en tant que personne morale). Retirés avant relecture : « erreur la plus fréquente », « beaucoup de présidents de SASU l'ignorent » (non sourcés).
+- Sources lues ce jour : Légifrance, article L121-6 du Code de la route (en vigueur depuis le 31 décembre 2025) ; service-public.fr F31882 (reprise sur justice.fr, mise à jour le 29 décembre 2025) ; ANTAI « Vous êtes un professionnel » et « La réglementation » ; service-public.fr F37398 (vérifiée le 16 octobre 2026). Non lus : arrêté du 13 octobre 2021 (client_error), page de la DREETS Normandie lue mais non citée (références de 2016).
+- Écarté : montants minoré et majoré (450 € et 1 875 €, ANTAI seule) ; cas de la voiture louée à une société de location (non tranché par les sources citées). Sujets abandonnés avant rédaction : compte bancaire dédié du micro-entrepreneur VTC (dépend de la nature artisanale ou commerciale de l'activité : service-public.fr dit « secteur artisanal », Bpifrance « artisanale » ou « commerciale » selon l'effectif ; L613-10 du Code de la sécurité sociale non lu, client_error) ; société VTC sans carte professionnelle (aucune source ne le dit explicitement).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 10 décembre 2026, 9 h 00 · Question VTC du jour
 
 - Question : « Contrôle VTC en civil : l'agent doit-il dire tout de suite qu'il est agent ? »

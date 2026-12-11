@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-11",
+ "slug": "flashe-radar-vtc-societe-designer-conducteur",
+ "question": "Flashé avec une voiture VTC de société : faut-il désigner le conducteur ?",
+ "reponse_courte": "Oui. Si la voiture est au nom d'une société (SASU, EURL…), son représentant légal doit désigner le conducteur, lui-même compris, dans les 45 jours (article L121-6 du Code de la route). À défaut, la société s'expose à une amende forfaitaire de 675 € quand l'infraction est une contravention.",
+ "sections": [
+  {
+   "titre": "La règle : 45 jours pour donner le nom du conducteur",
+   "texte": [
+    "L'article L121-6 du Code de la route, dans sa version en vigueur depuis le 31 décembre 2025 (loi n° 2025-622 du 9 juillet 2025, article 6), vise les infractions constatées par un appareil de contrôle automatique, comme un radar. Quand la voiture a pour titulaire du certificat d'immatriculation une personne morale, ou qu'elle est détenue par une personne morale, « le représentant légal de cette personne morale doit indiquer » l'identité et l'adresse de la personne physique qui conduisait.",
+    "Le délai est de 45 jours « à compter de l'envoi ou de la remise de l'avis d'infraction ». La désignation se fait par lettre recommandée avec demande d'avis de réception ou de façon dématérialisée. Selon l'ANTAI (Agence nationale de traitement automatisé des infractions), elle peut se faire en ligne et gratuitement sur son site, ou par lettre recommandée avec avis de réception avec le formulaire joint à l'avis.",
+    "Pour un chauffeur VTC, cela concerne la voiture immatriculée au nom de sa société : SASU, EURL ou toute autre société. Service-public.fr s'adresse au « dirigeant » : si vous dirigez la société qui possède la voiture, l'obligation est la vôtre."
+   ]
+  },
+  {
+   "titre": "Vous conduisiez vous-même ? Désignez-vous",
+   "texte": [
+    "**Erreur à éviter** : croire que la règle ne vise que les salariés. Service-public.fr est clair : si c'est vous qui conduisiez, vous devez faire la désignation « en vous désignant vous-même comme conducteur ». L'ANTAI dit la même chose pour le représentant légal.",
+    "Quand un conducteur est désigné, l'avis de contravention et le retrait de points éventuel sont réorientés vers la personne désignée (ANTAI). L'ANTAI précise que si le représentant légal qui conduisait ne se désigne pas, son permis ne pourra pas faire l'objet d'un retrait de points ; la société reçoit alors un avis de contravention pour non-désignation.",
+    "Les infractions concernées sont celles relevées par un appareil de contrôle automatique homologué. Service-public.fr cite le non-respect des signalisations imposant l'arrêt (feu rouge, stop…) et le non-respect des vitesses maximales autorisées."
+   ]
+  },
+  {
+   "titre": "Ne pas désigner : 675 € pour la société",
+   "texte": [
+    "Le fait de ne pas désigner est puni de l'amende prévue pour les contraventions de la quatrième classe, ou de la cinquième classe quand l'infraction d'origine est un délit (article L121-6). Pour une société, service-public.fr indique une amende forfaitaire de 675 € si l'infraction d'origine est une contravention, et de 1 000 € si c'est un délit. En cas de contestation, le juge peut prononcer jusqu'à 3 750 € (7 500 € pour un délit).",
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "45 jours",
+        "texte": "pour désigner le conducteur, à compter de l'envoi ou de la remise de l'avis"
+       },
+       {
+        "valeur": "675 €",
+        "texte": "d'amende forfaitaire pour la société qui ne désigne pas (infraction d'origine : une contravention)"
+       },
+       {
+        "valeur": "3 750 €",
+        "texte": "au plus si le juge est saisi (7 500 € quand l'infraction d'origine est un délit)"
+       }
+      ],
+      "source": "Code de la route, article L121-6 (Légifrance) ; service-public.fr, fiche F31882 (mise à jour le 29 décembre 2025)"
+     }
+    },
+    "Ces montants ne remplacent pas l'amende de l'excès de vitesse ou du feu rouge : selon l'ANTAI, « ces amendes s'ajoutent à celle de l'infraction commise initialement ». Service-public.fr ajoute que le représentant légal lui-même peut aussi être sanctionné, jusqu'à 750 € (1 500 € pour un délit).",
+    "Exemple : la SASU de Karim reçoit un avis pour un excès de vitesse relevé par radar. Karim conduisait. S'il se désigne dans les 45 jours, il reçoit l'avis à son nom et le traite comme tout conducteur. S'il ne fait rien, la SASU s'expose à une amende forfaitaire de 675 € pour non-désignation, en plus de l'amende de l'excès de vitesse."
+   ]
+  },
+  {
+   "titre": "Micro-entrepreneur : ça dépend du nom sur la carte grise",
+   "texte": [
+    "Selon service-public.fr (fiche F37398, vérifiée le 16 octobre 2026), le micro-entrepreneur crée « une entreprise individuelle », et l'entreprise individuelle, « contrairement à la société », n'entraîne pas la création d'une personnalité juridique. Si la voiture est immatriculée à son nom de personne physique, l'ANTAI indique que l'obligation de désignation « ne s'applique pas aux entrepreneurs individuels », en citant un arrêt de la Cour de cassation du 21 avril 2020 (n° 19-86.467).",
+    "Depuis le 31 décembre 2025, l'article L121-6 vise aussi « une personne physique ayant immatriculé le véhicule en tant que personne morale ». L'obligation est alors réputée remplie si cette personne justifie, dans le même délai et de la même façon, que le véhicule est immatriculé à son nom ; service-public.fr cite pour cela la copie du certificat d'immatriculation. Sans réponse, service-public.fr indique une amende forfaitaire de 135 € si l'infraction d'origine est une contravention, et jusqu'à 750 € en cas de contestation."
+   ]
+  },
+  {
+   "titre": "Cinq situations pour un chauffeur VTC",
+   "texte": [
+    {
+     "tableau": {
+      "legende": "Avis de contravention après un radar : que faire selon votre situation ? (Code de la route, article L121-6 ; service-public.fr, fiche F31882 ; ANTAI)",
+      "colonnes": [
+       "Situation",
+       "Ce qu'il faut faire"
+      ],
+      "lignes": [
+       [
+        "Voiture au nom de la SASU ou de l'EURL que vous dirigez, vous conduisiez",
+        "Vous désigner vous-même dans les 45 jours"
+       ],
+       [
+        "Voiture au nom de votre société, un chauffeur salarié conduisait",
+        "Désigner ce chauffeur (identité et adresse) dans les 45 jours"
+       ],
+       [
+        "Micro-entrepreneur, voiture immatriculée à votre nom de personne physique",
+        "Pas d'obligation de désignation, selon l'ANTAI"
+       ],
+       [
+        "Personne physique ayant immatriculé la voiture en tant que personne morale",
+        "Justifier dans les 45 jours que la voiture est à votre nom (copie de la carte grise), ou désigner le conducteur"
+       ],
+       [
+        "Voiture volée ou plaques usurpées",
+        "Pas de désignation : fournir dans le délai le justificatif, par exemple le récépissé de plainte"
+       ]
+      ]
+     }
+    },
+    "Le dernier cas reprend l'exception prévue par l'article L121-6 : l'obligation ne joue pas si le représentant légal établit « l'existence d'un vol », d'une usurpation de plaque ou d'un autre événement de force majeure.",
+    "Le permis est l'outil de travail du chauffeur VTC : le barème des points et leur récupération sont détaillés dans notre guide [Permis à points du chauffeur VTC](../dossiers/permis-a-points-chauffeur-vtc.html). Le choix entre micro-entreprise, EURL et SASU est comparé dans le guide [Micro-entreprise, EURL ou SASU](../dossiers/statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Quand une voiture VTC au nom d'une société est flashée par un radar, son représentant légal doit désigner le conducteur dans les 45 jours (article L121-6 du Code de la route).",
+  "Le dirigeant de la société qui conduisait doit se désigner lui-même ; sinon, la société s'expose à une amende forfaitaire de 675 € qui s'ajoute à celle de l'infraction.",
+  "Pour un micro-entrepreneur dont la voiture est immatriculée à son nom de personne physique, l'ANTAI indique que l'obligation de désignation ne s'applique pas."
+ ],
+ "fiches": [
+  [
+   "C7.1",
+   "Le permis à points"
+  ],
+  [
+   "C7.3",
+   "Contraventions, délits, suspension, annulation"
+  ],
+  [
+   "B1.4",
+   "SASU et SAS"
+  ],
+  [
+   "B1.2",
+   "La micro-entreprise : un régime, pas une société"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code de la route, article L121-6 (Légifrance, en vigueur depuis le 31 décembre 2025, modifié par la loi n° 2025-622 du 9 juillet 2025, article 6)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043341993",
+   "date": "11 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Comment faire si un véhicule d'entreprise a été flashé par un radar ? » (fiche F31882, mise à jour le 29 décembre 2025, reprise sur justice.fr)",
+   "url": "https://www.justice.fr/fiche/faire-vehicule-entreprise-ete-flashe-radar",
+   "date": "11 décembre 2026"
+  },
+  {
+   "nom": "ANTAI, « Vous êtes un professionnel »",
+   "url": "https://www.antai.gouv.fr/vous-etes-un-professionnel/",
+   "date": "11 décembre 2026"
+  },
+  {
+   "nom": "ANTAI, « La réglementation »",
+   "url": "https://www.antai.gouv.fr/la-reglementation/",
+   "date": "11 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Micro-entrepreneur : ce qu'il faut savoir » (fiche F37398, vérifiée le 16 octobre 2026)",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37398",
+   "date": "11 décembre 2026"
+  }
+ ],
+ "verifie": "11 décembre 2026"
+}

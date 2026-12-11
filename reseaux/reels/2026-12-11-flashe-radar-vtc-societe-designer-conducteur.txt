@@ -1,0 +1,39 @@
+RÉEL · Flashé avec une voiture VTC de société : faut-il désigner le conducteur ?
+Page : https://revision-vtc.fr/questions/2026-12-11-flashe-radar-vtc-societe-designer-conducteur.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Flashé avec la voiture de votre SASU ?
+  Voix : Chauffeur VTC en SASU ou en EURL, flashé par un radar ? Attention au piège.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Société = désigner le conducteur
+    Voix : Si la voiture est au nom d'une société, son représentant légal doit désigner le conducteur. C'est l'article L121-6 du Code de la route.
+  Plan 2
+    Écran : 45 jours pour le faire
+    Voix : Il a 45 jours à compter de l'envoi ou de la remise de l'avis, en ligne sur le site de l'ANTAI ou par lettre recommandée.
+  Plan 3
+    Écran : Vous conduisiez ? Désignez-vous
+    Voix : Et si c'est vous qui conduisiez, vous devez vous désigner vous-même.
+  Plan 4
+    Écran : Sinon : 675 € pour la société
+    Voix : Sans désignation, la société s'expose à une amende forfaitaire de 675 euros quand l'infraction est une contravention. Et selon l'ANTAI, elle s'ajoute à l'amende de l'infraction.
+  Plan 5
+    Écran : Micro : voir la carte grise
+    Voix : En micro-entreprise, avec une voiture immatriculée à votre nom de personne physique, l'ANTAI indique que cette obligation ne s'applique pas. Mais si vous avez immatriculé la voiture en tant que personne morale, vous devez au moins justifier dans les 45 jours qu'elle est à votre nom.
+
+CHUTE
+  Écran : Société : 45 jours pour désigner
+  Voix : Voiture de société : 45 jours pour désigner le conducteur, vous compris. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Voiture VTC au nom d'une SASU ou d'une EURL flashée par un radar : le représentant légal doit désigner le conducteur, lui-même compris, dans les 45 jours (article L121-6 du Code de la route). Les amendes, le cas du micro-entrepreneur et cinq situations expliquées :
+  https://revision-vtc.fr/questions/2026-12-11-flashe-radar-vtc-societe-designer-conducteur.html
+  #examenvtc #chauffeurvtc #vtc #codedelaroute #radar #sasu #microentreprise #permisdeconduire
+
+SOURCES
+  - Code de la route, article L121-6 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043341993
+  - Service-public.fr, fiche F31882 (reprise sur justice.fr) : https://www.justice.fr/fiche/faire-vehicule-entreprise-ete-flashe-radar
+  - ANTAI, « Vous êtes un professionnel » : https://www.antai.gouv.fr/vous-etes-un-professionnel/
+  - ANTAI, « La réglementation » : https://www.antai.gouv.fr/la-reglementation/
+  - Service-public.fr, fiche F37398 : https://entreprendre.service-public.gouv.fr/vosdroits/F37398
