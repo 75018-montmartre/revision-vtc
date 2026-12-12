@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 12 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Facture VTC payée en retard par une entreprise : quelles pénalités réclamer ? »
+- Page : https://revision-vtc.fr/questions/2026-12-12-facture-vtc-retard-paiement-penalites.html
+- Réponse courte : entre professionnels, sans délai convenu, la facture se paie dans les 30 jours qui suivent la course. Passé l'échéance, des pénalités de retard sont dues dès le lendemain, sans rappel, au taux de 12,40 % par an au second semestre 2026 sauf taux convenu (8,25 % au moins), plus une indemnité forfaitaire de 40 € par facture (Code de commerce, article L441-10).
+- Nouveau (premier contenu du site sur les retards de paiement, fiches F4.7, F4.3, F2.2, F4.2) : délai par défaut et plafonds (60 jours, 45 jours fin de mois), réserve de L441-11 sur la « location de véhicules avec ou sans conducteur », taux BCE + 10 points (12,15 % puis 12,40 % en 2026), plancher de 3 fois l'intérêt légal (2,75 % au second semestre 2026, arrêté du 26 juin 2026), indemnité de 40 €, exemple chiffré (480 € payés avec 45 jours de retard : 7,34 € ou 4,88 € de pénalités, 527,34 € dus), mentions de la facture, amende administrative.
+- Infographie : chiffres clés (30 jours, 12,40 %, 40 €). Script du réel : `reseaux/reels/2026-12-12-facture-vtc-retard-paiement-penalites.txt`.
+- Relecture indépendante : 36 affirmations confirmées, 1 non trouvée (déduction reformulée), 0 contredite ; corrigés : phrase sur le transport de personnes (citation de F23211), règle de L441-11 attribuée à la DGCCRF et à F23211 (version actuelle de L441-11 non lue sur Légifrance), précision de l'amende (par manquement, récidive dans les deux ans d'une sanction définitive), écran du réel (« dont 40 € »).
+- Sources lues ce jour : Légifrance, sous-section « Délais de paiement » du Code de commerce (L441-10 en vigueur depuis le 26 avril 2019) ; Entreprendre.Service-Public.fr F23211 (vérifiée le 7 août 2026) ; DGCCRF « Délais de paiement : les règles à connaître » (23 décembre 2025) ; Service-Public.fr A15398 (30 juin 2026) ; ministère de l'Économie « Mentions obligatoires d'une facture » (25 février 2026). Non lus : version actuelle de L441-11 et texte de l'arrêté du 26 juin 2026 (copie AP-HP inaccessible), article D441-5 (40 € confirmés par deux fiches officielles).
+- Écarté : client particulier (règles non traitées par les sources) ; pénalités réclamables si elles ne figurent pas sur la facture (jurisprudence) ; question de savoir si une prestation VTC est une « location de véhicule avec conducteur » au sens de L441-11 (aucune source).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 11 décembre 2026, 10 h 40 · Article n° 22 (tâche tous les deux jours)
 
 - Titre : « Commission Uber, Bolt, Heetch : combien les plateformes VTC prennent sur chaque course en 2026 »

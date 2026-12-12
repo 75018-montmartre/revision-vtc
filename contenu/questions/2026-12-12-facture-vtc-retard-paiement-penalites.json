@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-12",
+ "slug": "facture-vtc-retard-paiement-penalites",
+ "question": "Facture VTC payée en retard par une entreprise : quelles pénalités réclamer ?",
+ "reponse_courte": "Entre professionnels, sans délai convenu, la facture se paie dans les 30 jours qui suivent la course. Passé l'échéance, des pénalités de retard sont dues dès le lendemain, sans rappel, au taux de 12,40 % par an au second semestre 2026 sauf taux convenu (8,25 % au moins), plus une indemnité forfaitaire de 40 € par facture (Code de commerce, article L441-10).",
+ "sections": [
+  {
+   "titre": "Qui est concerné : vos clients professionnels",
+   "texte": [
+    "Ces règles s'appliquent aux factures entre professionnels : un hôtel, une agence de voyages, une entreprise qui vous commande des transferts ou des mises à disposition. La fiche F23211 d'Entreprendre.Service-Public.fr (vérifiée le 7 août 2026) et la fiche « Délais de paiement : les règles à connaître » de la DGCCRF les présentent toutes deux comme des règles « entre professionnels ».",
+    "Elles ne traitent pas du client particulier qui réserve une course pour lui-même : ce cas n'est pas abordé ici.",
+    "Elles viennent de l'article L441-10 du Code de commerce (en vigueur depuis le 26 avril 2019 sur Légifrance). Un chauffeur VTC en micro-entreprise, en EURL ou en SASU qui facture une entreprise lui fournit une prestation de services. La liste des transports à délai particulier donnée par la fiche F23211 ne mentionne pas le transport de personnes, et la fiche précise que les transports non mentionnés « suivent les règles classiques des délais de paiement »."
+   ]
+  },
+  {
+   "titre": "L'échéance : 30 jours après la course, sauf accord",
+   "texte": [
+    "Sans délai convenu, « le délai de paiement est de 30 jours à compter de la réception de la marchandise ou de la réalisation de la prestation de services » (fiche F23211). Pour une course, c'est le jour où elle a été faite.",
+    "Un délai plus long peut être convenu, dans deux limites fixées par l'article L441-10 : 60 jours après la date d'émission de la facture, ou, si le contrat le prévoit expressément, 45 jours fin de mois.",
+    "Attention à un cas particulier. L'article L441-11 du Code de commerce limite à 30 jours après l'émission de la facture le délai pour « la location de véhicules avec ou sans conducteur » (fiche de la DGCCRF ; la fiche F23211 cite aussi la « location de voitures avec ou sans conducteur »). Les sources lues ne disent pas si une prestation de VTC en relève. Le plus prudent est donc de ne pas accepter plus de 30 jours après la facture.",
+    "Le délai de paiement « doit obligatoirement figurer sur la facture et dans les conditions générales de vente (CGV) » (fiche F23211)."
+   ]
+  },
+  {
+   "titre": "Les pénalités : 12,40 % par an et 40 € par facture",
+   "texte": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "30 jours",
+        "texte": "après la course : échéance de la facture sans délai convenu"
+       },
+       {
+        "valeur": "12,40 %",
+        "texte": "par an : taux des pénalités au second semestre 2026, sauf taux convenu"
+       },
+       {
+        "valeur": "40 €",
+        "texte": "d'indemnité forfaitaire pour frais de recouvrement, par facture payée en retard"
+       }
+      ],
+      "source": "Code de commerce, article L441-10 ; Entreprendre.Service-Public.fr, fiche F23211"
+     }
+    },
+    "**Le taux.** Sauf taux prévu dans vos conditions, les pénalités sont égales au taux de refinancement de la Banque centrale européenne majoré de 10 points : le taux au 1er janvier pour le premier semestre, le taux au 1er juillet pour le second. Au 1er juillet 2026, ce taux était de 2,40 %, soit 12,40 % de pénalités pour le second semestre 2026 (fiche F23211 ; 12,15 % au premier semestre 2026).",
+    "**Le plancher.** Un taux convenu ne peut pas être inférieur à 3 fois le taux de l'intérêt légal. La fiche F23211 indique 8,25 %. C'est bien 3 fois 2,75 %, le taux de l'intérêt légal des créanciers professionnels fixé pour le second semestre 2026 par un arrêté du 26 juin 2026 (actualité A15398 de Service-Public.fr).",
+    "**Sans rappel.** Les pénalités courent à partir du lendemain de la date de règlement indiquée sur la facture. Elles « peuvent être appliquées sans avoir à faire un rappel de paiement ou sans avoir à adresser de mise en demeure » (fiche F23211).",
+    "**L'indemnité de 40 €.** Elle s'ajoute aux pénalités. Elle « s'applique à chaque facture qui n'a pas été payée dans les délais », mais « une seule fois et non à chaque jour de retard ». Elle n'est pas soumise à la TVA. Si vos frais de recouvrement réels sont plus élevés, vous pouvez demander un complément sur justificatifs (fiche F23211)."
+   ]
+  },
+  {
+   "titre": "Exemple : une mise à disposition de 480 € payée avec 45 jours de retard",
+   "texte": [
+    "Une agence vous commande une mise à disposition le 15 septembre 2026, facturée 480 €. Aucun délai n'est convenu : l'échéance tombe 30 jours plus tard, le 15 octobre 2026. L'agence paie le 29 novembre 2026, soit 45 jours de retard, tous au second semestre 2026.",
+    "Calcul du site, en ramenant le taux annuel aux jours de retard sur une année de 365 jours :",
+    "**Au taux de 12,40 %** (aucun taux prévu dans vos conditions) : 480 € × 12,40 % × 45 / 365 = 7,34 € de pénalités.",
+    "**Au taux plancher de 8,25 %** (si vos conditions prévoient ce minimum) : 480 € × 8,25 % × 45 / 365 = 4,88 €.",
+    "**Indemnité forfaitaire** : 40 €, une seule fois pour cette facture.",
+    "Au taux de 12,40 %, l'agence vous doit donc 480 € + 7,34 € + 40 €, soit 527,34 €. Dans cet exemple, l'indemnité de 40 € pèse plus lourd que les pénalités elles-mêmes.",
+    "Si le retard se prolonge après le 31 décembre 2026, les jours de 2027 se calculent avec le taux du premier semestre 2027, fixé à partir du taux de la BCE au 1er janvier 2027."
+   ]
+  },
+  {
+   "titre": "Ce que la facture doit mentionner",
+   "texte": [
+    "La page « Mentions obligatoires d'une facture » du ministère de l'Économie (écrite le 25 février 2026) range parmi les informations de paiement qui « doivent obligatoirement figurer » : « la date à laquelle le paiement doit intervenir ou le délai de paiement », « les taux de pénalités en cas de non paiement ou de retard de paiement » et « la mention de l'indemnité forfaitaire de 40 euros ».",
+    "Le non-respect des règles sur les délais de paiement expose à une amende administrative de 75 000 € au plus pour une personne physique et de 2 millions d'euros au plus pour une personne morale, pour chaque manquement, doublée en cas de nouveau manquement dans les deux ans suivant une première sanction devenue définitive (fiche de la DGCCRF).",
+    "Les autres mentions de la facture et le calendrier de la facture électronique sont expliqués dans [notre réponse sur la facture électronique](2026-11-29-facture-electronique-vtc-obligatoire.html). Pour la note à remettre au client à la fin de la course, voir [notre réponse sur la note de course](2026-12-07-note-facture-course-vtc-obligatoire.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Entre professionnels, une facture VTC sans délai convenu se paie dans les 30 jours qui suivent la course.",
+  "Passé l'échéance, les pénalités de retard courent dès le lendemain, sans rappel : 12,40 % par an au second semestre 2026, sauf taux convenu qui ne peut pas descendre sous 8,25 %.",
+  "Chaque facture payée en retard donne droit en plus à une indemnité forfaitaire de 40 €, due une seule fois et non soumise à la TVA."
+ ],
+ "wiki": [],
+ "fiches": [
+  [
+   "F4.7",
+   "Retards de paiement et pénalités"
+  ],
+  [
+   "F4.3",
+   "Facturer une entreprise"
+  ],
+  [
+   "F2.2",
+   "Travailler avec les hôtels, les agences et les entreprises"
+  ],
+  [
+   "F4.2",
+   "Les mentions obligatoires d'une facture"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code de commerce, article L441-10 (Légifrance, sous-section « Délais de paiement », en vigueur depuis le 26 avril 2019)",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038411642/2019-04-26",
+   "date": "12 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Délais de paiement entre professionnels et pénalités de retard », fiche F23211, vérifiée le 7 août 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+   "date": "12 décembre 2026"
+  },
+  {
+   "nom": "DGCCRF, « Délais de paiement : les règles à connaître » (écrit le 23 décembre 2025)",
+   "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/delais-de-paiement-les-regles-connaitre",
+   "date": "12 décembre 2026"
+  },
+  {
+   "nom": "Service-Public.fr, actualité A15398 « Retards de paiement » : taux de l'intérêt légal du second semestre 2026 (arrêté du 26 juin 2026, publiée le 30 juin 2026)",
+   "url": "https://www.service-public.gouv.fr/entreprendre/actualites/A15398",
+   "date": "12 décembre 2026"
+  },
+  {
+   "nom": "Ministère de l'Économie, « Mentions obligatoires d'une facture » (écrit le 25 février 2026)",
+   "url": "https://economie.gouv.fr/entreprises/factures-mentions-obligatoires",
+   "date": "12 décembre 2026"
+  }
+ ],
+ "verifie": "12 décembre 2026"
+}

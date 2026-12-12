@@ -1,0 +1,39 @@
+RÉEL · Facture VTC payée en retard par une entreprise : quelles pénalités réclamer ?
+Page : https://revision-vtc.fr/questions/2026-12-12-facture-vtc-retard-paiement-penalites.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Facture VTC payée en retard ?
+  Voix : Un hôtel ou une agence paie votre facture VTC en retard ? Vous avez droit à plus que la facture.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Sans accord : 30 jours
+    Voix : Entre professionnels, sans délai convenu, la facture se paie dans les 30 jours qui suivent la course.
+  Plan 2
+    Écran : Pénalités dès le lendemain
+    Voix : Passé l'échéance, les pénalités de retard courent dès le lendemain, sans rappel ni mise en demeure.
+  Plan 3
+    Écran : 12,40 % par an
+    Voix : Sauf taux prévu dans vos conditions, c'est 12,40 % par an au second semestre 2026. Un taux convenu ne peut pas descendre sous 8,25 %.
+  Plan 4
+    Écran : Plus 40 € par facture
+    Voix : Et en plus, une indemnité forfaitaire de 40 euros pour frais de recouvrement, une seule fois par facture.
+  Plan 5
+    Écran : 480 € devient 527,34 € (dont 40 €)
+    Voix : Exemple : une mise à disposition de 480 euros payée avec 45 jours de retard. Au taux de 12,40 %, l'agence doit 527,34 euros, indemnité de 40 euros comprise.
+
+CHUTE
+  Écran : 30 jours, puis pénalités + 40 €
+  Voix : Écrivez le délai, le taux des pénalités et les 40 euros sur vos factures. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Facture VTC payée en retard par un hôtel, une agence ou une entreprise : sans délai convenu, elle se paie dans les 30 jours qui suivent la course. Ensuite, pénalités de retard dès le lendemain (12,40 % par an au second semestre 2026, sauf taux convenu) et indemnité forfaitaire de 40 € par facture. Exemple chiffré et mentions de la facture :
+  https://revision-vtc.fr/questions/2026-12-12-facture-vtc-retard-paiement-penalites.html
+  #examenvtc #chauffeurvtc #vtc #facture #microentreprise #independant #gestion
+
+SOURCES
+  - Code de commerce, article L441-10 (Légifrance) : https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038411642/2019-04-26
+  - Entreprendre.Service-Public.fr, fiche F23211 : https://entreprendre.service-public.gouv.fr/vosdroits/F23211
+  - DGCCRF, « Délais de paiement : les règles à connaître » : https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/delais-de-paiement-les-regles-connaitre
+  - Service-Public.fr, actualité A15398 : https://www.service-public.gouv.fr/entreprendre/actualites/A15398
+  - Ministère de l'Économie, « Mentions obligatoires d'une facture » : https://economie.gouv.fr/entreprises/factures-mentions-obligatoires
