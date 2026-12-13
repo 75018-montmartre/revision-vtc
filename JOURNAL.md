@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 13 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Couloir de bus : un VTC a-t-il le droit d'y rouler ? »
+- Page : https://revision-vtc.fr/questions/2026-12-13-couloir-bus-vtc-autorise.html
+- Réponse courte : non, sauf si la signalisation admet une catégorie à laquelle la voiture appartient. Un couloir de bus est réservé aux autobus des lignes régulières et aux usagers cités par un panonceau (les taxis, par exemple) ; un VTC n'est pas un taxi. Y circuler sans y être autorisé : amende forfaitaire de 135 € (contravention de 4e classe, article R412-7 du Code de la route).
+- Nouveau (premier contenu du site sur la circulation dans les voies réservées, fiches A3.8 et C7.3) : R412-7 II et III (version du 8 juillet 2023), panneau B27a et panonceau M9 (IISR, 4e partie, article 67-2), taxis et VTC catégories distinctes (R3120-1), réponse ministérielle du 31 juillet 2018, tableau de trois signalisations, montants 90 / 135 / 375 € et délais (F18509), aucun retrait de points, nouveau panneau C118 de l'arrêté du 6 novembre 2026 (JO du 24 novembre 2026).
+- Infographie : chiffres clés (90 €, 135 €, 375 €). Script du réel : `reseaux/reels/2026-12-13-couloir-bus-vtc-autorise.txt`.
+- Relecture indépendante : 40 affirmations confirmées, 14 non trouvées (déductions), 0 contredite ; corrigés : réponse courte et réel (« seule exception : panonceau qui cite les VTC » remplacé par « catégorie à laquelle la voiture appartient »), phrase qui attribuait au ministère la règle de L3120-2, « et lui seul », « beaucoup de couloirs », « erreur fréquente », « même avec un client à bord », « arrêt très gênant », « catégories fixées par l'autorité de police » ; ligne « cycles » du tableau retirée.
+- Sources lues ce jour : Légifrance, article R412-7 du Code de la route ; IISR 4e partie (version consolidée du 9 janvier 2019, valeur documentaire) ; service-public.fr F18509 (vérifiée le 20 novembre 2026) ; réponse à la question écrite n° 4777 (JO du 31 juillet 2018) ; copie du JO de l'arrêté du 6 novembre 2026 ; Banque des Territoires (2 décembre 2026). Textes du wiki : R3120-1, L3120-2 (concordants avec le recueil DGITM). Non lus : article L411-8 du Code de la route, article R417-11 (client_error), arrêté du 6 novembre 2026 sur Légifrance.
+- Écarté : VTC avec un client à bord sur une voie réservée aux véhicules transportant un nombre minimal d'occupants (aucune source ne tranche) ; vidéo-verbalisation et désignation du conducteur pour cette infraction (R121-6 et R130-11 non lus) ; aspect du panneau C118.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 12 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Facture VTC payée en retard par une entreprise : quelles pénalités réclamer ? »

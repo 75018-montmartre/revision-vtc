@@ -1,0 +1,41 @@
+RÉEL · Couloir de bus : un VTC a-t-il le droit d'y rouler ?
+Page : https://revision-vtc.fr/questions/2026-12-13-couloir-bus-vtc-autorise.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Couloir de bus en VTC ?
+  Voix : Couloir de bus ouvert aux taxis : et vous, en VTC, avez-vous le droit d'y rouler ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Réservé aux bus
+    Voix : Un couloir de bus est réservé aux autobus des lignes régulières. Les autres usagers admis sont cités sur un panonceau.
+  Plan 2
+    Écran : Panonceau « taxis » : pas pour vous
+    Voix : Un panonceau qui admet les taxis n'autorise pas les VTC. Le Code des transports en fait deux catégories distinctes.
+  Plan 3
+    Écran : Ce qui compte : la catégorie
+    Voix : Le Code de la route raisonne par catégories de véhicules. C'est la signalisation de la voie qui dit lesquelles sont admises.
+  Plan 4
+    Écran : 135 € d'amende
+    Voix : Y circuler sans y être autorisé, c'est une contravention de 4e classe : 135 euros d'amende forfaitaire, 90 euros si elle est minorée, 375 euros si elle est majorée.
+  Plan 5
+    Écran : Lisez la signalisation
+    Voix : Vous n'y roulez que si la signalisation admet une catégorie à laquelle votre voiture appartient, par exemple si elle cite les voitures de transport avec chauffeur.
+
+CHUTE
+  Écran : Panonceau « taxis » = pas pour les VTC
+  Voix : Couloir de bus : un panonceau « taxis » ne vous autorise pas. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Couloir de bus : un VTC n'est pas un taxi. Un panonceau qui admet les taxis ne l'autorise pas à y rouler : il faut que la signalisation admette une catégorie à laquelle la voiture appartient. Sinon : contravention de 4e classe, 135 € d'amende forfaitaire (article R412-7 du Code de la route).
+  https://revision-vtc.fr/questions/2026-12-13-couloir-bus-vtc-autorise.html
+  #examenvtc #chauffeurvtc #vtc #codedelaroute #couloirdebus #taxi #amende
+
+SOURCES
+  - Code de la route, article R412-7 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851458/
+  - Instruction interministérielle sur la signalisation routière, 4e partie, article 67-2 : https://www.msr25.doubs.developpement-durable.gouv.fr/IMG/pdf/iisr_4eme_partie_signalisation_de_prescription.pdf
+  - Service-public.fr, fiche F18509 : https://www.service-public.gouv.fr/particuliers/vosdroits/F18509
+  - Assemblée nationale, question écrite n° 4777, réponse au JO du 31 juillet 2018 : https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE4777.pdf
+  - Arrêté du 6 novembre 2026 (JO du 24 novembre 2026), copie : https://blog.landot-avocats.net/wp-content/uploads/2026/11/arrete-circulation-JO-20261124.pdf
+  - Banque des Territoires, « La signalisation routière modifiée » : https://www.banquedesterritoires.fr/la-signalisation-routiere-modifiee
+  - Code des transports, article R3120-1 : https://revision-vtc.fr/wiki/r3120-1.html
