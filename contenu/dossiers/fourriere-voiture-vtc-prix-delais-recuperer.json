@@ -1,0 +1,400 @@
+{
+ "numero": 23,
+ "slug": "fourriere-voiture-vtc-prix-delais-recuperer",
+ "domaine": "A",
+ "date": "2026-12-13",
+ "titre": "Voiture VTC en fourrière : prix depuis le 1er octobre 2026, délais et démarches pour la récupérer",
+ "titre_page": "Fourrière VTC 2026 : prix (135 €, 7,15 €/jour), délais, récupérer sa voiture",
+ "description": "Fourrière d'une voiture VTC : 135 € l'enlèvement et 7,15 € par jour depuis le 1er octobre 2026 (150 € et 29 € à Paris), délais, pièces à fournir, recours.",
+ "mots_cles": [
+  "fourrière VTC",
+  "voiture VTC fourrière",
+  "prix fourrière 2026",
+  "tarif fourrière 1er octobre 2026",
+  "récupérer voiture fourrière",
+  "frais de fourrière Paris",
+  "immobilisation véhicule VTC",
+  "confiscation voiture VTC",
+  "mainlevée fourrière"
+ ],
+ "chapeau": "Pour un chauffeur VTC, une voiture en fourrière, ce sont des frais à payer et des journées sans courses. Voici ce que coûte la fourrière depuis la hausse du 1er octobre 2026, les délais à surveiller, les pièces à apporter et les cas propres au métier.",
+ "en_bref": [
+  "Depuis le **1er octobre 2026** (arrêté du 13 septembre 2026, JO du 22 septembre 2026), une voiture particulière mise en fourrière coûte au plus **135 €** d'enlèvement et **7,15 €** par jour de garde dans le cas général, **10 €** par jour à Lyon, Marseille et Toulouse, et **150 €** d'enlèvement plus **29 €** par jour à Paris (service-public.fr). Pour la récupérer, il faut une **mainlevée** (autorisation de sortie), le **permis**, l'**attestation d'assurance** et le titre de circulation, puis payer le gardien. Sans démarche, la voiture peut être considérée comme abandonnée **10 ou 15 jours** après la notification, puis détruite ou vendue. Pour un chauffeur VTC, la maraude, la conduite sans carte ou sans inscription au registre exposent en plus à une peine d'**immobilisation jusqu'à un an** ou de **confiscation** de la voiture (articles L3124-7 et L3124-12 du Code des transports)."
+ ],
+ "sections": [
+  {
+   "id": "exemple",
+   "titre": "Un exemple pour commencer : la voiture de Sofiane a disparu",
+   "blocs": [
+    "Sofiane est chauffeur VTC à Lyon. Il laisse sa voiture sur un emplacement où le stationnement est interdit et gênant, le temps d'aider un client à porter ses valises. À son retour, la voiture n'est plus là : elle est partie en **fourrière**.",
+    "Sa première question : combien ça va coûter ? Depuis le 1er octobre 2026, à Lyon, l'enlèvement d'une voiture est facturé au plus **135 €** et chaque jour de garde **10 €**. S'il la récupère au bout de trois jours de garde, la facture de la fourrière peut atteindre **165 €** (calcul revision-vtc.fr). L'amende de l'infraction de stationnement s'ajoute à ces frais.",
+    "Sa deuxième question, la plus importante pour un chauffeur : combien de temps sans voiture, donc sans courses ? Ce guide explique comment aller vite, quoi apporter, et ce qui change quand l'infraction est propre au VTC. Montants et délais viennent de service-public.fr et des textes officiels, lus le 13 décembre 2026."
+   ]
+  },
+  {
+   "id": "trois-mesures",
+   "titre": "Immobilisation, fourrière, confiscation : trois mesures différentes",
+   "blocs": [
+    "On confond souvent ces trois mots. Ils ne désignent pas la même chose et n'ont pas les mêmes conséquences.",
+    {
+     "tableau": {
+      "legende": "Les trois mesures qui peuvent priver un chauffeur de sa voiture (service-public.fr, justice.fr, Gendarmerie nationale, pages lues le 13 décembre 2026)",
+      "colonnes": [
+       "Mesure",
+       "Ce que c'est",
+       "Qui la décide",
+       "Ce que vous récupérez"
+      ],
+      "lignes": [
+       [
+        "Immobilisation",
+        "Vous devez laisser la voiture sur place ou à proximité (justice.fr). Elle peut précéder la fourrière.",
+        "Les forces de l'ordre",
+        "La voiture, une fois l'infraction cessée"
+       ],
+       [
+        "Mise en fourrière",
+        "Le « transfert d'un véhicule en un lieu désigné par l'autorité administrative ou judiciaire », aux frais du propriétaire (article R325-12 du Code de la route, cité par la Gendarmerie)",
+        "Un officier de police judiciaire, ou le chef de la police municipale ; parfois avec l'accord du procureur ou du préfet",
+        "La voiture, après mainlevée et paiement des frais"
+       ],
+       [
+        "Confiscation",
+        "Une peine complémentaire prononcée par un juge : « vous êtes définitivement privé de votre véhicule » (justice.fr)",
+        "Le juge",
+        "Rien : la voiture « devient la propriété de l'État »"
+       ]
+      ]
+     }
+    },
+    "Une **immobilisation** qui dure peut se transformer en fourrière : service-public.fr cite parmi les cas de mise en fourrière le « véhicule immobilisé pour une infraction qui n'a pas cessé après 48 heures ». Et la **confiscation** est « généralement prononcée à la suite de l'immobilisation et de la mise en fourrière » (justice.fr)."
+   ]
+  },
+  {
+   "id": "quand",
+   "titre": "Dans quels cas une voiture VTC peut partir en fourrière",
+   "blocs": [
+    "Il n'existe pas de liste propre au VTC : ce sont les règles du Code de la route, les mêmes que pour tout conducteur. La fiche officielle de service-public.fr (vérifiée le 1er octobre 2026) cite notamment ces cas, qui concernent directement un chauffeur :",
+    {
+     "liste": [
+      "**Arrêt ou stationnement dangereux, gênant ou abusif**, par exemple en double file (et, sur autoroute, quand le conducteur est absent ou refuse de faire cesser l'infraction). Exemple : la voiture laissée sur un emplacement réservé aux taxis (voir [Station de taxis : un VTC peut-il s'y arrêter ?](../questions/2026-12-05-station-taxi-vtc-arret-amende.html)).",
+      "**Véhicule qui gêne ou empêche la circulation**.",
+      "**Non-respect des obligations liées au contrôle technique**. Une voiture VTC passe un contrôle technique chaque année (voir [Contrôle technique VTC : tous les combien ?](../questions/2026-11-07-controle-technique-vtc-tous-les-combien.html)).",
+      "**Infractions graves** : conduite sans permis, sous l'emprise de l'alcool ou après usage de stupéfiants, refus de se soumettre aux vérifications, excès de vitesse de **50 km/h** ou plus, refus d'obtempérer (voir [Alcool au volant : quel taux pour un chauffeur VTC ?](../questions/2026-11-18-alcool-chauffeur-vtc-taux-autorise.html)).",
+      "**Infraction pour laquelle la confiscation est encourue**, par exemple la conduite malgré la notification d'une suspension administrative du permis."
+     ]
+    },
+    "La décision revient à un officier de police judiciaire (police ou gendarmerie) ou au chef de la police municipale. Selon le motif, l'autorisation préalable du procureur de la République ou du préfet est obligatoire (service-public.fr, Gendarmerie nationale).",
+    "Si vous arrivez avant le départ de la dépanneuse, tout n'est pas perdu. Tant que l'enlèvement n'a pas commencé (il commence quand au moins deux roues quittent le sol, ou au début du déplacement), vous pouvez reprendre la voiture en payant au plus **15,20 €** de frais d'opérations préalables si la dépanneuse est déjà sur place. S'il a commencé, il faut payer les frais d'enlèvement, ou s'engager par écrit à les payer, et libérer la voie (service-public.fr).",
+    {
+     "note": "S'opposer à la mise en fourrière est un délit : jusqu'à 3 mois de prison, 3 750 € d'amende et 6 points retirés (service-public.fr). Discutez, mais ne bloquez pas la dépanneuse."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "titre": "Prix de la fourrière depuis le 1er octobre 2026",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "135 €",
+        "texte": "enlèvement d'une voiture, au plus (150 € à Paris)"
+       },
+       {
+        "valeur": "7,15 €",
+        "texte": "par jour de garde dans le cas général"
+       },
+       {
+        "valeur": "29 €",
+        "texte": "par jour de garde à Paris"
+       }
+      ],
+      "source": "Arrêté du 13 septembre 2026 (JO du 22 septembre 2026), présenté par service-public.fr"
+     }
+    },
+    "Les frais de fourrière ne sont pas libres : un arrêté fixe des **tarifs maximaux**. Le dernier, l'arrêté du 13 septembre 2026, publié au Journal officiel du 22 septembre 2026, s'applique depuis le **1er octobre 2026**. Il fait passer l'enlèvement d'une voiture particulière de 127,65 € à **135 €** et la garde journalière de 6,75 € à **7,15 €** dans le cas général (actualité de service-public.fr du 22 septembre 2026). Paris, Lyon, Marseille et Toulouse ont leur propre barème.",
+    {
+     "tableau": {
+      "legende": "Frais de fourrière maximaux pour une voiture particulière depuis le 1er octobre 2026 (service-public.fr, fiche « Mise en fourrière du véhicule », vérifiée le 1er octobre 2026)",
+      "colonnes": [
+       "Opération",
+       "Cas général",
+       "Lyon, Marseille, Toulouse",
+       "Paris"
+      ],
+      "lignes": [
+       [
+        "Enlèvement",
+        "135 €",
+        "135 €",
+        "150 €"
+       ],
+       [
+        "Garde, par jour",
+        "7,15 €",
+        "10 €",
+        "29 €"
+       ],
+       [
+        "Mise en vente",
+        "100 €",
+        "61 €",
+        "100 €"
+       ]
+      ]
+     }
+    },
+    "Ce sont des maximums : la fourrière peut demander moins, jamais plus. Les frais de garde courent chaque jour. La Ville de Paris précise que « chaque jour de garde est facturé, dimanche et jours fériés compris », et service-public.fr donne l'exemple d'une voiture récupérée le jour même à Paris : **179 €** (150 € plus 29 €), plus 7,60 € en cas d'immobilisation matérielle.",
+    "Pour voir ce que pèse chaque jour, nous avons calculé la facture maximale selon le nombre de jours de garde, en comptant le jour de l'enlèvement comme premier jour de garde, comme dans l'exemple officiel pour Paris. Ces calculs ne comprennent ni l'immobilisation matérielle, ni l'amende de l'infraction.",
+    {
+     "tableau": {
+      "legende": "Facture maximale de fourrière pour une voiture particulière selon le nombre de jours de garde (calcul revision-vtc.fr : enlèvement plus garde, tarifs au 1er octobre 2026)",
+      "colonnes": [
+       "Jours de garde",
+       "Cas général",
+       "Lyon, Marseille, Toulouse",
+       "Paris"
+      ],
+      "nombres": [
+       1,
+       2,
+       3
+      ],
+      "lignes": [
+       [
+        "1 jour",
+        "142,15 €",
+        "145 €",
+        "179 €"
+       ],
+       [
+        "3 jours",
+        "156,45 €",
+        "165 €",
+        "237 €"
+       ],
+       [
+        "7 jours",
+        "185,05 €",
+        "205 €",
+        "353 €"
+       ]
+      ]
+     }
+    },
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Fourrière : facture maximale après 3 jours de garde",
+      "lecture": "Après trois jours de garde, la facture peut atteindre 237 € à Paris, contre 156,45 € dans le cas général : à Paris, chaque jour de garde coûte environ quatre fois plus (29 € contre 7,15 €).",
+      "series": [
+       "Enlèvement et 3 jours de garde"
+      ],
+      "groupes": [
+       {
+        "libelle": "Cas général",
+        "valeurs": [
+         156.45
+        ],
+        "affiche": [
+         "156,45 €"
+        ]
+       },
+       {
+        "libelle": "Lyon, Marseille, Toulouse",
+        "valeurs": [
+         165
+        ],
+        "affiche": [
+         "165 €"
+        ]
+       },
+       {
+        "libelle": "Paris",
+        "valeurs": [
+         237
+        ],
+        "affiche": [
+         "237 €"
+        ]
+       }
+      ],
+      "source": "Calcul revision-vtc.fr à partir des tarifs maximaux de l'arrêté du 13 septembre 2026 (service-public.fr)"
+     }
+    },
+    "La règle à retenir : **chaque jour compte**, surtout à Paris. Récupérer la voiture le jour même plutôt qu'au bout d'une semaine, c'est 174 € d'économie à Paris (353 € moins 179 €) et des journées de travail retrouvées.",
+    "À noter aussi : service-public.fr annonce qu'**à partir du 22 septembre 2027**, ces montants seront fixés chaque année. D'ici là, les tarifs ci-dessus restent valables."
+   ]
+  },
+  {
+   "id": "delais",
+   "titre": "Les délais : 3 jours, puis 10 ou 15 jours avant l'abandon",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "3 jours",
+        "texte": "pour récupérer la voiture avec une simple mainlevée"
+       },
+       {
+        "valeur": "10 jours",
+        "texte": "après la notification : voiture à détruire considérée comme abandonnée"
+       },
+       {
+        "valeur": "15 jours",
+        "texte": "après la notification : voiture à vendre considérée comme abandonnée"
+       }
+      ],
+      "source": "service-public.fr, fiche « Mise en fourrière du véhicule » (vérifiée le 1er octobre 2026)"
+     }
+    },
+    "Une voiture en fourrière ne vous attend pas indéfiniment. La fiche officielle distingue deux périodes.",
+    {
+     "liste": [
+      "**Dans les 3 jours qui suivent l'enlèvement**, vous récupérez la voiture avec la mainlevée, en payant les frais.",
+      "**Plus de 3 jours après**, la voiture est classée selon son état et sa valeur. Si elle est classée « à remettre au service des Domaines », elle est considérée comme abandonnée au bout de **15 jours** à partir de la notification. Si elle est classée « à détruire », c'est au bout de **10 jours** (7 jours en cas de rodéo urbain).",
+      "**Si vous êtes absent plusieurs jours**, vous recevez une lettre recommandée avec accusé de réception, envoyée dans les 5 jours ouvrables suivant la mise en fourrière. Elle vous met en demeure de retirer la voiture avant la fin du délai de 7, 10 ou 15 jours selon son classement.",
+      "**Une fois abandonnée**, la voiture est remise au service des Domaines pour être vendue, ou à un centre de traitement des véhicules hors d'usage pour être détruite. Mise en vente, elle reste récupérable, mais il faut payer en plus les frais de mise en vente."
+     ]
+    },
+    "À Paris, la Ville indique que les préfourrières gardent les voitures « de 2 à 5 jours » avant leur transfert en fourrière, et que les véhicules non récupérés sont vendus ou détruits dans les 10 à 15 jours (paris.fr, page mise à jour le 2 décembre 2026)."
+   ]
+  },
+  {
+   "id": "recuperer",
+   "titre": "Récupérer sa voiture : les étapes et les pièces à apporter",
+   "blocs": [
+    "Pour un chauffeur VTC, l'objectif est de récupérer la voiture le plus vite possible. Voici la marche à suivre décrite par service-public.fr.",
+    {
+     "liste": [
+      "**1. Retrouver la voiture.** Le service en ligne de service-public.fr permet de chercher une voiture par son numéro d'immatriculation, mais « toutes les fourrières ne sont pas encore reliées au service en ligne », et l'enregistrement peut prendre du temps après l'enlèvement. À Paris, la Ville a son propre service, « Où est mon véhicule ? ».",
+      "**2. Obtenir la mainlevée** (l'autorisation de sortie). Elle se demande avec le service en ligne « Récupérer un véhicule mis en fourrière », ou auprès des forces de l'ordre qui ont prescrit la fourrière. À Paris, elle se demande au guichet de la préfourrière ou de la fourrière, pas au commissariat (paris.fr).",
+      "**3. Réunir les pièces** : l'attestation d'assurance de la voiture, votre permis de conduire en cours de validité et le titre de circulation (certificat d'immatriculation) s'il ne vous a pas été retiré.",
+      "**4. Se rendre à la fourrière et payer les frais** au gardien. À Paris : carte bancaire, espèces jusqu'à 300 €, chèque bancaire jusqu'à 1 500 €, chèque de banque au-delà (paris.fr)."
+     ]
+    },
+    "Point propre au métier : la carte grise d'une voiture VTC n'est pas toujours à votre nom. Pour les fourrières de Paris, la Ville demande un **extrait K-bis** pour un véhicule de fonction, le **contrat de location** quand la carte grise est au nom du loueur (LOA, LLD), et une **procuration** du propriétaire avec sa pièce d'identité si la voiture ne vous appartient pas. Ces exigences sont celles de Paris ; ailleurs, renseignez-vous auprès de la fourrière. Si vous roulez avec une voiture de location, de société ou en LOA (voir notre guide [Acheter, louer ou LOA](../dossiers/acheter-louer-loa-voiture-vtc.html)), sachez où trouver ces documents avant d'en avoir besoin."
+   ]
+  },
+  {
+   "id": "delits-vtc",
+   "titre": "Délits du VTC : immobilisation jusqu'à un an ou confiscation",
+   "blocs": [
+    "Certaines infractions propres au transport de personnes exposent la voiture à bien plus qu'une fourrière de quelques jours. Ce sont des **délits** punis de trois ans de prison et 45 000 € d'amende :",
+    {
+     "liste": [
+      "**exercer l'activité d'exploitant VTC sans être inscrit au registre** ([article L3124-7 du Code des transports](../wiki/l3124-7.html)) ;",
+      "**prendre en charge un client sans réservation préalable** (la maraude), le démarcher ou proposer à la vente une telle prise en charge, ou **faire rouler un conducteur sans carte professionnelle** ([article L3124-12](../wiki/l3124-12.html) ; voir [Maraude VTC : quelle sanction ?](../questions/2026-11-19-maraude-vtc-sanction.html))."
+     ]
+    },
+    "Pour ces délits, les personnes physiques reconnues coupables encourent aussi des peines complémentaires, dont « l'immobilisation, pour une durée maximale d'un an, du véhicule qui a servi à commettre l'infraction » et « la confiscation du véhicule qui a servi à commettre l'infraction » (articles L3124-7 et L3124-12, textes recopiés sur Légifrance pour notre wiki et en vigueur depuis le 27 juin 2026). C'est le juge qui les prononce. L'action publique peut aussi être éteinte par une amende forfaitaire de 500 €.",
+    "Si le tribunal ordonne une immobilisation, la voiture vous est rendue à la fin de la durée fixée. En cas de confiscation, la voiture devient la propriété de l'État (justice.fr). La confiscation vise en principe le véhicule dont vous êtes propriétaire (justice.fr).",
+    {
+     "idee_recue": {
+      "idee": "Une voiture en fourrière, c'est juste une amende de stationnement de plus",
+      "realite": "Les frais de fourrière s'ajoutent à l'amende : jusqu'à **135 €** d'enlèvement et **7,15 €** par jour dans le cas général, **150 €** et **29 €** par jour à Paris. Et pour un délit propre au VTC (maraude, conduite sans carte, exploitation sans inscription), le juge peut ordonner l'**immobilisation jusqu'à un an** ou la **confiscation** de la voiture ([L3124-7](../wiki/l3124-7.html) et [L3124-12](../wiki/l3124-12.html))."
+     }
+    }
+   ]
+  },
+  {
+   "id": "contester",
+   "titre": "Contester la fourrière et se faire rembourser",
+   "blocs": [
+    "Si vous estimez la mise en fourrière injustifiée, la notification indique l'autorité à saisir : le **procureur de la République** ou le **préfet** du lieu de l'enlèvement. Elle confirme la fourrière ou ordonne la mainlevée dans un délai de **5 jours ouvrables** (service-public.fr).",
+    {
+     "liste": [
+      "**Faire annuler la mesure** : en parallèle, vous pouvez saisir le tribunal judiciaire du lieu de l'enlèvement. Si le juge annule, demandez le remboursement des frais à l'autorité de fourrière (préfecture ou commune).",
+      "**Après une relaxe définitive** : vous avez **6 mois** pour demander au greffe le remboursement des frais de fourrière, avec la copie de la décision et le justificatif de paiement. Le remboursement ne couvre que la période antérieure à la mainlevée.",
+      "**Voiture abîmée** : réclamation par lettre recommandée à l'autorité de fourrière, avec la fiche descriptive de la voiture et des preuves (photos) ; en cas de refus, recours devant le tribunal administratif du lieu de l'enlèvement."
+     ]
+    },
+    "Gardez en tête que les frais de garde sont dus pour chaque jour passé en fourrière. À Paris, si la police refuse la restitution, les frais de garde restent dus (paris.fr)."
+   ]
+  },
+  {
+   "id": "eviter",
+   "titre": "Pour un chauffeur VTC : comment éviter la fourrière",
+   "blocs": [
+    "La meilleure fourrière est celle qu'on évite. Deux réflexes, tirés des cas officiels vus plus haut, en plus du respect des règles du métier (réservation préalable, carte professionnelle).",
+    {
+     "liste": [
+      "**Ne laissez pas la voiture seule sur un emplacement gênant**, même quelques minutes : un stationnement gênant suffit pour une mise en fourrière. Les règles d'attente sont dans [Retour à la base VTC : où attendre entre deux courses ?](../questions/2026-11-26-retour-a-la-base-vtc-entre-deux-courses.html) et [Couloir de bus : un VTC a-t-il le droit d'y rouler ?](../questions/2026-12-13-couloir-bus-vtc-autorise.html).",
+      "**Tenez à jour le contrôle technique** de la voiture : son non-respect fait partie des cas de mise en fourrière."
+     ]
+    },
+    "Les sanctions qui touchent le permis, et donc le droit d'exercer, sont détaillées dans notre guide [Permis à points du chauffeur VTC](../dossiers/permis-a-points-chauffeur-vtc.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Depuis le 1er octobre 2026, la fourrière d'une voiture coûte au plus 135 € d'enlèvement et 7,15 € par jour de garde dans le cas général, 10 € par jour à Lyon, Marseille et Toulouse, 150 € et 29 € par jour à Paris (arrêté du 13 septembre 2026).",
+  "Pour récupérer la voiture : mainlevée, permis, attestation d'assurance et titre de circulation, puis paiement au gardien ; sans démarche, elle peut être considérée comme abandonnée 10 ou 15 jours après la notification.",
+  "Maraude, conduite sans carte ou exploitation sans inscription au registre : le juge peut ordonner l'immobilisation de la voiture jusqu'à un an ou sa confiscation (articles L3124-7 et L3124-12 du Code des transports)."
+ ],
+ "wiki": [
+  "l3124-12",
+  "l3124-7",
+  "r3120-10",
+  "l3120-2"
+ ],
+ "fiches": [
+  [
+   "A5.7",
+   "Immobilisation et fourrière"
+  ],
+  [
+   "A5.6",
+   "Exercer sans carte ou sans inscription"
+  ],
+  [
+   "A3.8",
+   "Voies réservées et emplacements des taxis"
+  ],
+  [
+   "C7.3",
+   "Contraventions, délits, suspension, annulation"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Service-public.fr, « Mise en fourrière du véhicule » (fiche F12918, vérifiée le 1er octobre 2026) : cas de mise en fourrière, frais maximaux, délais, mainlevée, pièces à présenter, contestation et remboursement",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12917",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, actualité « Fourrières : les nouveaux tarifs au 1er octobre 2026 » (publiée le 22 septembre 2026) : arrêté du 13 septembre 2026, anciens et nouveaux montants",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14227?lang=fr",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Ville de Paris, « Fourrières » (mise à jour le 2 décembre 2026) : tarifs parisiens, préfourrières, paiement, pièces pour un véhicule de fonction ou loué",
+   "url": "https://www.paris.fr/pages/fourrieres-5315",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Justice.fr, « Immobilisation du véhicule » (mise à jour le 11 juillet 2025)",
+   "url": "https://www.justice.fr/fiche/immobilisation-vehicule",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Justice.fr, « Confiscation du véhicule » (mise à jour le 11 juillet 2025)",
+   "url": "https://www.justice.fr/fiche/confiscation-vehicule",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Gendarmerie nationale, « La mise en fourrière de véhicule » (Gend'élus, 16 novembre 2026) : définition de l'article R325-12, qui décide",
+   "url": "https://www.gendarmerie.interieur.gouv.fr/gendelus/des-leviers-concrets-au-service-des-collectivites/la-mise-en-fourriere-de-vehicule",
+   "date": "consulté le 13 décembre 2026"
+  },
+  {
+   "nom": "Code des transports, articles L3124-7 et L3124-12 (en vigueur depuis le 27 juin 2026), texte recopié de Légifrance dans le wiki du site",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336042",
+   "date": "texte vérifié par la veille du wiki"
+  }
+ ],
+ "verifie": "13 décembre 2026"
+}

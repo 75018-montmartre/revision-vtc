@@ -6,6 +6,17 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 13 décembre 2026, 10 h 30 · Article n° 23 (tâche tous les deux jours)
+
+- Titre : « Voiture VTC en fourrière : prix depuis le 1er octobre 2026, délais et démarches pour la récupérer »
+- Page : https://revision-vtc.fr/dossiers/fourriere-voiture-vtc-prix-delais-recuperer.html
+- En bref : depuis le 1er octobre 2026 (arrêté du 13 septembre 2026, JO du 22 septembre 2026), une voiture particulière en fourrière coûte au plus 135 € d'enlèvement et 7,15 € par jour de garde dans le cas général, 10 € par jour à Lyon, Marseille et Toulouse, 150 € et 29 € par jour à Paris. Récupération : mainlevée, permis, attestation d'assurance, titre de circulation, paiement au gardien ; abandon possible 10 ou 15 jours après la notification. Délits propres au VTC (maraude, conduite sans carte, exploitation sans inscription) : immobilisation jusqu'à un an ou confiscation (L3124-7, L3124-12).
+- Nouveau : premier contenu du site consacré à la fourrière (fiche A5.7) ; tableau immobilisation / fourrière / confiscation ; barème au 1er octobre 2026 ; calcul de la facture maximale à 1, 3 et 7 jours de garde (142,15 € à 353 €) ; délais d'abandon ; pièces demandées à Paris pour une voiture de société ou louée (K-bis, contrat de location, procuration) ; contestation et remboursement.
+- Infographies : 3 (chiffres clés des tarifs, barres « facture après 3 jours de garde », chiffres clés des délais) et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : 56 points, 50 confirmés, 2 contredits et 2 non trouvés corrigés (condition « conducteur absent » limitée à l'autoroute, frais parisiens d'immobilisation retirés du tableau, phrase « frais de fourrière non remboursés » après immobilisation judiciaire retirée, titre de l'actualité service-public), tous les calculs confirmés.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 13 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Couloir de bus : un VTC a-t-il le droit d'y rouler ? »
