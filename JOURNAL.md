@@ -6,6 +6,18 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 14 décembre 2026, 7 h 50 · Actualité VTC n° 11 (tâche du lundi)
+
+- Page : https://revision-vtc.fr/actualite/2026-12-14.html (période du 8 au 14 décembre 2026)
+- Titre : « Examen VTC : appel au gel des sessions à Marseille, conseil des plateformes à 25 sièges »
+- Textes officiels : arrêté du 4 décembre 2026 (JO du 9 décembre 2026) qui porte de 24 à 25 les sièges du Conseil des acteurs des plateformes (une personnalité qualifiée de plus) ; aucun autre texte VTC repéré (sommaire du JO du 9 décembre lu en entier dans une reproduction, ceux des 10 et 11 décembre en partie ; Légifrance refusé).
+- Examen : rassemblement de chauffeurs VTC devant le centre d'examen de La Penne-sur-Huveaune le 8 décembre 2026 pour demander la suspension des examens (France 3 : une centaine ; La Provence : plus d'une quarantaine) ; aucune suspension annoncée au 14 décembre.
+- Cotisations et statut : PLFSS 2027, 49.3 les 8 et 11 décembre, deux motions de censure rejetées le 11 décembre (125 et 172 voix), deux nouvelles motions déposées ; texte toujours en projet.
+- Infographies : 1 (brève Textes officiels, graphique en barres des sièges par catégorie).
+- Simulateur : prix des carburants à jour (12 décembre 2026, mise à jour automatique).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px (numéro et index de l'Actualité), aucun débordement ; page dans sitemap.xml et llms.txt, titre, description et données structurées présents.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 13 décembre 2026, 10 h 30 · Article n° 23 (tâche tous les deux jours)
 
 - Titre : « Voiture VTC en fourrière : prix depuis le 1er octobre 2026, délais et démarches pour la récupérer »

@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-14",
+  "numero": 11,
+  "titre": "Examen VTC : appel au gel des sessions à Marseille, conseil des plateformes à 25 sièges",
+  "periode": "du 8 au 14 décembre 2026",
+  "a_retenir": [
+    "Un arrêté du 4 décembre 2026, publié au Journal officiel du 9 décembre 2026, porte de 24 à 25 le nombre de sièges du Conseil des acteurs des plateformes, placé auprès de l'ARPE, en ajoutant une personnalité qualifiée.",
+    "Le 8 décembre 2026, des chauffeurs VTC se sont rassemblés devant le centre d'examen de La Penne-sur-Huveaune, près de Marseille, pour demander la suspension des examens VTC ; au 14 décembre 2026, aucune suspension n'a été annoncée.",
+    "Le budget 2027 de la Sécurité sociale reste un projet au 14 décembre 2026 : le gouvernement a engagé sa responsabilité (49.3) les 8 et 11 décembre, et deux motions de censure ont été rejetées le 11 décembre."
+  ],
+  "rubriques": [
+    {
+      "titre": "Textes officiels",
+      "breves": [
+        {
+          "titre": "Conseil des acteurs des plateformes : 25 sièges au lieu de 24, arrêté publié au Journal officiel du 9 décembre 2026",
+          "texte": [
+            "Un arrêté du 4 décembre 2026, publié au Journal officiel du 9 décembre 2026, porte de 24 à 25 le nombre de sièges du Conseil des acteurs des plateformes. Ce conseil, placé auprès de l'Autorité des relations sociales des plateformes d'emploi (ARPE), couvre chauffeurs VTC et livreurs.",
+            "Répartition : 8 sièges pour les organisations de travailleurs, 8 sièges pour les clients professionnels, 3 sièges pour les organisations de plateformes, 5 sièges pour les personnalités qualifiées (4 auparavant) et 1 siège pour les associations de consommateurs et d'usagers des transports.",
+            {
+              "graphique": {
+                "type": "barres",
+                "titre": "Conseil des acteurs des plateformes : sièges par catégorie, arrêté du 4 décembre 2026",
+                "lecture": "Travailleurs et clients professionnels gardent 8 sièges chacun ; le seul siège ajouté va aux personnalités qualifiées, qui passent à 5.",
+                "series": [
+                  "Nombre de sièges"
+                ],
+                "max": 8,
+                "groupes": [
+                  {
+                    "libelle": "Organisations de travailleurs",
+                    "valeurs": [
+                      8
+                    ],
+                    "affiche": [
+                      "8 sièges"
+                    ]
+                  },
+                  {
+                    "libelle": "Clients professionnels",
+                    "valeurs": [
+                      8
+                    ],
+                    "affiche": [
+                      "8 sièges"
+                    ]
+                  },
+                  {
+                    "libelle": "Personnalités qualifiées",
+                    "valeurs": [
+                      5
+                    ],
+                    "affiche": [
+                      "5 sièges"
+                    ]
+                  },
+                  {
+                    "libelle": "Organisations de plateformes",
+                    "valeurs": [
+                      3
+                    ],
+                    "affiche": [
+                      "3 sièges"
+                    ]
+                  },
+                  {
+                    "libelle": "Consommateurs et usagers des transports",
+                    "valeurs": [
+                      1
+                    ],
+                    "affiche": [
+                      "1 siège"
+                    ]
+                  }
+                ],
+                "source": "Arrêté du 4 décembre 2026 (JO du 9 décembre 2026), article 1, consulté dans sa reproduction par LawPlayer et Tripalio"
+              }
+            },
+            "Aucun autre texte sur les VTC repéré au Journal officiel du 8 au 14 décembre 2026 : sommaire du 9 lu en entier, ceux des 10 et 11 en partie."
+          ],
+          "sources": [
+            {
+              "nom": "Kohen Avocats, reproduction du sommaire du Journal officiel du mercredi 9 décembre 2026 (n° 287) : « Arrêté du 4 décembre 2026 fixant le nombre de sièges par catégorie de membres au sein du Conseil des acteurs des plateformes »",
+              "url": "https://kohenavocats.com/journal-officiel/9-decembre-2026/",
+              "date": "9 décembre 2026"
+            },
+            {
+              "nom": "LawPlayer, texte intégral de l'arrêté du 4 décembre 2026 (reprise des données de Légifrance)",
+              "url": "https://lawplayer.com/fr/act/LEGITEXT000055217500",
+              "date": "données à jour au 10 décembre 2026"
+            },
+            {
+              "nom": "Tripalio, « Le Conseil des acteurs des plateformes évolue »",
+              "url": "https://presse.tripalio.fr/le-conseil-des-acteurs-des-plateformes-evolue/",
+              "date": "9 décembre 2026"
+            },
+            {
+              "nom": "Économie Matin, « VTC et livreurs, le conseil des plateformes passe de 24 à 25 sièges »",
+              "url": "https://www.economiematin.fr/conseil-acteurs-plateformes-arpe-sieges-arrete-9-decembre-2026",
+              "date": "10 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Commission Uber, Bolt, Heetch : combien les plateformes VTC prennent sur chaque course en 2026",
+              "url": "https://revision-vtc.fr/dossiers/commission-plateformes-vtc-uber-bolt-heetch.html",
+              "date": "11 décembre 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Examen",
+      "breves": [
+        {
+          "titre": "Examen VTC : des chauffeurs demandent la suspension des sessions devant le centre d'examen de La Penne-sur-Huveaune le 8 décembre 2026",
+          "texte": [
+            "Le mardi 8 décembre 2026, des chauffeurs VTC de la région marseillaise se sont rassemblés devant le centre d'examen VTC de La Penne-sur-Huveaune (Bouches-du-Rhône) pour demander la suspension des examens, jugeant le marché saturé. France 3 compte une centaine de chauffeurs, La Provence plus d'une quarantaine ; La Provence écrit qu'ils ont perturbé l'examen qui s'y tenait.",
+            "L'appel venait de FO-INV 13, de l'Union des VTC du Sud et de l'Union des chauffeurs VTC de Marseille, qui demandent aussi une concertation nationale sur le calendrier et la fréquence des examens. Au 14 décembre 2026, aucune suspension des examens n'a été annoncée par l'État ni par les chambres de métiers et de l'artisanat."
+          ],
+          "sources": [
+            {
+              "nom": "France 3 Provence-Alpes-Côte d'Azur, « \"Il faut suspendre les examens\" : les chauffeurs VTC veulent limiter le nombre de nouveaux indépendants sur un marché totalement saturé » (reprise par Titres Presse)",
+              "url": "https://www.titrespresse.com/32145272603/vtc-penne-huveaune",
+              "date": "8 décembre 2026"
+            },
+            {
+              "nom": "La Provence, « Les chauffeurs VTC perturbent un examen à La Penne-sur-Huveaune pour revendiquer de meilleures conditions de travail » (reprise par Titres Presse)",
+              "url": "https://www.titrespresse.com/32145162603/vtc-penne-huveaune",
+              "date": "8 décembre 2026"
+            },
+            {
+              "nom": "Maritima, « Marseille : les chauffeurs VTC passent à l'action avec une opération escargot ce mardi »",
+              "url": "https://maritima.fr/actualites/social/marseille/17306/marseille-les-chauffeurs-vtc-passent-a-laction-avec-une-operation-escargot-ce-mardi",
+              "date": "8 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Réussir l'examen VTC du premier coup",
+              "url": "https://revision-vtc.fr/dossiers/reussir-examen-vtc-premier-coup.html",
+              "date": "guide"
+            },
+            {
+              "nom": "revision-vtc.fr, Inscription à l'examen VTC : quelles pièces fournir ?",
+              "url": "https://revision-vtc.fr/questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html",
+              "date": "1er décembre 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Cotisations et statut",
+      "breves": [
+        {
+          "titre": "Budget 2027 de la Sécurité sociale : deux 49.3 et deux motions de censure rejetées le 11 décembre 2026, le texte reste un projet",
+          "texte": [
+            "Le gouvernement a engagé sa responsabilité (article 49.3 de la Constitution) sur le projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 le 8 décembre 2026 pour la première partie, puis le 11 décembre 2026 pour la deuxième partie. Les deux motions de censure déposées le 8 décembre ont été rejetées le 11 décembre, avec 125 voix et 172 voix.",
+            "Deux nouvelles motions ont été déposées le 11 décembre. Le texte n'est pas adopté définitivement au 14 décembre 2026 ; la version du Sénat du 18 novembre 2026 prévoit la couverture accidents du travail des travailleurs des plateformes, chauffeurs VTC compris."
+          ],
+          "sources": [
+            {
+              "nom": "Assemblée nationale, dossier législatif du PLFSS pour 2027",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
+              "date": "mis à jour le 11 décembre 2026"
+            },
+            {
+              "nom": "Reuters, repris par Boursorama, « Échec des motions de censure contre le gouvernement Lecornu »",
+              "url": "https://www.boursorama.com/impots/actualites/echec-des-motions-de-censure-contre-le-gouvernement-lecornu-696fe1f28401ef3466d076653bd72053",
+              "date": "11 décembre 2026"
+            },
+            {
+              "nom": "Polradar, « Budgets 2027 de l'État et de la Sécurité sociale au Parlement »",
+              "url": "https://polradar.fr/dossiers/budgets-2027-etat-securite-sociale/",
+              "date": "11 décembre 2026"
+            },
+            {
+              "nom": "TPE Actu, « PLFSS 2027 : à trois semaines du 1er janvier, les entreprises restent dans le flou »",
+              "url": "https://tpeactu.fr/2026/12/08/plfss-2027-8-decembre-mesures-entreprises/",
+              "date": "mis à jour le 11 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Assurance VTC : les obligations du chauffeur",
+              "url": "https://revision-vtc.fr/dossiers/assurance-vtc-obligations-chauffeur.html",
+              "date": "17 novembre 2026"
+            },
+            {
+              "nom": "Sénat, projet de loi de financement de la sécurité sociale pour 2027, texte adopté n° 33 (2026-2027) du 18 novembre 2026",
+              "url": "https://www.senat.fr/leg/tas26-033.html",
+              "date": "18 novembre 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "impact_livre": [
+    "Aucune règle du livre ne change.",
+    "Conseil des acteurs des plateformes (fiches A8.1, les droits du chauffeur face à la plateforme, et A8.2, revenu minimal et désactivation) : seul le nombre de sièges du conseil passe de 24 à 25 ; le rôle de l'ARPE et les règles du dialogue social sont inchangés.",
+    "Examen (fiche A2.4, l'examen, seule porte d'entrée) : la demande de suspension des examens n'a donné lieu à aucune décision ; les règles et le calendrier de l'examen sont inchangés au 14 décembre 2026.",
+    "Couverture accidents du travail (fiche A8.1) : toujours un projet, la fiche reste exacte."
+  ],
+  "verifie": "14 décembre 2026"
+}
