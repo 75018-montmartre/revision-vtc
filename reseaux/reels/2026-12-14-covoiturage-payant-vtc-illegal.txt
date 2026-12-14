@@ -1,0 +1,41 @@
+RÉEL · Covoiturage payant : à partir de quand devient-il du transport illégal ?
+Page : https://revision-vtc.fr/questions/2026-12-14-covoiturage-payant-vtc-illegal.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Covoiturage payant : où est la limite ?
+  Voix : Faire payer ses passagers en covoiturage : à partir de quand est-ce illégal ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Deux conditions dans la loi
+    Voix : Le Code des transports définit le covoiturage : un trajet que le conducteur fait pour son propre compte, sans autre argent que le partage des frais.
+  Plan 2
+    Écran : 48 € de frais, 36 € encaissés
+    Voix : Exemple : le trajet coûte 48 euros. Trois passagers paient 12 euros chacun, le conducteur paie sa part. C'est du covoiturage.
+  Plan 3
+    Écran : 60 € encaissés = bénéfice
+    Voix : S'il demande 20 euros par passager, il encaisse 60 euros. Il fait un bénéfice : selon la DGCCRF, ce n'est plus du covoiturage.
+  Plan 4
+    Écran : Rouler pour un tiers : pas du covoiturage
+    Voix : Conduire quelqu'un là où l'on n'a rien à faire, contre paiement, ce n'est pas du covoiturage non plus.
+  Plan 5
+    Écran : Sans carte : 3 ans, 45 000 €
+    Voix : Faire le travail d'un taxi ou d'un VTC sans carte professionnelle : jusqu'à trois ans de prison et 45 000 euros d'amende.
+
+CHUTE
+  Écran : Partager les frais, pas gagner d'argent
+  Voix : Le covoiturage s'arrête au partage des frais. Au-delà, ce n'est plus du covoiturage. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Covoiturage : le Code des transports le limite au partage des frais d'un trajet que le conducteur fait pour son propre compte. Bénéfice ou trajet fait pour un tiers : ce n'est plus du covoiturage. Réaliser des prestations de transport réservées aux taxis et aux VTC sans carte professionnelle est puni de trois ans de prison et 45 000 € d'amende (article L3124-12).
+  https://revision-vtc.fr/questions/2026-12-14-covoiturage-payant-vtc-illegal.html
+  #examenvtc #chauffeurvtc #vtc #covoiturage #cartevtc #transport #reglementation
+
+SOURCES
+  - Code des transports, article L3132-1 (Légifrance) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039784386
+  - Ministère de la Transition écologique, dépliant fraude au covoiturage (juin 2023) : https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/flyer_fraude_covoiturage.pdf
+  - DGCCRF, « Covoiturage : la réglementation applicable » (18 mars 2025) : https://www.economie.gouv.fr/dgccrf/covoiturage-reglementation-applicable
+  - Code des transports, article L3124-12 (Légifrance) : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000029530888
+  - Service-public.fr, revenus du covoiturage : https://www.service-public.gouv.fr/particuliers/vosdroits/F36495/0?idFicheParent=F33879
+  - Ministère de l'Économie, « Covoiturage : serez-vous imposable sur les sommes perçues ? » : https://www.economie.gouv.fr/particuliers/covoiturage-declarer-revenus
+  - Code des transports, articles L3120-1 et L3120-2-2 : https://revision-vtc.fr/wiki/l3120-1.html

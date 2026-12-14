@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 14 décembre 2026, 9 h 10 · Question VTC du jour
+
+- Question : « Covoiturage payant : à partir de quand devient-il du transport illégal ? »
+- Page : https://revision-vtc.fr/questions/2026-12-14-covoiturage-payant-vtc-illegal.html
+- Réponse courte : dès que le conducteur fait un bénéfice, ou qu'il ne fait pas le trajet pour son propre compte : le covoiturage se limite au partage des frais (article L3132-1 du Code des transports). Faire le travail d'un taxi ou d'un VTC sans carte professionnelle est puni de trois ans de prison et 45 000 € d'amende (article L3124-12).
+- Nouveau (premier contenu du site sur la frontière covoiturage / transport professionnel, fiches A1.3, A5.6, A1.1) : définition de L3132-1 (version du 27 décembre 2019), deux conditions cumulatives selon la DGCCRF, exemple chiffré (trajet à 48 € : 36 € encaissés en partageant les frais, 60 € encaissés avec un bénéfice de 12 €), trajet fait pour un tiers, règle fiscale de service-public.fr F36495, peines de L3124-12 (version du 27 juin 2026), L3143-4 pour l'organisateur, risque d'assurance.
+- Infographie : graphique en barres (48 €, 36 €, 60 €). Script du réel : `reseaux/reels/2026-12-14-covoiturage-payant-vtc-illegal.txt`.
+- Relecture indépendante : 36 affirmations confirmées, 3 non trouvées (retirées ou reformulées : « la carte s'obtient après l'examen », « exploitant inscrit au registre », « seul le taxi peut prendre un client dans la rue »), 1 incertaine corrigée (titre et date de la page du ministère de l'Économie) ; formulation de la sanction resserrée sur les prestations réservées aux taxis et VTC (réponse courte, à retenir, réel) ; liste de L3143-4 complétée.
+- Sources lues ce jour : Légifrance L3132-1 et section de L3124-12 (en vigueur au 14 décembre 2026) ; DGCCRF « Covoiturage : la réglementation applicable » (18 mars 2025) ; dépliant du ministère de la Transition écologique (juin 2023) ; service-public.fr F36495 (vérifiée le 15 avril 2026) ; ministère de l'Économie (version du 11 septembre 2018). Textes du wiki : L3120-1, L3120-2-2, L3143-4. Non lu : décret n° 2020-678 sur Légifrance (copie GART seulement, non cité).
+- Écartés faute de certitude : compte bancaire dédié du micro-entrepreneur (règle différente si l'activité est commerciale, qualification du VTC non tranchée) ; prime d'activité du micro-entrepreneur (sources contradictoires depuis la réforme d'avril 2026).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 14 décembre 2026, 7 h 50 · Actualité VTC n° 11 (tâche du lundi)
 
 - Page : https://revision-vtc.fr/actualite/2026-12-14.html (période du 8 au 14 décembre 2026)
