@@ -6,6 +6,18 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 15 décembre 2026, 10 h 47 · Article n° 24 (tâche tous les deux jours)
+
+- Titre : « Voiture électrique VTC : est-ce obligatoire en 2027 ? Quotas des plateformes, ZFE, aides et coût de la recharge »
+- Page : https://revision-vtc.fr/dossiers/voiture-electrique-vtc-obligatoire-zfe-quotas.html
+- En bref : aucun texte n'oblige un chauffeur VTC à rouler en électrique en 2027. Le quota de véhicules à faibles émissions (10 % jusqu'à fin 2026, 20 % au 31 décembre 2027 et 2028, 35 % à partir de 2029) vise les centrales de réservation de plus de 100 conducteurs (Code de l'environnement, L224-11 et D224-15-12 C). Une hybride non rechargeable n'y compte pas (plafond de 50 g de CO2 par km) mais reste autorisée. Énergie pour 60 000 km : 5 565 € en hybride essence, 1 633 € en recharge à domicile, 4 325 € en recharge rapide publique.
+- Nouveau : premier contenu du site sur le verdissement des plateformes, les ZFE et la voiture électrique (fiches G2.3, C5.6, F3.3) ; qui compte dans le quota ; part des VTC, taxis parisiens et taxis de province ; ZFE de Paris (sanctions repoussées au 1er janvier 2028) et de Lyon (Crit'Air 2 annoncés pour 2028) ; prime taxi fermée aux VTC ; prix du kWh au-delà duquel l'électrique coûte plus cher que l'essence (0,68 €).
+- Infographies : 3 (colonnes « part minimale », barres « part des voitures en 2024 », barres « énergie pour 60 000 km ») et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : 47 points confirmés, tous les calculs confirmés ; corrigés : liste des ZFE (pas seulement Paris et Lyon), report des sanctions du Grand Paris, « moins de 7 ans », titre de la partie Aides, périmètre de Lyon, publication des pourcentages par l'État, champ des chiffres de l'Observatoire.
+- À surveiller : prix du carburant daté du 12 décembre 2026 dans le calcul (non mis à jour automatiquement) ; calendrier des ZFE de Strasbourg (sources divergentes, non publié) et de Lyon ; droit d'un chauffeur VTC indépendant à la prime générale (non tranché).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index des guides et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 15 décembre 2026, 9 h 09 · Question VTC du jour
 
 - Question : « Livre des recettes : un chauffeur VTC en micro-entreprise doit-il en tenir un ? »
