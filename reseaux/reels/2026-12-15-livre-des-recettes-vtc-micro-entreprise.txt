@@ -1,0 +1,44 @@
+RÉEL · Livre des recettes : un chauffeur VTC en micro-entreprise doit-il en tenir un ?
+Page : https://revision-vtc.fr/questions/2026-12-15-livre-des-recettes-vtc-micro-entreprise.html
+
+ACCROCHE (0 à 3 s)
+  Écran : VTC en micro : et votre livre des recettes ?
+  Voix : Chauffeur VTC en micro-entreprise : tenez-vous votre livre des recettes ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Oui, il est obligatoire
+    Voix : La micro-entreprise dispense de bilan, pas de livre des recettes. Il se remplit au jour le jour.
+  Plan 2
+    Écran : Date, montant, client, paiement, justificatif
+    Voix : Pour chaque recette : la date d'encaissement, le montant, l'origine, le mode de règlement et la référence du justificatif.
+  Plan 3
+    Écran : Moins de 76 € : ligne globale
+    Voix : Les courses de particuliers payées au comptant, à moins de 76 euros chacune, peuvent tenir sur une ligne globale en fin de journée. Gardez les justificatifs.
+  Plan 4
+    Écran : Franchise de TVA : registre des achats aussi
+    Voix : Vous êtes en franchise en base de TVA ? Vous tenez aussi un registre annuel de vos achats.
+  Plan 5
+    Écran : À garder 10 ans
+    Voix : Le livre, le registre et les justificatifs se conservent 10 ans à partir de la clôture de l'exercice.
+
+CHUTE
+  Écran : Micro-entreprise = livre des recettes
+  Voix : En micro-entreprise, le livre des recettes est obligatoire. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Chauffeur VTC en micro-entreprise : le livre des recettes est obligatoire. En franchise en base de TVA, il faut aussi un registre annuel des achats. Livre, registre et justificatifs se conservent 10 ans.
+  https://revision-vtc.fr/questions/2026-12-15-livre-des-recettes-vtc-micro-entreprise.html
+  #examenvtc #chauffeurvtc #vtc #microentreprise #livredesrecettes #comptabilite #gestion
+
+SOURCES
+  - Entreprendre.Service-Public.fr, « Obligations comptables du micro-entrepreneur » (fiche F23266, vérifiée le 7 septembre 2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F23266
+  - Entreprendre.Service-Public.fr, « Registres obligatoires du micro-entrepreneur » (fiche F36018, vérifiée le 21 février 2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F36018?lang=fr
+  - BOFiP, BOI-BIC-DECLA-30-30, obligations fiscales et comptables du régime des micro-entreprises (§ 10 à 40, version en vigueur depuis le 12 septembre 2012) : https://bofip.impots.gouv.fr/bofip/6970-PGP.html
+  - BOFiP, BOI-TVA-DECLA-40-10-20, conséquences de la franchise en base de TVA (§ 290, version du 1er juillet 2026) : https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701
+  - BOFiP, BOI-TVA-DECLA-30-10-10, tenue d'une comptabilité ou d'un livre spécial (§ 40, 240 et 250 : seuil de 76 € par opération, taxes comprises) : https://bofip.impots.gouv.fr/doctrine/pgp/1027-PGP
+  - Code de commerce, article L123-28 (Légifrance, version en vigueur depuis le 6 août 2008) : https://www.legifrance.gouv.fr/codes/id/LEGIARTI000019289307/2008-08-06/
+  - Code de commerce, article D123-205-1 (Légifrance, version en vigueur depuis le 4 novembre 2019) : https://legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000005634379&idArticle=LEGIARTI000020001341
+  - Code général des impôts, article 286 (Légifrance, version en vigueur depuis le 27 juin 2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054337091
+  - Livre des procédures fiscales, article L73 (Légifrance, version en vigueur depuis le 7 mai 2012) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025829330
+  - Impots.gouv.fr, « Je suis micro-entrepreneur, puis-je déduire des charges ? » (page modifiée le 14 octobre 2026) : https://www.impots.gouv.fr/professionnel/questions/je-suis-micro-entrepreneur-puis-je-deduire-des-charges

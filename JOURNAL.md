@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 15 décembre 2026, 9 h 09 · Question VTC du jour
+
+- Question : « Livre des recettes : un chauffeur VTC en micro-entreprise doit-il en tenir un ? »
+- Page : https://revision-vtc.fr/questions/2026-12-15-livre-des-recettes-vtc-micro-entreprise.html
+- Réponse courte : oui. Tout micro-entrepreneur tient un livre des recettes, dans l'ordre des dates : montant, origine, mode de règlement et référence du justificatif de chaque recette. S'il est en franchise en base de TVA, le chauffeur VTC tient aussi un registre annuel de ses achats. Les deux se conservent 10 ans.
+- Nouveau (premier contenu du site sur le livre des recettes et le registre des achats, fiches B2.2, B2.1, B4.3) : cinq mentions, ligne globale pour les courses de particuliers de moins de 76 €, journée d'exemple (cinq courses, 265 €, quatre lignes), registre des achats dû au titre de la TVA (article 286 du CGI, II) alors que le régime micro en dispense les prestataires de services, évaluation d'office au-delà de 10 % d'écart (article L73 du LPF).
+- Infographie : chiffres clés (76 €, 3 mois, 10 ans). Script du réel : `reseaux/reels/2026-12-15-livre-des-recettes-vtc-micro-entreprise.txt`.
+- Relecture indépendante : 36 affirmations confirmées, 2 non trouvées corrigées (attribution de « au comptant », numéro de paragraphe d'une source), 0 contredite ; ajoutés à sa demande puis vérifiés sur Légifrance : société mandataire, D123-205-1, article 286, L73, maintien transitoire de l'article 286 après le 1er janvier 2027.
+- Sources lues ce jour : Entreprendre.Service-Public.fr F23266 (7 septembre 2026) et F36018 (21 février 2026) ; BOFiP BOI-BIC-DECLA-30-30, BOI-TVA-DECLA-40-10-20 et BOI-TVA-DECLA-30-10-10 ; Légifrance L123-28 et D123-205-1 du Code de commerce, 286 du CGI, L73 du LPF ; impots.gouv.fr. Non lu : tableau de l'article 15 de l'ordonnance n° 2025-1247 (contenu connu par la note de Légifrance).
+- Écarté faute de certitude : façon d'inscrire les courses encaissées par une plateforme qui retient sa commission (aucune source officielle lue ; la page le dit) ; amende de l'article 1734 du CGI. À revérifier début 2027 : reprise de l'article 286 dans le Code des impositions sur les biens et services.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 14 décembre 2026, 9 h 10 · Question VTC du jour
 
 - Question : « Covoiturage payant : à partir de quand devient-il du transport illégal ? »
