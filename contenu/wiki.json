@@ -570,7 +570,7 @@
    "source": "Code des transports",
    "theme": "exploitant",
    "titre": "La demande d'inscription au registre",
-   "en_clair": "La demande se fait en ligne, avec l'attestation d'assurance RC professionnelle et le justificatif d'immatriculation de l'entreprise. Le dossier contient la preuve de capacité financière, la carte grise de chaque véhicule et la carte professionnelle de chaque conducteur. Tout changement est signalé dans les quinze jours.",
+   "en_clair": "Inscription au registre VTC : la demande se fait en ligne, avec l'attestation d'assurance RC professionnelle et le justificatif d'immatriculation de l'entreprise. Le dossier contient la preuve de capacité financière, la carte grise de chaque véhicule et la carte professionnelle de chaque conducteur. Tout changement est signalé en ligne dans les quinze jours francs.",
    "concretement": "Un véhicule de remplacement peut être utilisé exceptionnellement, au plus un mois, à condition de le déclarer au gestionnaire du registre.",
    "fiches": [
     [
@@ -659,8 +659,8 @@
    "source": "Code des transports",
    "theme": "exploitant",
    "titre": "La radiation du registre",
-   "en_clair": "L'exploitant est radié s'il ne remplit plus une condition d'inscription (par exemple s'il prête son inscription) ou s'il cesse son activité. La radiation intervient après une mise en demeure restée sans effet.",
-   "concretement": "Prêter son numéro d'inscription à un autre chauffeur entraîne la radiation.",
+   "en_clair": "Radiation du registre VTC : l'exploitant est radié s'il ne remplit plus une condition d'inscription, s'il prête son inscription ou s'il cesse son activité. La radiation intervient après une mise en demeure restée sans effet. Si l'exploitant demande lui-même sa radiation, ou si le gestionnaire constate qu'il a cessé son activité, une simple information préalable remplace la mise en demeure.",
+   "concretement": "Un exploitant prête ou loue son inscription à un autre chauffeur : il reçoit une mise en demeure, puis il est radié si elle reste sans effet.",
    "fiches": [
     [
      "G1.6",
@@ -1521,8 +1521,8 @@
    "source": "Code des transports",
    "theme": "plateformes",
    "titre": "L'amende administrative des plateformes (loi de 2026)",
-   "en_clair": "Depuis la loi du 25 juin 2026, une plateforme qui méconnaît les obligations des articles L3141-3 ou L3141-4 encourt une amende administrative de 150 € au plus par mise en relation, dans la limite de 5 % de son chiffre d'affaires annuel en France.",
-   "concretement": "L'amende est prononcée par l'administration, contestable devant le tribunal administratif.",
+   "en_clair": "Plateforme VTC : la loi prévoit jusqu'à 150 € d'amende par mise en relation irrégulière, mais les obligations sanctionnées ne s'appliquent pas encore. Ces obligations sont celles des articles L3141-3 et L3141-4, créés par la loi du 25 juin 2026. Un décret doit fixer leur date d'entrée en vigueur, au plus tard le premier jour du dix-huitième mois suivant la publication de la loi (article 28). Sur une année, le total des amendes ne peut pas dépasser 5 % du chiffre d'affaires hors taxes réalisé en France par la plateforme.",
+   "concretement": "La sanction vise la plateforme, pas le chauffeur. L'administration prononce l'amende, et la plateforme peut la contester devant le tribunal administratif.",
    "fiches": [
     [
      "A1.4",

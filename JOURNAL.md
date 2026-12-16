@@ -6,6 +6,23 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 16 décembre 2026, 8 h 04 · Veille du wiki (tâche du mercredi)
+
+- **PROBLÈME : 77 textes sur 78 confirmés identiques à Légifrance ; 1 non lu**, l'arrêté du 6 août 2025 sur le justificatif de réservation (article 1, pages refusées). Date « vérifié » laissée au 25 octobre 2026.
+- Aucun texte modifié, aucun article abrogé, aucune date de vigueur à corriger avec certitude. Les 23 autres textes non lus le 9 décembre ont tous été lus cette semaine.
+- Versions lues : copies Légifrance « en vigueur au » 4 novembre au 16 décembre 2026 selon les pages (R3122-1, R3122-4, R3122-5-1, R3122-10, R3124-1, -4, -6, -7, -11, -12, -13, D3120-21, D3120-32, R3141-2 à R3141-7, L3143-3, L3143-5, L1326-3 : version du 16 décembre 2026 ; R3141-1 : texte comparé sur la copie de 2022, même version affichée en vigueur le 11 novembre 2026). Sur la version du 16 décembre, aucun article R3120-1 à R3124-15 n'est entré en vigueur en 2026 hors R3120-6 et R3120-8-1 (12 août), déjà à jour.
+- Méthode : comparaison mot à mot faite par l'outil de lecture, qui ne recopie pas les articles en entier ; une erreur volontaire par lot (8 sur 8 repérées), plus un témoin par article en deuxième et troisième passes (tous repérés). Un écart infime (virgule, accent) n'est pas totalement exclu.
+- **À trancher : date de l'arrêté du 6 août 2025** (wiki : 30 août 2025 ; très probablement 29 octobre 2025). Légifrance affiche l'arrêté du 30 juillet 2013 « abrogé depuis le 29 octobre 2025 » par l'article 3 de cet arrêté ; Weblex donne aussi le 29 octobre, L'Officiel des métiers le 30 octobre. Article 4, qui fixe sans doute la date : https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052153232 (non lu, donc date non modifiée). La page d'entraînement G4.1 donne déjà le 29 octobre 2025.
+- Explications améliorées :
+  - https://revision-vtc.fr/wiki/l3143-5.html : **imprécision corrigée**. La page laissait croire que l'amende de 150 € des plateformes était déjà applicable ; elle dit maintenant que les obligations sanctionnées (L3141-3 et L3141-4) ne s'appliquent pas encore (loi n° 2026-534, article 28, III : date fixée par décret, au plus tard le premier jour du dix-huitième mois suivant la publication).
+  - https://revision-vtc.fr/wiki/r3122-4.html : « Radiation du registre VTC : … » en tête ; cas de la radiation sans mise en demeure (demande de l'exploitant ou cessation constatée) ; exemple précisé (la mise en demeure vient avant la radiation).
+  - https://revision-vtc.fr/wiki/r3122-1.html : « Inscription au registre VTC : … » en tête ; changements signalés « en ligne dans les quinze jours francs ».
+- Questions VTC et articles corrigés : aucun.
+- Repéré, hors wiki : L3120-6, L3124-4, L3142-5, R3124-14 et R3124-15 sans page ; L3141-3, L3141-4 et le nouveau II de L3141-2 toujours différés, aucun décret trouvé ; L1331-1 à L1332-8 lus : détachement de salariés, sans rapport avec les VTC (piste close).
+- Pour la prochaine veille : la page https://www.legifrance.gouv.fr/codes/id/LEGISCTA000030048381 (troisième partie réglementaire, version du jour) se lit aux décalages 185000 (R3120), 200000 (D3120), 270000 (R3122 à R3124) et 290000 (R3141) ; pour la partie législative, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023086525/LEGISCTA000023070966/ au décalage 200000 (L3143).
+- Contrôle technique : génération réussie, pages dans le sitemap avec titre, description et données structurées, llms.txt et llms-full.txt à jour, aucun lien interne cassé dans le wiki, axe sans erreur en clair et en sombre à 320 et 1 366 px (3 pages et index du wiki), aucun débordement.
+- Détail : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 15 décembre 2026, 10 h 47 · Article n° 24 (tâche tous les deux jours)
 
 - Titre : « Voiture électrique VTC : est-ce obligatoire en 2027 ? Quotas des plateformes, ZFE, aides et coût de la recharge »
