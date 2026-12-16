@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 16 décembre 2026, 9 h 00 · Question VTC du jour
+
+- Question : « Moteur allumé à l'arrêt : un VTC peut-il le laisser tourner en attendant un client ? »
+- Page : https://revision-vtc.fr/questions/2026-12-16-moteur-allume-arret-vtc-amende.html
+- Réponse courte : non. Un véhicule en stationnement doit avoir son moteur arrêté, sauf en cas de nécessité, notamment lors d'une mise en route à froid (arrêté du 12 novembre 1963, article 2). Contravention de 4e classe, amende forfaitaire de 135 € (article R318-1 du Code de la route).
+- Nouveau (premier contenu du site sur le moteur au ralenti, fiches C5.5, A3.3, C7.3) : différence entre arrêt et stationnement (R110-2), quatre situations en tableau, climatisation non citée par le texte, coût du ralenti (104 € à 208 € par an pour 30 minutes par jour, 220 jours).
+- Infographie : chiffres clés (90 €, 135 €, 375 €). Script du réel : `reseaux/reels/2026-12-16-moteur-allume-arret-vtc-amende.txt`.
+- Relecture indépendante : 34 affirmations confirmées, 0 contredite, 3 non trouvées telles quelles : 1 reformulée (« beaucoup de conducteurs pensent »), 2 gardées et présentées comme une lecture directe de R110-2 (attendre au volant un client absent est un stationnement).
+- Sources lues ce jour : Légifrance (arrêté du 12 novembre 1963, R318-1, R110-2) ; service-public.fr F18509 (20 novembre 2026) ; réponses ministérielles n° 11873 (15 septembre 2026) et n° 73945 (1er novembre 2016) ; Ademe (25 août 2026). Prix du carburant repris du simulateur (12 décembre 2026), non relu à la source.
+- Écartés : « ceinture en VTC » (déjà traitée dans la question sur le siège auto) ; cas des hybrides et électriques, règles locales des communes (aucun texte officiel lu).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 16 décembre 2026, 8 h 04 · Veille du wiki (tâche du mercredi)
 
 - **PROBLÈME : 77 textes sur 78 confirmés identiques à Légifrance ; 1 non lu**, l'arrêté du 6 août 2025 sur le justificatif de réservation (article 1, pages refusées). Date « vérifié » laissée au 25 octobre 2026.

@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-16",
+ "slug": "moteur-allume-arret-vtc-amende",
+ "question": "Moteur allumé à l'arrêt : un VTC peut-il le laisser tourner en attendant un client ?",
+ "reponse_courte": "Non. Un véhicule en stationnement doit avoir son moteur arrêté, sauf en cas de nécessité, notamment lors d'une mise en route à froid (arrêté du 12 novembre 1963, article 2). L'infraction est une contravention de 4e classe, soit une amende forfaitaire de 135 € (article R318-1 du Code de la route).",
+ "sections": [
+  {
+   "titre": "La règle : en stationnement, le moteur est arrêté",
+   "texte": [
+    "La règle tient en une phrase, écrite en 1963 et toujours en vigueur : « Les véhicules en stationnement doivent avoir leur moteur arrêté, sauf en cas de nécessité, notamment lors des mises en route à froid. » C'est l'article 2 de l'arrêté du 12 novembre 1963 sur les fumées des véhicules automobiles.",
+    "Cet arrêté complète l'article R318-1 du Code de la route, qui interdit aux véhicules à moteur d'émettre des fumées et des gaz toxiques, corrosifs ou odorants dans des conditions susceptibles d'incommoder la population ou de compromettre la santé et la sécurité publiques.",
+    "Ces textes visent tous les véhicules à moteur ou automobiles. Ils ne prévoient pas d'exception pour un VTC, même quand le chauffeur attend un client qui a réservé."
+   ]
+  },
+  {
+   "titre": "« Je suis resté au volant » : l'erreur à éviter",
+   "texte": [
+    "On peut croire que rester au volant suffit pour être « à l'arrêt » et non « en stationnement ». C'est faux. L'article R110-2 du Code de la route définit les deux mots :",
+    "1. **l'arrêt** est une immobilisation momentanée, « durant le temps nécessaire pour permettre la montée ou la descente de personnes, le chargement ou le déchargement du véhicule », le conducteur restant aux commandes ou à proximité pour pouvoir déplacer la voiture ;",
+    "2. **le stationnement** est l'immobilisation d'un véhicule sur la route « hors les circonstances caractérisant l'arrêt ».",
+    "Attendre vingt minutes un client qui n'est pas encore sorti ne correspond pas à cette définition de l'arrêt : c'est donc du stationnement, même avec les mains sur le volant. C'est une lecture directe de l'article, qui ne fixe pas de durée chiffrée. Voici comment la règle s'applique à quatre situations courantes.",
+    {
+     "tableau": {
+      "legende": "Moteur allumé ou arrêté : quatre situations d'un chauffeur VTC (lecture par revision-vtc.fr de l'article R110-2 du Code de la route et de l'article 2 de l'arrêté du 12 novembre 1963)",
+      "colonnes": [
+       "Situation",
+       "Arrêt ou stationnement ?",
+       "Moteur"
+      ],
+      "lignes": [
+       [
+        "Le client monte, le chauffeur charge sa valise et repart",
+        "Arrêt",
+        "Non visé par l'article 2, mais l'article R318-1 interdit toujours les fumées et gaz qui incommodent"
+       ],
+       [
+        "Le chauffeur attend au volant un client qui n'est pas encore là",
+        "Stationnement",
+        "Arrêté"
+       ],
+       [
+        "Le chauffeur gare la voiture et s'éloigne prendre un café",
+        "Stationnement",
+        "Arrêté"
+       ],
+       [
+        "Le chauffeur démarre à froid avant de partir",
+        "Stationnement",
+        "Peut tourner le temps de la mise en route : c'est l'exemple de nécessité du texte"
+       ]
+      ]
+     }
+    },
+    "Avant d'attendre, vérifiez aussi que vous en avez le droit à cet endroit : la règle est expliquée dans [« Retour à la base VTC : où attendre entre deux courses ? »](2026-11-26-retour-a-la-base-vtc-entre-deux-courses.html)."
+   ]
+  },
+  {
+   "titre": "Climatisation et chauffage : une « nécessité » ?",
+   "texte": [
+    "L'arrêté ne dresse pas la liste des cas de nécessité. Il n'en donne qu'un exemple, la mise en route à froid. Il ne cite ni la climatisation, ni le chauffage, ni le confort du client.",
+    "Laisser tourner le moteur pour garder l'habitacle à bonne température n'est donc pas une exception écrite dans le texte. Un chauffeur contrôlé ne peut pas s'appuyer sur l'arrêté pour affirmer qu'il y a droit."
+   ]
+  },
+  {
+   "titre": "Combien coûte l'amende ?",
+   "texte": [
+    "L'article R318-1 punit l'infraction de l'amende prévue pour les contraventions de la quatrième classe. Pour cette classe, la fiche de service-public.fr vérifiée le 20 novembre 2026 donne une amende forfaitaire de 135 €, minorée à 90 € en cas de paiement immédiat à l'agent ou dans les 15 jours (30 jours en télépaiement par carte si l'avis est envoyé au domicile), et majorée à 375 € si elle n'est pas payée à temps. Le délai normal de paiement est de 45 jours, ou 60 jours en télépaiement.",
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "90 €",
+        "texte": "amende minorée, payée tout de suite ou dans les 15 jours"
+       },
+       {
+        "valeur": "135 €",
+        "texte": "amende forfaitaire"
+       },
+       {
+        "valeur": "375 €",
+        "texte": "amende majorée, passé le délai de paiement"
+       }
+      ],
+      "titre": "Moteur allumé en stationnement : ce que coûte l'amende",
+      "lecture": "Payer dans les 15 jours fait baisser l'amende à 90 € ; laisser passer le délai la porte à 375 €.",
+      "source": "Code de la route, article R318-1 ; service-public.fr, fiche F18509, vérifiée le 20 novembre 2026"
+     }
+    },
+    "L'article ajoute que l'immobilisation du véhicule peut être prescrite. Il ne mentionne pas de retrait de points.",
+    "Le ministère chargé de la transition écologique a rappelé ces deux textes dans une réponse à une députée publiée le 15 septembre 2026. Il y indique que la gendarmerie relève chaque année « quelques centaines d'infractions » et que l'agent « privilégie généralement la prévention et la pédagogie ». L'amende n'est donc pas systématique, mais elle est bien prévue."
+   ]
+  },
+  {
+   "titre": "Ce que le ralenti coûte en carburant : le calcul",
+   "texte": [
+    "En 2016, une réponse du Gouvernement à un député estimait la surconsommation d'un véhicule thermique entre 0,5 et 1 litre par heure de fonctionnement à l'arrêt. Avec du SP95-E10 à 1,893 € le litre (moyenne nationale du 12 décembre 2026, calculée par ce site sur les prix déclarés au ministère de l'Économie), une heure de ralenti coûte de 0,95 € à 1,89 €.",
+    "Exemple fictif : un chauffeur laisse tourner son moteur 30 minutes par jour, 220 jours par an. Cela fait 110 heures, donc 55 à 110 litres, soit **104 € à 208 € par an**. C'est un ordre de grandeur : la consommation réelle dépend de la voiture.",
+    "L'Ademe, l'agence de la transition écologique, conseille d'arrêter le moteur à chaque arrêt prolongé : arrêter puis redémarrer consomme moins que laisser tourner le moteur au ralenti plus de 10 secondes (page mise à jour le 25 août 2026)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un véhicule en stationnement doit avoir son moteur arrêté, sauf en cas de nécessité, notamment lors d'une mise en route à froid (arrêté du 12 novembre 1963, article 2).",
+  "Attendre au volant un client qui n'est pas encore là ne correspond pas à la définition de l'arrêt de l'article R110-2 du Code de la route : c'est du stationnement.",
+  "L'infraction est une contravention de 4e classe : amende forfaitaire de 135 €, minorée à 90 €, majorée à 375 €, et immobilisation possible du véhicule."
+ ],
+ "wiki": [
+  "l3122-9",
+  "l3120-2"
+ ],
+ "fiches": [
+  [
+   "C5.5",
+   "L'écoconduite"
+  ],
+  [
+   "A3.3",
+   "Où attendre entre deux courses"
+  ],
+  [
+   "C7.3",
+   "Contraventions, délits, suspension, annulation"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Arrêté du 12 novembre 1963 relatif aux fumées produites par les véhicules automobiles, article 2 (Légifrance, en vigueur depuis le 1er janvier 1964, arrêté affiché en vigueur au 16 décembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006074457",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Code de la route, article R318-1 (Légifrance, version en vigueur depuis le 7 avril 2011, chapitre affiché en vigueur au 18 novembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006159584",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Code de la route, article R110-2 (Légifrance, version en vigueur depuis le 25 avril 2022)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Amende forfaitaire en cas de contravention au code de la route » (fiche F18509, vérifiée le 20 novembre 2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509?lang=fr",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Assemblée nationale, question écrite n° 11873, réponse du ministère chargé de la transition écologique publiée au Journal officiel le 15 septembre 2026",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11873.pdf",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Assemblée nationale, question écrite n° 73945, réponse publiée au Journal officiel le 1er novembre 2016 (surconsommation à l'arrêt)",
+   "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE73945.pdf",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Ademe, « L'écoconduite : une solution pour consommer moins de carburant et limiter vos émissions de CO2 » (mis à jour le 25 août 2026)",
+   "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
+   "date": "16 décembre 2026"
+  },
+  {
+   "nom": "Ministère de l'Économie, prix-carburants.gouv.fr, données ouvertes : moyenne nationale du SP95-E10 du 12 décembre 2026 calculée par revision-vtc.fr, reprise du simulateur du site",
+   "url": "https://www.prix-carburants.gouv.fr/rubrique/opendata/",
+   "date": "téléchargé le 13 décembre 2026"
+  }
+ ],
+ "verifie": "16 décembre 2026"
+}
