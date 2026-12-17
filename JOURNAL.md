@@ -6,6 +6,16 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 17 décembre 2026, 10 h 36 · Article n° 25 (tâche tous les deux jours)
+
+**Robotaxis en France : vont-ils remplacer les chauffeurs VTC ? Calendrier 2027-2030, règles et projets** · https://revision-vtc.fr/dossiers/robotaxi-france-remplacer-chauffeur-vtc.html
+
+En bref : non, pas à court terme. Au 17 décembre 2026, aucun robotaxi n'est ouvert au public en France ; les projets franciliens annoncent leurs premiers essais à partir de 2028, et la doctrine nationale d'homologation est promise pour le premier semestre 2027. Le Code des transports (R3151-1, en vigueur depuis le 1er septembre 2022) prévoit déjà des services automatisés de transport particulier et désigne l'exploitant de VTC comme organisateur. 133 véhicules chiffrés à ce jour, face à 71 300 chauffeurs VTC actifs en 2024.
+
+À surveiller : les pages du ministère des Transports (ecologie.gouv.fr) n'ont pas pu être lues ; les annonces de l'État reposent sur plusieurs articles de presse concordants. Guide à mettre à jour à la parution de la doctrine d'homologation (premier semestre 2027) et au résultat de la concertation avec les taxis et les VTC.
+
+Publication : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 17 décembre 2026, 9 h 21 · Question VTC du jour
 
 - Question : « Airbag Takata « stop drive » : une voiture VTC peut-elle encore rouler ? »

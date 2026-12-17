@@ -1,0 +1,497 @@
+{
+ "numero": 25,
+ "slug": "robotaxi-france-remplacer-chauffeur-vtc",
+ "domaine": "F",
+ "date": "2026-12-17",
+ "titre": "Robotaxis en France : vont-ils remplacer les chauffeurs VTC ? Calendrier 2027-2030, règles et projets",
+ "titre_page": "Robotaxi en France : la fin des chauffeurs VTC ? Dates et règles",
+ "description": "Aucun robotaxi ouvert au public en France fin 2026. Projets franciliens annoncés à partir de 2028, face à 71 300 chauffeurs VTC actifs. Dates et règles.",
+ "mots_cles": [
+  "robotaxi France",
+  "robotaxi Paris 2028",
+  "avenir chauffeur VTC",
+  "voiture autonome VTC",
+  "Waymo Paris",
+  "Uber robotaxi France",
+  "métier chauffeur VTC 2030"
+ ],
+ "chapeau": "Londres et Zagreb ont déjà leurs robotaxis. La France annonce les siens pour 2028. Faut-il encore devenir chauffeur VTC ? Voici ce qui est décidé, ce qui n'est qu'un projet, et ce que personne ne sait encore.",
+ "en_bref": [
+  "**Non, pas à court terme : au 17 décembre 2026, aucun robotaxi n'est ouvert au public en France.** Les projets franciliens de robotaxis annoncent leurs premiers essais **à partir de 2028**, et les règles nationales d'homologation (l'autorisation technique d'un véhicule) sont promises pour le **premier semestre 2027**.",
+  "Les deux projets franciliens avancent jusqu'à 33 véhicules au départ pour le premier, et jusqu'à 100 en 2030 pour le second. La France comptait **71 300 chauffeurs VTC actifs** sur les plateformes en 2024. Au-delà de 2030, l'incertitude est réelle : le cabinet BCG prévoit 120 000 robotaxis en Europe en 2035, dans son scénario de base."
+ ],
+ "sections": [
+  {
+   "id": "exemple",
+   "titre": "Faut-il encore passer l'examen VTC ? La question d'Inès",
+   "blocs": [
+    "Inès prépare l'examen VTC pour 2027. Son frère lui envoie une vidéo de robotaxi à Londres : « Dans deux ans, ton métier n'existe plus. » Elle hésite à payer son inscription.",
+    "Pour répondre, il faut séparer trois choses que les vidéos mélangent :",
+    {
+     "liste": [
+      "**ce qui roule déjà**, à l'étranger surtout, et souvent avec une personne au volant ;",
+      "**ce qui est annoncé en France**, avec des dates, mais des autorisations encore à obtenir ;",
+      "**ce que la loi permet**, qui est plus avancé qu'on ne le croit."
+     ]
+    },
+    "Un mot de vocabulaire d'abord. Un **robotaxi** est une voiture qui transporte des clients sans que personne ne conduise. On parle de « niveau 4 » : la voiture se conduit seule, mais seulement dans une zone et des conditions prévues à l'avance."
+   ]
+  },
+  {
+   "id": "calendrier",
+   "titre": "Quand les robotaxis arrivent-ils en France ? Le calendrier annoncé",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "Premier semestre 2027",
+        "texte": "règles nationales d'homologation promises par l'État"
+       },
+       {
+        "valeur": "2028",
+        "texte": "premiers essais annoncés par les projets franciliens"
+       },
+       {
+        "valeur": "2030",
+        "texte": "passage à plus grande échelle visé par les projets"
+       }
+      ],
+      "source": "Assises du véhicule autonome du 23 octobre 2026, presse spécialisée"
+     }
+    },
+    "Le 23 octobre 2026, le ministre des Transports a réuni la filière aux Assises du véhicule autonome. L'État y a annoncé une **doctrine nationale d'homologation** pour le **premier semestre 2027** : un document qui dira comment prouver qu'un véhicule sans conducteur est sûr. C'est une annonce, pas un texte publié.",
+    "Les projets de transport de personnes, eux, visent **2028** pour les premiers essais et **2030** pour grandir :",
+    {
+     "tableau": {
+      "legende": "Projets de véhicules autonomes annoncés en Île-de-France (situation au 17 décembre 2026)",
+      "colonnes": [
+       "Projet",
+       "Type de service",
+       "Début annoncé",
+       "Taille annoncée"
+      ],
+      "lignes": [
+       [
+        "Métropole du Grand Paris, Bolt et Stellantis",
+        "Voitures autonomes",
+        "À partir de 2028, dans cinq communes au plus",
+        "Jusqu'à 33 véhicules au départ ; une trentaine de communes visées en 2030, nombre de véhicules non publié"
+       ],
+       [
+        "Ville de Clichy, taxis G7 et Milla",
+        "Robotaxis, avec un chauffeur de taxi à bord au début",
+        "Pas de date ferme",
+        "Jusqu'à 100 véhicules en 2030"
+       ],
+       [
+        "Île-de-France Mobilités",
+        "Navettes de transport collectif, pas des robotaxis",
+        "Début 2028 (Versailles Grand Parc, Saint-Quentin-en-Yvelines, Paris-Saclay)",
+        "Une vingtaine de navettes, puis plus de 100 à terme"
+       ]
+      ]
+     }
+    },
+    "Les deux premiers projets sont candidats à un programme européen, ADACities, qui vise des flottes de 100 véhicules autonomes ou plus par ville d'ici 2030. Fin octobre 2026, les deux candidatures devaient encore être évaluées pour savoir si elles seraient retenues. Et l'exploitation commerciale dépend d'autorisations qui restent à obtenir.",
+    "Et Waymo, la filiale de Google ? Elle a créé une société en France en juin 2026. Créer une société n'est pas une autorisation de transporter des clients : nous n'avons trouvé aucune date d'ouverture à Paris.",
+    "Ces essais ne seraient pas les tout premiers du pays : à Rouen, quatre Renault Zoe autonomes ont déjà été testées sur route ouverte en 2018, dans un projet lancé en 2017."
+   ]
+  },
+  {
+   "id": "etranger",
+   "titre": "Londres, Zagreb, États-Unis : ce qui roule vraiment aujourd'hui",
+   "blocs": [
+    "Les vidéos sont vraies, mais il faut regarder qui est assis à l'avant.",
+    {
+     "tableau": {
+      "legende": "Robotaxis transportant des passagers : trois exemples",
+      "colonnes": [
+       "Lieu",
+       "Depuis",
+       "Quelqu'un au volant ?",
+       "Pour qui ?"
+      ],
+      "lignes": [
+       [
+        "Londres (Uber et Wayve)",
+        "Septembre 2026",
+        "Oui, un chauffeur licencié surveille le trajet",
+        "Clients Uber, au prix d'une course classique"
+       ],
+       [
+        "Zagreb (Verne et Pony.ai)",
+        "Avril 2026",
+        "Oui au lancement ; essais sans personne au volant depuis septembre 2026",
+        "Les trajets sans personne au volant sont réservés à des invités"
+       ],
+       [
+        "États-Unis (Waymo)",
+        "Plusieurs années",
+        "Non",
+        "Clients payants, dans 10 villes en mars 2026, dont quatre alors sur invitation"
+       ]
+      ]
+     }
+    },
+    "À **Londres**, le client qui commande une course peut se voir proposer une voiture autonome. Mais « a trained and TfL licensed private hire driver is onboard », écrit Uber : un chauffeur formé, titulaire de la licence locale de voiture avec chauffeur, reste à bord. Il y a donc encore un professionnel dans chaque voiture, mais il surveille au lieu de conduire.",
+    "Aux **États-Unis**, la bascule est réelle. Waymo assurait environ **500 000 courses payantes par semaine dans 10 villes** en mars 2026, contre 50 000 en mai 2024 : dix fois plus en moins de deux ans. C'est la raison de prendre le sujet au sérieux. C'est aussi le résultat de plusieurs années de travail, ville par ville.",
+    {
+     "idee_recue": {
+      "idee": "Les robotaxis roulent déjà partout en Europe sans chauffeur.",
+      "realite": "À Londres, un chauffeur licencié reste à bord. À Zagreb, les trajets sans personne au volant sont des essais sur invitation. En France, une navette autonome circule depuis mars 2026 sur l'A10, avec un opérateur à bord et des passagers volontaires : ce n'est pas un robotaxi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loi",
+   "titre": "Robotaxi et loi française : ce que le Code des transports prévoit déjà",
+   "blocs": [
+    "Beaucoup pensent que la loi interdit tout. C'est plus subtil. Le **décret n° 2021-873 du 29 juin 2021** a créé dans le Code des transports les « systèmes de transport routier automatisés ». L'article R3151-1, en vigueur depuis le 1er septembre 2022, fixe le cadre :",
+    {
+     "liste": [
+      "**une zone limitée** : le système est déployé « sur des parcours ou zones de circulation prédéfinis », pas partout ;",
+      "**tous les types de transport** : le service peut être « public collectif ou particulier de personnes ». Or le transport public particulier, c'est [la famille des taxis et des VTC](../wiki/l3120-1.html) ;",
+      "**un humain à distance** : une personne habilitée peut intervenir depuis l'extérieur du véhicule ;",
+      "**une preuve de sécurité avant l'ouverture** : avec l'avis favorable d'un organisme qualifié (article R3152-11)."
+     ]
+    },
+    "Le détail le plus intéressant pour un chauffeur est ailleurs. Pour le transport public particulier, le décret désigne comme organisateur du service « l'exploitant au sens de l'article L. 3122-1 ». C'est-à-dire **[l'exploitant de VTC](../wiki/l3122-1.html)**. C'est lui qui prend la décision de mise en service, une fois la sécurité démontrée, et qui prévient le préfet avant de commencer.",
+    "Notre lecture : dans ce texte, un robotaxi relevant du transport particulier passerait par un exploitant de VTC, pas à côté de lui. Deux questions restent pourtant ouvertes :",
+    {
+     "liste": [
+      "**Le mot « chauffeur »** : l'article L3122-1 parle de « voitures de transport **avec chauffeur** », et [la carte professionnelle](../wiki/l3120-2-2.html) est exigée du conducteur. Nous n'avons pas trouvé de texte qui dise comment ces règles s'appliquent à une voiture sans personne au volant.",
+      "**L'homologation** : selon un compte rendu des Assises publié par Entreprises engagées 64, les véhicules autonomes qui circulent aujourd'hui ne sont pas homologués et roulent sous un régime spécial d'expérimentation. D'où l'importance de la doctrine attendue en 2027."
+     ]
+    },
+    {
+     "note": "Un client peut-il dès aujourd'hui commander un trajet en robotaxi avec une application en France ? Non : au 17 décembre 2026, aucun service de ce type n'est ouvert au public."
+    }
+   ]
+  },
+  {
+   "id": "nombre",
+   "titre": "133 robotaxis chiffrés à ce jour, 71 300 chauffeurs VTC : l'ordre de grandeur",
+   "blocs": [
+    "Comparons ce qui est comparable : les voitures autonomes **annoncées avec un nombre** et les chauffeurs **en activité**. Nous laissons de côté les navettes d'Île-de-France Mobilités, qui relèvent du transport collectif.",
+    {
+     "liste": [
+      "projet Bolt et Stellantis : jusqu'à 33 véhicules au départ ;",
+      "projet Clichy, G7 et Milla : jusqu'à 100 véhicules en 2030 ;",
+      "total : 133 véhicules chiffrés à ce jour. Ce n'est pas un plafond : la taille du premier projet en 2030 n'est pas publiée."
+     ]
+    },
+    "Face à eux, **71 300 chauffeurs VTC** étaient actifs sur les plateformes en 2024, en France métropolitaine (au moins 100 courses et 20 jours travaillés dans l'année). Ces 133 voitures représentent **0,19 %** de ce nombre (133 divisés par 71 300), soit une voiture autonome pour environ 536 chauffeurs.",
+    "Ce calcul a trois limites. Une voiture autonome peut rouler plus longtemps qu'un chauffeur, donc faire plus de courses. Ces projets se concentrent dans quelques communes : l'effet local serait plus fort que la moyenne nationale. Et le total pourrait grandir : le premier projet vise une trentaine de communes en 2030, sans dire avec combien de voitures.",
+    "Un autre chiffre mérite votre attention dès aujourd'hui : le nombre de chauffeurs a augmenté de 27 % en un an, entre 2023 et 2024, quand les courses n'ont progressé que de 16 %. Le détail est dans [Le VTC en chiffres](../dossiers/vtc-en-chiffres-nombre-chauffeurs-france.html)."
+   ]
+  },
+  {
+   "id": "2035",
+   "titre": "Après 2030 : la prévision de 120 000 robotaxis en Europe",
+   "blocs": [
+    "Plus loin, il ne s'agit plus de projets mais de **prévisions**. En janvier 2026, le cabinet de conseil BCG a publié les siennes pour 2035, dans son scénario de base : 850 000 robotaxis en Chine, 350 000 aux États-Unis et **120 000 en Europe**.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Robotaxis en circulation en 2035, selon le cabinet BCG",
+      "lecture": "L'Europe resterait loin derrière la Chine et les États-Unis. C'est une prévision, pas un fait.",
+      "series": [
+       "Robotaxis prévus en 2035"
+      ],
+      "groupes": [
+       {
+        "libelle": "Chine",
+        "valeurs": [
+         850000
+        ],
+        "affiche": [
+         "850 000"
+        ]
+       },
+       {
+        "libelle": "États-Unis",
+        "valeurs": [
+         350000
+        ],
+        "affiche": [
+         "350 000"
+        ]
+       },
+       {
+        "libelle": "Europe",
+        "valeurs": [
+         120000
+        ],
+        "affiche": [
+         "120 000"
+        ]
+       }
+      ],
+      "source": "BCG, « Here at Last: The Evolution of the Robotaxi », janvier 2026"
+     }
+    },
+    "Pourquoi l'Europe irait-elle moins vite ? L'étude avance deux raisons : des autorités de réglementation plus morcelées et des coûts d'exploitation plus élevés. En Chine, ces coûts sont de 30 à 50 % plus bas. Les autorisations pour rouler sans conducteur peuvent prendre environ deux ans, et s'obtiennent en général plus vite en Chine. L'étude estime aussi qu'il faut quatre à six ans pour couvrir toute une grande ville. Et une société devrait exploiter de 15 000 à 20 000 véhicules, répartis sur 10 à 15 villes, pour atteindre l'équilibre financier.",
+    "Mais la même étude contient un avertissement : déployés à grande échelle, les robotaxis pourraient remplacer **de 55 à 85 % des trajets en taxi ou VTC dans certaines métropoles**. Personne ne peut donc promettre à un chauffeur de 25 ans que son métier sera le même jusqu'à sa retraite.",
+    "Et les revenus des chauffeurs, là où les robotaxis circulent déjà ? Les données américaines ne tranchent pas. À San Francisco, la société d'analyse Gridwise a mesuré une baisse du gain **par heure** de 6,9 % entre juillet 2024 et juillet 2025. La même société relève une hausse des gains **par trimestre** de 16 % entre le deuxième trimestre 2024 et le deuxième trimestre 2026. Les périodes et les mesures diffèrent : gagner plus sur un trimestre peut aussi vouloir dire travailler plus d'heures. Méfiez-vous de ceux qui ne citent qu'un seul de ces chiffres."
+   ]
+  },
+  {
+   "id": "avant",
+   "titre": "Ce qui changera votre métier avant les robotaxis",
+   "blocs": [
+    "Pendant que l'on parle de voitures sans chauffeur, des changements plus proches concernent déjà les chauffeurs d'aujourd'hui :",
+    {
+     "tableau": {
+      "legende": "Ce qui arrive d'ici 2030 pour un chauffeur VTC, et le degré de certitude",
+      "colonnes": [
+       "Date",
+       "Changement",
+       "Où en est-on ?"
+      ],
+      "lignes": [
+       [
+        "1er janvier 2027",
+        "Les plateformes prélèvent les cotisations sociales des micro-entrepreneurs",
+        "Obligatoire à cette date"
+       ],
+       [
+        "Premier semestre 2027",
+        "Doctrine d'homologation des véhicules autonomes",
+        "Annoncé"
+       ],
+       [
+        "2028",
+        "Premiers essais des projets franciliens de robotaxis",
+        "Projets, autorisations à obtenir"
+       ],
+       [
+        "2029",
+        "Au moins 35 % de véhicules à faibles émissions dans la flotte des plateformes au-dessus d'un seuil de conducteurs",
+        "Palier déjà fixé par décret"
+       ],
+       [
+        "Pas de date",
+        "Loi française sur le statut des travailleurs des plateformes",
+        "Directive européenne à transposer au plus tard le 2 décembre 2026, pas encore fait"
+       ]
+      ]
+     }
+    },
+    "Chacun de ces points a son guide : [le précompte des cotisations](../dossiers/precompte-cotisations-vtc-plateformes-2027.html), [les quotas de voitures électriques](../dossiers/voiture-electrique-vtc-obligatoire-zfe-quotas.html) et [la directive européenne sur les plateformes](../dossiers/directive-europeenne-plateformes-chauffeurs-vtc.html).",
+    "Reste la place des chauffeurs dans les futures règles des robotaxis. Le ministère a annoncé vouloir une **concertation avec les taxis et les VTC**, d'ici la fin de 2026 selon le site IA Focus. Il présente ces véhicules comme une offre complémentaire. Au 17 décembre 2026, nous n'avons trouvé aucun compte rendu de cette concertation. De leur côté, des fédérations de taxis demandent que les autorisations soient réservées aux titulaires de licences existantes : une demande, pas une règle."
+   ]
+  },
+  {
+   "id": "faire",
+   "titre": "Devenir ou rester chauffeur VTC : quatre questions pour décider",
+   "blocs": [
+    "Nous ne pouvons pas décider à votre place. Mais vous pouvez poser le problème avec des dates et des montants :",
+    {
+     "liste": [
+      "**Sur combien d'années je m'engage ?** Une carte VTC vaut cinq ans. Délivrée en 2027, elle court jusqu'en 2032 : elle couvre la période des essais, pas celle des grandes prévisions de 2035.",
+      "**Combien je mets sur la table ?** Les frais de départ se récupèrent vite ou lentement selon votre choix de voiture. Comparez avec [le budget complet de lancement](../dossiers/cout-pour-devenir-chauffeur-vtc.html). Plus un crédit est long, plus vous pariez sur l'avenir du métier.",
+      "**D'où viennent mes clients ?** Un robotaxi arriverait d'abord dans une application, sur des trajets courts et répétitifs dans une zone connue. Un hôtel, une entreprise ou une famille qui vous appelle par votre nom n'achète pas seulement un trajet.",
+      "**Qu'est-ce que je fais qu'une voiture ne fait pas ?** Porter les bagages, accompagner une personne âgée jusqu'à sa porte, attendre un client dont le vol a du retard, adapter le service à un mariage."
+     ]
+    },
+    "Les deux derniers points sont notre analyse, pas une donnée. Ils rejoignent toutefois les mots du ministre des Transports le 23 octobre 2026 : « Le métier de taxi ne se résume pas à conduire un véhicule d'un point A à un point B. »",
+    "Pour Inès, la réponse tient en une phrase : rien, dans les dates connues, n'empêche de passer l'examen en 2027, mais mieux vaut éviter de s'endetter sur une longue durée en comptant sur un marché figé. Si vous êtes dans son cas, commencez par [réussir l'examen du premier coup](../dossiers/reussir-examen-vtc-premier-coup.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Au 17 décembre 2026, aucun robotaxi n'est ouvert au public en France ; les projets franciliens annoncent leurs premiers essais à partir de 2028.",
+  "Le Code des transports prévoit déjà des services automatisés de transport particulier, dans des zones prédéfinies, et désigne l'exploitant de VTC comme organisateur du service.",
+  "Les deux projets franciliens de robotaxis totalisent 133 véhicules chiffrés à ce jour (33 au départ pour l'un, jusqu'à 100 en 2030 pour l'autre), face à 71 300 chauffeurs VTC actifs en 2024.",
+  "À l'horizon 2035, le cabinet BCG prévoit 120 000 robotaxis en Europe dans son scénario de base : une prévision, pas une certitude."
+ ],
+ "wiki": [
+  "l3122-1",
+  "l3120-1",
+  "l3120-2-2"
+ ],
+ "fiches": [
+  [
+   "D2.5",
+   "Numérique : le chauffeur et l'algorithme"
+  ],
+  [
+   "F1.3",
+   "Se situer face aux taxis, aux VTC et aux plateformes"
+  ],
+  [
+   "F2.5",
+   "Fidéliser par la qualité de service"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Légifrance, Code des transports, article R3151-1 (en vigueur depuis le 1er septembre 2022)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043735946",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Doctrine, article R3151-1 du Code des transports, texte intégral",
+   "url": "https://www.doctrine.fr/l/texts/codes/LEGITEXT000023086525/articles/LEGIARTI000043735946",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Décret n° 2021-873 du 29 juin 2021, copie du Journal officiel du 1er juillet 2021 (articles R3151-1 à R3152-11 du Code des transports)",
+   "url": "https://lesvoitures.fr/wp-content/uploads/2024/05/CONDUITE-AUTONOME-DECRET-FRANCE.pdf",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Banque des Territoires, « Véhicules à délégation de conduite : le cadre réglementaire est fixé » (5 juillet 2021)",
+   "url": "https://www.banquedesterritoires.fr/vehicules-delegation-de-conduite-le-cadre-reglementaire-est-fixe",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Journal de l'Automobile, « Véhicule autonome : la France quitte le laboratoire » (26 octobre 2026)",
+   "url": "https://journalauto.com/constructeurs/vehicule-autonome-la-france-quitte-le-laboratoire/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "FranceTransactions, « Véhicules autonomes : la France accélère, premiers services de transport de passagers dès 2028 » (24 octobre 2026)",
+   "url": "https://www.francetransactions.com/actus/actualites-socio-economiques/vehicules-autonomes-france-2028.html",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Entreprises engagées 64, « Des assises ont permis de préciser la politique publique de déploiement des transports » (20 novembre 2026)",
+   "url": "https://entreprisesengagees64.info/des-assises-ont-permis-de-preciser-la-politique-publique-de-deploiement-des-transports/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Journal de l'Automobile, « Des robotaxis attendus en Île-de-France dès 2028 » (23 octobre 2026)",
+   "url": "https://journalauto.com/constructeurs/des-robotaxis-attendus-en-ile-de-france-des-2028/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Autoactu et AFP, « Véhicules autonomes : des villes françaises en lice pour un projet européen de tests » (26 octobre 2026)",
+   "url": "https://www.autoactu.com/actualites/vehicules-autonomes-des-villes-francaises-en-lice-pour-un-projet-europeen-de-tests",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Journal du Geek, « Clichy veut des robotaxis » (31 octobre 2026)",
+   "url": "https://www.journaldugeek.com/2026/10/31/clichy-veut-des-robotaxis/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Banque des Territoires, « L'Île-de-France lance son projet de transport collectif autonome pour un démarrage en 2028 » (11 septembre 2026)",
+   "url": "https://www.banquedesterritoires.fr/lile-de-france-lance-sont-projet-de-transport-collectif-autonome-pour-un-demarrage-en-2028",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Commission européenne, initiative ADACities (23 juin 2026)",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/autonomous-drive-ambition-cities-adacities-initiative-bring-autonomous-driving-technology-cities",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "IA Focus, « Robotaxi : 4 services en Europe, le cadre officiel en France » (mis à jour le 23 novembre 2026)",
+   "url": "https://iafocus.fr/robotaxi/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Maddyness, « Bientôt des taxis autonomes de Google à Paris ? Waymo ouvre une filiale en France » (6 juillet 2026)",
+   "url": "https://www.maddyness.com/2026/07/06/bientot-des-taxis-autonomes-de-google-a-paris-waymo-ouvre-une-filiale-en-france/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Uber, « Wayve on Uber », lancement à Londres (2 septembre 2026, en anglais)",
+   "url": "https://www.uber.com/gb/en/newsroom/wayve-on-uber/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Zag Daily, « Zagreb robotaxis begin fully driverless passenger rides » (septembre 2026, en anglais)",
+   "url": "https://zagdaily.com/connected/zagreb-robotaxis-begin-fully-driverless-passenger-rides/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "TechCrunch, courses hebdomadaires de Waymo (27 mars 2026, en anglais)",
+   "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "BCG, « Robotaxis : jusqu'à 3 millions de véhicules attendus dans le monde d'ici 2035 » (7 janvier 2026)",
+   "url": "https://www.bcg.com/press/7january2026-robotaxis-jusqua-3-millions-de-vehicules-attendus-dans-le-monde-dici-2035",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Journal de l'Automobile, « Le cabinet BCG prévoit une montée en puissance des robotaxis d'ici 2035 » (7 janvier 2026)",
+   "url": "https://journalauto.com/services/le-cabinet-bcg-prevoit-une-montee-en-puissance-des-robotaxis-dici-2035/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Gridwise, « How Are Robotaxis Affecting Driver Pay in AV Cities? » (26 août 2025, en anglais)",
+   "url": "https://gridwise.io/blog/how-are-robotaxis-affecting-driver-pay-in-av-cities",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Gridwise, « Q2 2026 AV Impact Report » (en anglais)",
+   "url": "https://gridwise.io/analytics/2026-av-impact-report",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "BCG, « Here at Last: The Evolution of the Robotaxi » (janvier 2026, en anglais)",
+   "url": "https://www.bcg.com/publications/2026/here-at-last-the-evolution-of-the-robotaxi",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Waymo, « Ready to Ride: Dallas, Houston, San Antonio, and Orlando » (24 février 2026, en anglais)",
+   "url": "https://waymo.com/blog/2026/02/dallas-houston-san-antonio-orlando/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Caisse des Dépôts, communiqué Rouen Normandy Autonomous Lab (26 juin 2018, PDF)",
+   "url": "https://www.caissedesdepots.fr/sites/default/files/2020-03/cp_rouen_normandy_autonomous_lab.pdf",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Transdev, projet de mobilité autonome partagée en Normandie (en anglais)",
+   "url": "https://www.transdev.com/en/reference/mobilite-autonome-partagee-normandie",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Consumer Choice Center, gains des chauffeurs selon Gridwise, 2024-2026 (26 octobre 2026, en anglais ; prise de position favorable aux robotaxis)",
+   "url": "https://consumerchoicecenter.org/plot-twist-autonomous-vehicles-are-putting-more-money-in-drivers-pockets/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "The Urban Legend, article du 13 mars 2026 citant Gridwise (en anglais)",
+   "url": "https://www.urbanlegendnews.org/news/2026/03/13/waymo-uber-and-the-new-job-market-on-the-road/",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "SDES, « Les chauffeurs des plateformes de VTC en 2024 : premiers résultats » (13 novembre 2025)",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-chauffeurs-des-plateformes-de-vtc-en-2024-premiers-resultats",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Économie Matin, « Île-de-France : des robotaxis arrivent dès 2028 » (26 octobre 2026), demande des fédérations de taxis",
+   "url": "https://www.economiematin.fr/?p=235362",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, prélèvement des cotisations par les plateformes (actualité A18550, mise à jour le 15 septembre 2026)",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18550?lang=en",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "AIDA (Ineris), décret n° 2021-1600 du 9 décembre 2021 sur les centrales de réservation (palier de 35 %)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2021-1600-091221-pris-lapplication-articles-224-11-224-12-code",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Vie publique, « Plateformes numériques : quelle transposition de la directive de 2024 ? » (10 novembre 2026)",
+   "url": "https://www.vie-publique.fr/en-bref/305237-plateformes-numeriques-quelle-transposition-de-la-directive-de-2024",
+   "date": "consulté le 17 décembre 2026"
+  },
+  {
+   "nom": "Juriguide, « Livreurs et VTC : la directive européenne ne fait pas d'eux des salariés ce 2 décembre » (2 décembre 2026)",
+   "url": "https://www.juriguide.com/2026/12/02/directive-travail-plateformes-france-2-decembre-2026/",
+   "date": "consulté le 17 décembre 2026"
+  }
+ ],
+ "verifie": "17 décembre 2026"
+}
