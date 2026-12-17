@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 17 décembre 2026, 9 h 21 · Question VTC du jour
+
+- Question : « Airbag Takata « stop drive » : une voiture VTC peut-elle encore rouler ? »
+- Page : https://revision-vtc.fr/questions/2026-12-17-airbag-takata-stop-drive-vtc-controle-technique.html
+- Réponse courte : non. Un rappel « stop drive » demande de cesser immédiatement de conduire la voiture jusqu'au remplacement de l'airbag, qui est gratuit. Depuis le 1er janvier 2026, une voiture non réparée est recalée au contrôle technique : elle ne peut plus circuler dès le lendemain.
+- Nouveau (premier contenu du site sur les rappels de constructeurs, fiches C5.3, A4.1, G2.5) : définition du « stop drive », défaillance critique au contrôle technique (point 0.7.1), quatre situations en tableau, exemple daté, délais imposés au constructeur (3 jours, 15 jours, 2 mois), remplacement à domicile ou transport gratuit, voiture de courtoisie et règles du VTC.
+- Infographie : chiffres clés (3 jours, 15 jours, 2 mois). Script du réel : `reseaux/reels/2026-12-17-airbag-takata-stop-drive-vtc-controle-technique.txt`.
+- Relecture indépendante : 32 affirmations confirmées, 2 non trouvées (1 corrigée : voiture déjà recalée, contre-visite favorable avant de reprendre ; 1 retirée : « quelques minutes »), 0 contredite. Ajoutés à sa demande puis vérifiés sur Légifrance : article 12 (domicile, transport gratuit) ; amende qui sanctionne l'absence de contrôle valable, pas le « stop drive ».
+- Sources lues ce jour : Légifrance (arrêté du 9 avril 2025, articles 1, 3, 8 à 12 ; arrêté du 18 juin 1991, articles 1 et 7, annexe I ; Code de la route R323-1 et R323-24), service-public.fr F2878, A18086, A18452, A18705 ; réponse ministérielle n° 12036 (28 juillet 2026). Copies Légifrance datées du 15 juin au 7 décembre 2026 selon les pages. Non lus (pages refusées) : arrêté modificatif du 15 juin 2026 et version consolidée postérieure ; les articles cités n'affichent pas de date de fin, sauf l'article 3, lu dans sa version du 3 décembre 2026.
+- Écartés faute de certitude : effet d'un « stop drive » ignoré sur l'assurance ; accord d'indemnisation Stellantis (décembre 2026, ouverture aux professionnels non précisée) ; liste des voitures visées ; possibilité d'utiliser la voiture de courtoisie comme voiture supplémentaire (la page renvoie au gestionnaire du registre).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 16 décembre 2026, 9 h 00 · Question VTC du jour
 
 - Question : « Moteur allumé à l'arrêt : un VTC peut-il le laisser tourner en attendant un client ? »

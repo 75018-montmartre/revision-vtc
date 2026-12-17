@@ -1,0 +1,42 @@
+RÉEL · Airbag Takata « stop drive » : une voiture VTC peut-elle encore rouler ?
+Page : https://revision-vtc.fr/questions/2026-12-17-airbag-takata-stop-drive-vtc-controle-technique.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Airbag « stop drive » : vous roulez encore ?
+  Voix : Votre voiture a un rappel « stop drive » ? Ne prenez plus le volant.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Stop drive = arrêtez de conduire
+    Voix : Un rappel « stop drive », c'est la demande de cesser immédiatement de conduire la voiture, jusqu'au remplacement de l'airbag.
+  Plan 2
+    Écran : Contrôle technique : recalée
+    Voix : Depuis le premier janvier 2026, une voiture en stop drive non réparée est recalée au contrôle technique. Elle ne peut plus circuler dès le lendemain. Et une VTC passe ce contrôle tous les ans.
+  Plan 3
+    Écran : Carte grise, lettre E : le VIN
+    Voix : Vérifiez maintenant : relevez le numéro de série, à côté de la lettre E de la carte grise, et entrez-le sur le site du constructeur.
+  Plan 4
+    Écran : Gratuit. Plus de 15 jours ? Transport offert
+    Voix : Le remplacement est gratuit. Et si le rendez-vous est à plus de 15 jours, le constructeur doit vous proposer gratuitement une voiture de courtoisie, un autre transport ou une location.
+
+CHUTE
+  Écran : Stop drive : on répare avant de rouler
+  Voix : En stop drive, on répare d'abord, on roule ensuite. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Airbag Takata : un rappel « stop drive » demande d'arrêter de conduire jusqu'à la réparation, qui est gratuite. Depuis le 1er janvier 2026, une voiture non réparée est recalée au contrôle technique, annuel pour une VTC. Vérifiez votre numéro de série sur le site du constructeur.
+  https://revision-vtc.fr/questions/2026-12-17-airbag-takata-stop-drive-vtc-controle-technique.html
+  #examenvtc #chauffeurvtc #vtc #airbagtakata #stopdrive #controletechnique #securiteroutiere
+
+SOURCES
+  - Arrêté du 9 avril 2025 sur les véhicules équipés d'airbags Takata, articles 1, 8 à 12 (Légifrance, version affichée au 15 juin 2026 ; articles cités en vigueur depuis le 31 juillet ou le 7 septembre 2025) : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000051448105/2026-06-15
+  - Même arrêté, article 3 sur la gratuité (Légifrance, en vigueur depuis le 21 juin 2026, version affichée au 3 décembre 2026) : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051449391
+  - Arrêté du 18 juin 1991 sur le contrôle technique, articles 1 et 7 (Légifrance, version affichée au 29 octobre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000171443/LEGISCTA000020559108/
+  - Même arrêté, annexe I, point 0.7.1 (Légifrance, en vigueur depuis le 1er janvier 2026) : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053003556/2026-03-26
+  - Code de la route, article R323-1 (Légifrance, en vigueur depuis le 1er janvier 2026, version affichée au 27 novembre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006177100/
+  - Code de la route, article R323-24 (Légifrance, en vigueur depuis le 19 juin 2004, version affichée au 7 décembre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006159587/
+  - Service-public.fr, « Contrôle technique d'une voiture (catégorie M1) » (fiche F2878, vérifiée le 1er janvier 2026) : https://www.service-public.gouv.fr/particuliers/vosdroits/F2878
+  - Service-public.fr, « Airbags défectueux : êtes-vous concerné ? » (24 février 2025) : https://www.service-public.gouv.fr/particuliers/actualites/A18086
+  - Service-public.fr, « Airbags Takata : où en est-on ? » (16 septembre 2025) : https://www.service-public.gouv.fr/particuliers/actualites/A18452
+  - Assemblée nationale, question écrite n° 12036, réponse du ministère des Transports publiée au Journal officiel le 28 juillet 2026 : https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12036.pdf
+  - Code des transports, articles R3122-1 et R3122-6, et arrêté du 26 mars 2015 (textes recopiés de Légifrance dans le wiki du site, contrôlés par la veille du 16 décembre 2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034389523
