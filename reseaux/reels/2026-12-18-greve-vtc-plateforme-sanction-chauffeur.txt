@@ -1,0 +1,38 @@
+RÉEL · Grève des chauffeurs VTC : la plateforme peut-elle sanctionner ceux qui y participent ?
+Page : https://revision-vtc.fr/questions/2026-12-18-greve-vtc-plateforme-sanction-chauffeur.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Grève VTC : compte coupé ?
+  Voix : Vous vous mobilisez avec d'autres chauffeurs. L'appli peut-elle vous sanctionner ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Non, sauf abus
+    Voix : Non, sauf abus. C'est l'article L7342-5 du Code du travail.
+  Plan 2
+    Écran : « Refus concerté de fournir leurs services »
+    Voix : Pour un indépendant, la loi ne parle pas de grève, mais de refus concerté de fournir ses services, organisé par les chauffeurs pour défendre leurs revendications professionnelles.
+  Plan 3
+    Écran : Ni pénalité, ni rupture, ni mesure pénalisante
+    Voix : Ce mouvement ne peut pas engager votre responsabilité contractuelle, ne peut pas servir de motif pour rompre votre relation avec la plateforme, ni justifier des mesures qui vous pénalisent.
+  Plan 4
+    Écran : Et le droit de se syndiquer
+    Voix : Et vous avez aussi le droit de créer un syndicat ou d'y adhérer.
+
+CHUTE
+  Écran : Refus collectif : pas de sanction, sauf abus
+  Voix : Un refus collectif pour vos revendications professionnelles ne peut pas, sauf abus, vous coûter votre compte. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Chauffeurs VTC indépendants : un mouvement de refus concerté organisé pour défendre vos revendications professionnelles ne peut pas, sauf abus, entraîner de pénalité, de rupture ou de mesure qui vous pénalise (article L7342-5 du Code du travail). Ce que dit la loi, situation par situation :
+  https://revision-vtc.fr/questions/2026-12-18-greve-vtc-plateforme-sanction-chauffeur.html
+  #examenvtc #chauffeurvtc #vtc #droitduchauffeur #plateforme #codedutravail #mobilisation
+
+SOURCES
+  - Légifrance, Code du travail, chapitre « Responsabilité sociale des plateformes », articles L7342-1 à L7342-11 (version en vigueur au 7 décembre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000033013020/
+  - Code du travail numérique, article L7342-5 : https://code.travail.gouv.fr/code-du-travail/l7342-5
+  - Code du travail numérique, article L7341-1 : https://code.travail.gouv.fr/code-du-travail/l7341-1
+  - Code du travail numérique, article L7343-1 : https://code.travail.gouv.fr/code-du-travail/l7343-1
+  - Code du travail numérique, article L7342-2 : https://code.travail.gouv.fr/code-du-travail/l7342-2
+  - Code du travail numérique, articles L7342-4 et L7342-6 : https://code.travail.gouv.fr/code-du-travail/l7342-4 et https://code.travail.gouv.fr/code-du-travail/l7342-6
+  - Légifrance, Code des transports, articles L1326-1 à L1326-4 (version en vigueur au 16 décembre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023086525/LEGISCTA000039677953/

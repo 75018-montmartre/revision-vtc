@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-18",
+ "slug": "greve-vtc-plateforme-sanction-chauffeur",
+ "question": "Grève des chauffeurs VTC : la plateforme peut-elle sanctionner ceux qui y participent ?",
+ "reponse_courte": "Non, sauf abus. L'article L7342-5 du Code du travail interdit qu'un mouvement de refus concerté organisé par les chauffeurs indépendants pour défendre leurs revendications professionnelles engage leur responsabilité contractuelle, serve de motif pour rompre leur relation avec la plateforme ou justifie des mesures qui les pénalisent.",
+ "sections": [
+  {
+   "titre": "La règle : l'article L7342-5 du Code du travail",
+   "texte": [
+    "L'article L7342-5 du Code du travail, dans sa version en vigueur depuis le 27 décembre 2019, vise « les mouvements de refus concerté de fournir leurs services organisés par les travailleurs » indépendants qui passent par une plateforme, lorsqu'ils agissent « en vue de défendre leurs revendications professionnelles ».",
+    "Ces mouvements « ne peuvent, sauf abus » :",
+    "1. ni **engager la responsabilité contractuelle** du chauffeur, par exemple lui réclamer une pénalité ou des dommages et intérêts ;",
+    "2. ni **constituer un motif de rupture** de sa relation avec la plateforme, par exemple la désactivation de son compte ;",
+    "3. ni **justifier des mesures le pénalisant** dans l'exercice de son activité.",
+    "Aucun seuil de chiffre d'affaires ne conditionne cette protection : l'article n'en prévoit pas, à la différence d'autres droits du même chapitre, comme la prise en charge de la cotisation d'assurance accidents du travail (article L7342-2), qui ne s'applique pas sous un seuil de chiffre d'affaires fixé par décret (article L7342-4)."
+   ]
+  },
+  {
+   "titre": "« Grève » ou « refus concerté » : qui est protégé",
+   "texte": [
+    "L'article n'emploie pas le mot « grève » : pour les travailleurs indépendants qui passent par une plateforme, il parle de « refus concerté de fournir leurs services ». Dans la vie courante, on dit grève, mobilisation ou journée sans application : c'est ce mouvement que vise le texte.",
+    "Trois conditions ressortent de l'article :",
+    "1. le chauffeur est un **travailleur indépendant** qui recourt, pour son activité, à une ou plusieurs plateformes de mise en relation par voie électronique (article L7341-1 du Code du travail) ;",
+    "2. le refus est **concerté et organisé par les travailleurs** : c'est un mouvement collectif, pas une décision isolée ;",
+    "3. il a pour but de **défendre des revendications professionnelles** : prix des courses, commission, conditions de travail, par exemple.",
+    "Ces règles figurent dans le chapitre sur la « responsabilité sociale des plateformes ». Il s'ouvre sur l'article L7342-1, qui donne cette responsabilité à la plateforme lorsqu'elle « détermine les caractéristiques de la prestation de service fournie ou du bien vendu et fixe son prix ». L'article L7342-5, lui, vise les travailleurs indépendants de l'article L7341-1, sans condition de chiffre d'affaires."
+   ]
+  },
+  {
+   "titre": "Ce que la plateforme ne peut pas faire : quatre situations",
+   "texte": [
+    {
+     "tableau": {
+      "legende": "Chauffeur VTC indépendant et plateforme : ce que prévoient le Code du travail (articles L7342-1 et L7342-5) et le Code des transports (articles L1326-2 et L1326-4)",
+      "colonnes": [
+       "Situation",
+       "Ce que dit la loi"
+      ],
+      "lignes": [
+       [
+        "Le chauffeur ne se connecte pas le jour d'une mobilisation organisée par les chauffeurs",
+        "Ce refus concerté ne peut pas être un motif de rupture de la relation (L7342-5), sauf abus"
+       ],
+       [
+        "La plateforme réclame au chauffeur une pénalité prévue au contrat pour sa participation",
+        "Interdit : le mouvement ne peut pas engager sa responsabilité contractuelle (L7342-5), sauf abus"
+       ],
+       [
+        "La plateforme réduit l'accès du chauffeur aux courses parce qu'il a participé",
+        "Interdit : c'est une mesure le pénalisant dans l'exercice de son activité (L7342-5), sauf abus"
+       ],
+       [
+        "Un chauffeur refuse seul une proposition de course",
+        "Ce n'est pas un mouvement concerté, mais le refus d'une proposition est déjà protégé, sans pénalité (L1326-2)"
+       ]
+      ]
+     }
+    },
+    "**L'erreur fréquente** : penser qu'un indépendant « n'a pas le droit de grève » et que la plateforme peut donc couper le compte de ceux qui se mobilisent. C'est faux : l'article L7342-5 du Code du travail protège ce refus collectif.",
+    "Le Code des transports ajoute ses propres garanties : le chauffeur choisit ses plages horaires et ses périodes d'inactivité, et peut se déconnecter pendant ses plages d'activité ([article L1326-4](../wiki/l1326-4.html)). Le refus d'une course isolée est détaillé dans [« Refuser une course VTC : la plateforme peut-elle sanctionner le chauffeur ? »](2026-11-14-refuser-course-vtc-plateforme.html)."
+   ]
+  },
+  {
+   "titre": "Les limites : « sauf abus », et rien d'autre",
+   "texte": [
+    "La protection a une réserve, écrite dans le texte : « sauf abus ». L'article ne dit pas ce qu'est un abus.",
+    "L'article ne parle que de la relation entre le chauffeur et la plateforme : il ne prévoit aucune dispense des autres règles, comme celles du Code de la route.",
+    "Exemple fictif : Karim participe avec d'autres chauffeurs à une journée sans application pour demander une hausse des prix minimaux. Le lendemain, son compte est suspendu, et la plateforme indique que c'est à cause de cette participation. Une suspension pour ce motif est une mesure qui le pénalise dans l'exercice de son activité : l'article L7342-5 l'interdit, sauf abus. Karim garde le message reçu et la preuve de l'appel collectif à la mobilisation."
+   ]
+  },
+  {
+   "titre": "Le droit de se syndiquer et le dialogue social",
+   "texte": [
+    "L'article L7342-6 du Code du travail ajoute que ces travailleurs « bénéficient du droit de constituer une organisation syndicale, d'y adhérer et de faire valoir par son intermédiaire leurs intérêts collectifs ». Là non plus, aucun seuil de chiffre d'affaires.",
+    "Un dialogue social est en outre organisé entre les plateformes et les travailleurs indépendants qui y recourent, secteur par secteur, dont celui de la conduite d'une voiture de transport avec chauffeur (article L7343-1). Son fonctionnement et ce que prévoit la directive européenne sont expliqués dans [notre guide sur la directive européenne sur les plateformes](../dossiers/directive-europeenne-plateformes-chauffeurs-vtc.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un mouvement de refus concerté organisé par des chauffeurs VTC indépendants pour défendre leurs revendications professionnelles ne peut pas, sauf abus, être sanctionné par la plateforme (article L7342-5 du Code du travail).",
+  "La plateforme ne peut ni engager la responsabilité contractuelle du chauffeur, ni rompre la relation, ni prendre des mesures qui le pénalisent pour ce motif, sans condition de chiffre d'affaires.",
+  "Les chauffeurs VTC indépendants ont aussi le droit de constituer un syndicat, d'y adhérer et de défendre ainsi leurs intérêts collectifs (article L7342-6 du Code du travail)."
+ ],
+ "wiki": [
+  "l1326-4",
+  "l1326-2",
+  "l1326-1"
+ ],
+ "fiches": [
+  [
+   "A8.1",
+   "Les droits du chauffeur face à la plateforme"
+  ],
+  [
+   "A8.3",
+   "La directive européenne sur le travail de plateforme"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Légifrance, Code du travail, chapitre « Responsabilité sociale des plateformes », articles L7342-1 à L7342-11 (version en vigueur au 7 décembre 2026 ; L7342-1, L7342-4, L7342-5 et L7342-6 en vigueur depuis le 27 décembre 2019)",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000033013020/",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Code du travail numérique (ministère du Travail), article L7342-5 (mis à jour le 27 décembre 2019)",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7342-5",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Code du travail numérique (ministère du Travail), article L7341-1 (mis à jour le 10 août 2016)",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7341-1",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Code du travail numérique (ministère du Travail), article L7343-1 (mis à jour le 23 avril 2021)",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7343-1",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Code du travail numérique (ministère du Travail), article L7342-2 (mis à jour le 27 décembre 2019)",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7342-2",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Code du travail numérique (ministère du Travail), articles L7342-4 et L7342-6",
+   "url": "https://code.travail.gouv.fr/code-du-travail/l7342-6",
+   "date": "18 décembre 2026"
+  },
+  {
+   "nom": "Légifrance, Code des transports, articles L1326-1 à L1326-4 (version en vigueur au 16 décembre 2026 ; L1326-2 et L1326-4 en vigueur depuis le 8 avril 2022)",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023086525/LEGISCTA000039677953/",
+   "date": "18 décembre 2026"
+  }
+ ],
+ "verifie": "18 décembre 2026"
+}

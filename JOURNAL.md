@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 18 décembre 2026, 9 h 20 · Question VTC du jour
+
+- Question : « Grève des chauffeurs VTC : la plateforme peut-elle sanctionner ceux qui y participent ? »
+- Page : https://revision-vtc.fr/questions/2026-12-18-greve-vtc-plateforme-sanction-chauffeur.html
+- Réponse courte : non, sauf abus. L'article L7342-5 du Code du travail interdit qu'un mouvement de refus concerté organisé par les chauffeurs indépendants pour défendre leurs revendications professionnelles engage leur responsabilité contractuelle, serve de motif pour rompre leur relation avec la plateforme ou justifie des mesures qui les pénalisent.
+- Nouveau (premier contenu du site sur les mobilisations collectives et le droit syndical des chauffeurs, fiches A8.1, A8.3) : texte de L7342-5, conditions (L7341-1), absence de seuil de chiffre d'affaires (à la différence de L7342-2 et L7342-4), quatre situations en tableau, réserve « sauf abus », droit syndical (L7342-6), dialogue social par secteur (L7343-1).
+- Infographie : non (aucun chiffre à comparer). Script du réel : `reseaux/reels/2026-12-18-greve-vtc-plateforme-sanction-chauffeur.txt`.
+- Relecture indépendante : 51 affirmations confirmées, 3 inexactes corrigées (renvoi L7342-4 remplacé par L7342-2 et L7342-4 ; lien entre L7342-5 et la condition de prix de L7342-1 retiré de la page et du script, L7342-5 visant les travailleurs de L7341-1), 1 non trouvée reformulée (rappel sur les autres règles), 4 précisions de formulation (dommages et intérêts, suspension présentée comme mesure pénalisante, refus isolé sans condition de motif).
+- Sources lues ce jour : Légifrance, Code du travail L7342-1 à L7342-11 (copie « en vigueur au 7 décembre 2026 ») ; Code des transports L1326-1 à L1326-4 (copie au 16 décembre 2026) ; Code du travail numérique L7341-1, L7342-2, L7342-4, L7342-5, L7342-6, L7343-1.
+- Écartés faute de certitude : client qui refuse de payer (filouterie, article 313-5 du Code pénal : « taxi ou voiture de place », VTC non nommé) ; compte bancaire dédié (classement commercial ou artisanal du VTC incertain pour l'exception) ; double file pour déposer un client (arrêt non visé explicitement). Écarté pour doublon : Acre (déjà traitée dans la question sur les cotisations du 28 octobre 2026).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 17 décembre 2026, 10 h 36 · Article n° 25 (tâche tous les deux jours)
 
 **Robotaxis en France : vont-ils remplacer les chauffeurs VTC ? Calendrier 2027-2030, règles et projets** · https://revision-vtc.fr/dossiers/robotaxi-france-remplacer-chauffeur-vtc.html
