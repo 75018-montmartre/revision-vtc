@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 19 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Van 9 places en VTC : le permis B suffit-il ? »
+- Page : https://revision-vtc.fr/questions/2026-12-19-van-9-places-vtc-permis-b.html
+- Réponse courte : oui, si son poids total autorisé en charge (PTAC) ne dépasse pas 3,5 tonnes. Une voiture VTC compte au plus 9 places, conducteur compris (article R3122-6 du Code des transports), et le permis B couvre les véhicules conçus pour 8 passagers au maximum, conducteur non compris (article R221-4 du Code de la route).
+- Nouveau (premier contenu du site sur le permis nécessaire pour un van, fiches G2.2, G2.1, A2.1) : rapprochement de R3122-6 et de R221-4, erreur fréquente « 9 places = 8 clients », condition de PTAC, cinq véhicules en tableau, permis D1 ou D au-delà de 8 passagers.
+- Infographie : chiffres clés (9 places, 8 passagers, 3,5 tonnes). Script du réel : `reseaux/reels/2026-12-19-van-9-places-vtc-permis-b.txt`.
+- Relecture indépendante : 24 affirmations confirmées et 11 déductions jugées correctes ; 3 contredites (une même erreur : « catégorie D » au lieu de « D1 ou D » pour un minibus de 10 places), corrigées ; 1 non trouvée retirée (van de 9 places « pas un véhicule de transport en commun », R311-1 non cité), remplacée par un simple renvoi.
+- Sources lues ce jour : Légifrance, Code des transports R3122-6 (copie « en vigueur au 8 novembre 2026 ») et Code de la route R221-4 (copie « en vigueur au 17 novembre 2026 ») ; service-public.fr F2828 (vérifiée le 26 mai 2025) et F12096 (vérifiée le 10 juin 2025). Non lus : extraits du Code des transports des préfectures des Pyrénées-Atlantiques, du Bas-Rhin et du Loir-et-Cher (sites en maintenance).
+- Écartés faute de certitude : rubriques du certificat d'immatriculation où lire places et PTAC (aucune source officielle lue) ; permis exigé pour un 9 places de plus de 3,5 tonnes (C1 seulement décrit pour les camions par F12096). Sujets écartés pour doublon : âge minimum du chauffeur VTC (déjà couvert par la question sur le permis probatoire) ; fraude à l'examen (questions du 24 novembre et du 1er décembre 2026).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 18 décembre 2026, 9 h 20 · Question VTC du jour
 
 - Question : « Grève des chauffeurs VTC : la plateforme peut-elle sanctionner ceux qui y participent ? »

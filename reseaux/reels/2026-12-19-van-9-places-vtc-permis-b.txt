@@ -1,0 +1,35 @@
+RÉEL · Van 9 places en VTC : le permis B suffit-il ?
+Page : https://revision-vtc.fr/questions/2026-12-19-van-9-places-vtc-permis-b.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Van 9 places en VTC : permis B ?
+  Voix : Un van de 9 places en VTC, avec le simple permis B ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : VTC : 9 places au plus
+    Voix : Le Code des transports est clair : une voiture VTC compte au moins quatre et au plus neuf places, y compris celle du conducteur.
+  Plan 2
+    Écran : Permis B : 8 passagers au plus
+    Voix : Le permis B couvre les véhicules conçus pour huit passagers au maximum, conducteur non compris. Huit plus un : neuf places. Les deux règles se rejoignent.
+  Plan 3
+    Écran : 9 places, ce n'est pas 9 clients
+    Voix : Attention, le siège du conducteur compte. Un van de 9 places, c'est 8 places au plus pour les clients, jamais 9.
+  Plan 4
+    Écran : Et un PTAC de 3,5 tonnes au plus
+    Voix : Deuxième condition : le poids total autorisé en charge ne doit pas dépasser 3,5 tonnes. Au-delà, le permis B ne suffit plus.
+
+CHUTE
+  Écran : 9 places et 3,5 tonnes au plus
+  Voix : Van de 9 places conducteur compris, PTAC de 3,5 tonnes au plus : le permis B suffit. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Chauffeur VTC : un van de 9 places, conducteur compris, se conduit avec le permis B si son PTAC ne dépasse pas 3,5 tonnes. Le siège du conducteur compte : 8 places au plus pour les clients.
+  https://revision-vtc.fr/questions/2026-12-19-van-9-places-vtc-permis-b.html
+  #examenvtc #chauffeurvtc #vtc #permisb #vanvtc #codedelaroute #codedestransports
+
+SOURCES
+  - Code des transports, article R3122-6 (Légifrance, version en vigueur depuis le 8 avril 2017, copie affichée en vigueur au 8 novembre 2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034389552
+  - Code de la route, article R221-4 (Légifrance, version en vigueur depuis le 29 avril 2016, copie affichée en vigueur au 17 novembre 2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841365
+  - Service-public.fr, « Permis B : voiture ou camionnette » (fiche F2828, vérifiée le 26 mai 2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F2824
+  - Service-public.fr, « Quels permis de conduire faut-il avoir selon la catégorie du véhicule ? » (fiche F12096, vérifiée le 10 juin 2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F12096

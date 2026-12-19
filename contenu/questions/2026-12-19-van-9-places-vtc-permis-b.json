@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-19",
+ "slug": "van-9-places-vtc-permis-b",
+ "question": "Van 9 places en VTC : le permis B suffit-il ?",
+ "reponse_courte": "Oui, si son poids total autorisé en charge (PTAC) ne dépasse pas 3,5 tonnes. Une voiture VTC compte au plus 9 places, conducteur compris (article R3122-6 du Code des transports), et le permis B couvre les véhicules conçus pour 8 passagers au maximum, conducteur non compris (article R221-4 du Code de la route).",
+ "sections": [
+  {
+   "titre": "Deux textes, une même limite : 9 places, conducteur compris",
+   "texte": [
+    "Le Code des transports fixe le nombre de places d'une voiture VTC. L'article R3122-6 dit : « Les voitures de transport avec chauffeur comportent au moins quatre et au plus neuf places, y compris celle du conducteur. »",
+    "Le Code de la route fixe ce que permet le permis B. Selon l'article R221-4, la catégorie B vise les véhicules automobiles dont le PTAC n'excède pas 3,5 tonnes et qui sont « conçus et construits pour le transport de huit passagers au maximum non compris le conducteur ».",
+    "Les deux textes se rejoignent : 8 passagers plus le conducteur, cela fait 9 places. Service-public.fr le dit de la même façon : le permis B permet de conduire un véhicule qui « comporte 9 places assises maximum, conducteur compris » et dont le PTAC est inférieur ou égal à 3,5 tonnes.",
+    {"chiffres": {"items": [{"valeur": "9 places", "texte": "au plus dans une voiture VTC, conducteur compris"}, {"valeur": "8 passagers", "texte": "au plus avec le permis B, conducteur non compris"}, {"valeur": "3,5 tonnes", "texte": "de PTAC au plus avec le permis B"}], "titre": "Van VTC et permis B : les trois limites à vérifier", "lecture": "Un van de 9 places, conducteur compris, se conduit en VTC avec le permis B tant que son PTAC ne dépasse pas 3,5 tonnes.", "source": "Code des transports, article R3122-6 ; Code de la route, article R221-4 ; service-public.fr, fiche F2828"}}
+   ]
+  },
+  {
+   "titre": "L'erreur fréquente : confondre 9 places et 9 clients",
+   "texte": [
+    "Les deux textes comptent le siège du conducteur. Un van de 9 places offre donc 8 places au plus pour les clients, jamais 9.",
+    "Un groupe de 9 personnes ne tient pas dans une seule voiture VTC : il faut au moins deux voitures. Il n'existe pas de voiture VTC de 10 places, puisque l'article R3122-6 s'arrête à 9 places, conducteur compris."
+   ]
+  },
+  {
+   "titre": "Le second critère : un PTAC de 3,5 tonnes au plus",
+   "texte": [
+    "Le nombre de places ne suffit pas. Le permis B n'autorise que les véhicules dont le PTAC n'excède pas 3,5 tonnes (article R221-4 du Code de la route).",
+    "Un van de 9 places dont le PTAC dépasse 3,5 tonnes ne se conduit donc pas avec le permis B, même si le nombre de places respecte l'article R3122-6. Avant d'acheter ou de louer un grand van, vérifiez son PTAC autant que son nombre de places."
+   ]
+  },
+  {
+   "titre": "Cinq véhicules passés au crible",
+   "texte": [
+    {"tableau": {"legende": "Nombre de places et permis B : cinq cas (lecture par revision-vtc.fr des articles R3122-6 du Code des transports et R221-4 du Code de la route)", "colonnes": ["Véhicule", "Nombre de places admis en VTC ?", "Permis B suffisant ?"], "lignes": [["Berline de 5 places, conducteur compris, PTAC de 3,5 tonnes au plus", "Oui", "Oui"], ["Monospace de 7 places, conducteur compris, PTAC de 3,5 tonnes au plus", "Oui", "Oui"], ["Van de 9 places, conducteur compris, PTAC de 3,5 tonnes au plus", "Oui", "Oui"], ["Van de 9 places, conducteur compris, PTAC au-dessus de 3,5 tonnes", "Oui", "Non : PTAC trop élevé"], ["Minibus de 10 places, conducteur compris", "Non : plus de 9 places", "Non : permis D1 ou D"]]}},
+    "Au-delà de huit passagers, conducteur non compris, le permis B ne suffit plus : l'article R221-4 du Code de la route demande le permis D1, pour les véhicules conçus pour seize passagers au maximum, conducteur non compris, et dont la longueur ne dépasse pas huit mètres, ou le permis D au-delà. Ce n'est plus du VTC : un tel véhicule dépasse la limite de 9 places."
+   ]
+  },
+  {
+   "titre": "Les autres règles du véhicule valent aussi pour un van",
+   "texte": [
+    "Un van reste une voiture VTC comme une autre. Le second alinéa de l'article R3122-6 renvoie à un arrêté qui fixe les dimensions et la puissance minimales et l'ancienneté maximale des voitures VTC, sauf pour les véhicules hybrides et électriques. Ces critères chiffrés sont détaillés dans notre question sur [les voitures hybrides les moins chères pour faire VTC](../questions/2026-10-31-voitures-hybrides-vtc-moins-cheres.html).",
+    "Pour l'alcool au volant, voir [le taux d'alcool autorisé pour un chauffeur VTC](../questions/2026-11-18-alcool-chauffeur-vtc-taux-autorise.html). Pour les enfants transportés, voir [les règles du siège auto en VTC](../questions/2026-11-04-siege-auto-vtc-obligatoire.html).",
+    "Enfin, le permis B doit être sorti de la période probatoire pour s'inscrire à l'examen VTC : voir [la question sur le permis probatoire](../questions/2026-10-29-vtc-permis-probatoire.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Une voiture VTC compte au plus 9 places, conducteur compris (article R3122-6 du Code des transports), soit 8 places au plus pour les clients.",
+  "Le permis B permet de conduire un van de 9 places, conducteur compris, si son PTAC ne dépasse pas 3,5 tonnes (article R221-4 du Code de la route).",
+  "Un véhicule de plus de 9 places, conducteur compris, ne peut pas servir de VTC et demande le permis D1 ou D."
+ ],
+ "wiki": [
+  "r3122-6",
+  "arrete-26-mars-2015-vehicules",
+  "l3120-5"
+ ],
+ "fiches": [
+  ["G2.2", "Places, portes et âge du véhicule"],
+  ["G2.1", "Taille et puissance : lire la carte grise"],
+  ["A2.1", "Les conditions d'accès à la profession"]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, article R3122-6 (Légifrance, version en vigueur depuis le 8 avril 2017, copie affichée en vigueur au 8 novembre 2026 ; texte aussi recopié dans le wiki du site, vérifié le 16 décembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034389552",
+   "date": "consulté le 19 décembre 2026"
+  },
+  {
+   "nom": "Code de la route, article R221-4 : catégories B, D1 et D du permis de conduire (Légifrance, version en vigueur depuis le 29 avril 2016, copie affichée en vigueur au 17 novembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841365",
+   "date": "consulté le 19 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Permis B : voiture ou camionnette » (fiche F2828, vérifiée le 26 mai 2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2824",
+   "date": "consultée le 19 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Quels permis de conduire faut-il avoir selon la catégorie du véhicule ? » (fiche F12096, vérifiée le 10 juin 2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12096",
+   "date": "consultée le 19 décembre 2026"
+  }
+ ],
+ "verifie": "19 décembre 2026"
+}
