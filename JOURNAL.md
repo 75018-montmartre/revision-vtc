@@ -6,6 +6,18 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 19 décembre 2026, 10 h 50 · Article n° 26 (tâche tous les deux jours)
+
+- Titre : « Devenir chauffeur VTC au chômage : garder l'ARE, prendre l'ARCE et demander l'Acre ? Règles et calculs »
+- Page : https://revision-vtc.fr/dossiers/chomage-creer-entreprise-vtc-are-arce-acre.html
+- En bref : un demandeur d'emploi indemnisé qui crée sa micro-entreprise VTC choisit entre deux formules qui ne se cumulent pas. Maintien de l'ARE : allocation du mois diminuée de 70 % du chiffre d'affaires après abattement de 50 %, cumul arrêté à 60 % des droits restants (droits ouverts après une fin de contrat à partir du 1er avril 2025). ARCE : capital de 60 % des droits restants, moins 3 %, versé en deux fois à 6 mois d'écart, avec l'Acre obligatoire. Acre : 15,9 % de cotisations au lieu de 21,2 % pour une micro-entreprise créée depuis le 1er juillet 2026, à demander dans les 60 jours.
+- Nouveau : premier contenu du site sur l'ARE, l'ARCE et la démission pour projet de création (fiches B5.1, B1.2, B1.6, B5.8) ; ordre des démarches (s'inscrire avant de créer) ; exemple chiffré selon la méthode de l'Unédic (jours indemnisables arrondis : 990 €, 630 €, 315 € d'ARE pour 1 000, 2 000, 3 000 € de chiffre d'affaires ; ARCE de 13 095 €) ; cas de l'activité VTC conservée ; Acre et précompte 2027 (point non tranché par les pages officielles, signalé).
+- Infographies : 4 (barres « ARE versée selon le chiffre d'affaires », chiffres clés ARCE, schéma de flux ARE / ARCE, chiffres clés Acre), un encadré idée reçue, un encadré avantages / limites. Pas de photo.
+- Relecture indépendante : 41 affirmations vérifiées, 1 contredite corrigée (« aucune formalité » avant 2026 pour l'Acre du micro-entrepreneur : phrase retirée), 1 non trouvée reformulée (ARCE et activité conservée, rattachée à F15252), calculs refaits ; tableau passé à la méthode en jours de l'Unédic, date du 1er avril 2025 ajoutée au plafond de 60 %, attestation sur l'honneur rattachée à la bonne condition, « sans motif légitime » ajouté à la sanction de la démission.
+- À surveiller : application du taux réduit de l'Acre quand les plateformes précompteront les cotisations (1er janvier 2027) ; guide France Travail du 14 avril 2026 encore à 50 % pour l'Acre.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 19 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Van 9 places en VTC : le permis B suffit-il ? »

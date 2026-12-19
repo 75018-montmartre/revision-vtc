@@ -1620,6 +1620,110 @@ Dans le livre Machine à Réussite · Examen VTC 2027 : fiche A5.4 (Avertissemen
 
 ## Guides VTC
 
+### Devenir chauffeur VTC au chômage : garder l'ARE, prendre l'ARCE et demander l'Acre ? Règles et calculs
+
+Page : https://revision-vtc.fr/dossiers/chomage-creer-entreprise-vtc-are-arce-acre.html
+Publié le 19 décembre 2026, chiffres vérifiés le 19 décembre 2026.
+
+Beaucoup de futurs chauffeurs VTC se lancent après une perte d'emploi. Bonne nouvelle : créer sa micro-entreprise ne fait pas perdre le chômage. Mais il faut choisir entre deux formules, faire les démarches dans le bon ordre et ne pas oublier l'Acre. Voici les règles officielles, avec un exemple calculé.
+Un demandeur d'emploi indemnisé qui crée sa micro-entreprise VTC a le choix entre deux formules, qui ne se cumulent pas. Garder l'ARE : chaque mois, son allocation est diminuée de 70 % de ses revenus, c'est-à-dire, pour un chauffeur VTC, de son chiffre d'affaires après l'abattement de 50 % ; pour des droits ouverts après une fin de contrat à partir du 1er avril 2025, ce cumul s'arrête quand il a perçu 60 % des droits qui lui restaient. Prendre l'ARCE : un capital égal à 60 % des droits restants, diminué d'une retenue de 3 %, versé en deux fois à 6 mois d'écart. L'ARCE exige d'avoir obtenu l'Acre, qui, pour une micro-entreprise créée depuis le 1er juillet 2026, fait passer les cotisations sociales de 21,2 % à 15,9 % du chiffre d'affaires jusqu'à la fin du troisième trimestre civil qui suit le début d'activité. L'Acre se demande à l'Urssaf dans les 60 jours qui suivent le début d'activité (service-public.fr, Unédic).
+Un exemple pour commencer : Karim, licencié, veut devenir chauffeur VTC
+Karim a perdu son emploi salarié. France Travail lui verse l'allocation chômage, l'ARE (allocation d'aide au retour à l'emploi) : 45 € par jour. Il a passé l'examen VTC et veut se lancer en micro-entreprise. Au moment où il commence, il lui reste 500 jours de droits, soit un « capital » de 22 500 € (45 € × 500).
+Sa question : est-ce qu'il perd tout en devenant chauffeur ? Non. Mais il doit choisir entre continuer à toucher une partie de l'ARE chaque mois et recevoir un capital, l'ARCE, en deux versements.
+Dans les deux cas, il a intérêt à demander l'Acre, qui réduit ses cotisations. Les montants de Karim sont des hypothèses de calcul (45 € par jour, 500 jours restants, ancien salaire brut moyen de 2 400 € par mois) ; les règles viennent de service-public.fr, de l'Unédic et de France Travail, lus le 19 décembre 2026.
+Le bon ordre des démarches : s'inscrire avant de créer
+Première erreur à éviter : créer sa micro-entreprise, puis s'inscrire à France Travail. France Travail l'écrit pour l'ARCE : « ne créez pas votre entreprise AVANT de vous inscrire ». Et le cumul de l'ARE décrit plus bas vise la personne inscrite avant la création (service-public.fr, fiche F36613).
+L'ordre à suivre, tiré des pages officielles :
+1. S'inscrire à France Travail et faire ouvrir ses droits à l'ARE.
+2. Obtenir la carte professionnelle VTC (voir Carte VTC : demande, pièces, délai) : exercer sans carte est un délit (article L3124-12 du Code des transports).
+3. Déclarer la micro-entreprise sur le guichet unique des formalités d'entreprises (France Travail cite le guichet unique de l'INPI).
+4. Demander l'Acre à l'Urssaf dans les 60 jours qui suivent le début d'activité.
+5. Choisir à France Travail entre le maintien de l'ARE et l'ARCE, avec le justificatif d'immatriculation (et, pour l'ARCE, l'attestation d'Acre).
+6. Inscrire l'entreprise au registre des VTC avant la première course (article R3122-1 ; Inscription au registre VTC : quel délai ?).
+Créer sa micro-entreprise fait perdre ses allocations chômage
+Non : service-public.fr prévoit deux façons de garder une partie de ses droits, le cumul mensuel de l'ARE avec les revenus de l'activité, ou un capital, l'ARCE, égal à 60 % des droits restants. Il faut en revanche être inscrit à France Travail avant de créer.
+Formule 1 : garder l'ARE chaque mois, diminuée de 70 % de vos revenus
+Avec cette formule, France Travail continue de vous payer chaque mois, mais moins. La règle de calcul, donnée par service-public.fr et France Travail, est simple :
+ARE du mois = ARE mensuelle normale − 70 % des revenus de l'activité. Pour un micro-entrepreneur, le revenu retenu est le chiffre d'affaires après l'abattement forfaitaire : 50 % pour les prestations de services, ce qui est le cas d'une course VTC (71 % pour la vente, 34 % pour les BNC).
+Deux limites s'appliquent (service-public.fr, fiche F36613, vérifiée le 29 septembre 2026) :
+ARE + revenus ne peuvent pas dépasser l'ancien salaire mensuel moyen brut qui a servi à calculer votre ARE ;
+le cumul s'arrête quand vous avez perçu 60 % des droits qu'il vous restait. France Travail précise que ce plafond vaut pour les droits ouverts après une fin de contrat (ou une procédure de licenciement engagée) à partir du 1er avril 2025. Si vous n'avez tiré aucun revenu de l'activité, vous pouvez demander à une instance paritaire de continuer, dans les 6 mois qui suivent le mois où le plafond est atteint.
+Le calcul pour Karim. Son ARE mensuelle normale, sur un mois de 30 jours, est de 1 350 € (45 € × 30). France Travail transforme le résultat en jours indemnisables : il divise l'ARE du mois par l'allocation journalière et arrondit à l'entier le plus proche (Unédic, fiche « Cumul ARE-Rémunération », mise à jour du 5 octobre 2026). Les jours non payés ne sont pas perdus : ils prolongent la durée des droits. Voici ce que touche Karim selon le chiffre d'affaires de ses courses dans le mois (calcul revision-vtc.fr, montants bruts avant CSG, CRDS et autres retenues).
+0 € 0 € 30 1 350 € 1 350 €
+1 000 € 500 € 22 990 € 1 490 €
+2 000 € 1 000 € 14 630 € 1 630 €
+3 000 € 1 500 € 7 315 € 1 815 €
+Karim : ARE versée selon le chiffre d'affaires du mois
+Plus Karim roule, moins France Travail lui verse : 1 350 € sans chiffre d'affaires, 630 € pour 2 000 € de courses, 315 € pour 3 000 €.
+Dans les quatre cas, le total reste sous l'ancien salaire brut moyen de Karim (2 400 € par mois, hypothèse) : le premier plafond ne joue pas. Au-delà d'environ 3 790 € de chiffre d'affaires dans le mois, le calcul donne moins d'un demi-jour, arrondi à zéro : plus d'ARE ce mois-là.
+Le second plafond, lui, joue dans la durée : 60 % de 22 500 €, c'est 13 500 €, soit 300 jours. S'il fait 2 000 € de chiffre d'affaires chaque mois, Karim touche 14 jours, soit 630 € par mois, et atteint le plafond au bout d'environ 21 mois. Si l'activité cesse ou est mise en sommeil, l'Unédic indique que le versement des 40 % restants peut reprendre.
+Les cotisations sociales restent calculées sur le chiffre d'affaires entier (voir Quelles cotisations paie un chauffeur VTC ?), et la CSG et la CRDS sont dues sur l'ARE perçue (service-public.fr).
+Formule 2 : l'ARCE, un capital de 60 % de vos droits restants en deux fois
+60 % des droits à l'ARE restants à la date du début d'activité
+3 % retenus pour les retraites complémentaires
+6 mois entre le premier et le second versement
+L'ARCE (aide à la reprise ou à la création d'entreprise) remplace les versements mensuels par un capital. Trois conditions (service-public.fr) : créer ou reprendre une entreprise après la fin de son contrat de travail, avoir droit à l'ARE, et avoir obtenu l'Acre. L'Unédic le confirme : « L'allocataire doit justifier de l'ACRE ».
+Montant : 60 % des droits à l'ARE restant dus à la date du début d'activité, diminués de la participation de 3 % au financement des retraites complémentaires. Le taux de 60 % vaut pour les fins de contrat depuis le 1er juillet 2023 (45 % avant, selon l'Unédic).
+Premier versement : la moitié, au début de l'activité.
+Second versement : l'autre moitié, 6 mois après le premier, si l'activité existe toujours (une attestation sur l'honneur est acceptée) et si vous n'occupez pas un emploi en CDI à temps plein (France Travail le vérifie).
+Pas de cumul : si vous prenez l'ARCE, vous ne pouvez plus cumuler l'ARE avec vos revenus d'activité (Unédic).
+Le calcul pour Karim (calcul revision-vtc.fr, même méthode que l'exemple officiel de l'Unédic) :
+Droits restants au début d'activité (45 € × 500 jours) 22 500 €
+ARCE brute (60 %) 13 500 €
+Participation retraites complémentaires (3 %) − 405 €
+Premier versement, au début de l'activité 6 547,50 €
+Second versement, 6 mois plus tard 6 547,50 €
+ARCE versée au total 13 095 €
+Si l'activité s'arrête. Selon l'Unédic, vous pouvez reprendre vos droits restants (diminués de l'ARCE versée) en vous réinscrivant dans un délai de 3 ans à compter de l'admission, augmenté de la durée totale de vos droits. Après le second versement, l'ARE ne reprend qu'après un délai égal au nombre de jours d'allocation que représentait ce versement (exemple de service-public.fr : second versement le 12 août 2026, valant 3 mois d'allocations, reprise le 12 novembre).
+ARE ou ARCE : comparer selon votre situation
+Pour Karim, les deux formules donnent des sommes proches : 13 095 € d'ARCE, déjà diminués de la retenue de 3 %, contre 13 500 € bruts d'ARE avec le cumul, jusqu'au plafond de 60 %. Dans les deux cas, si l'activité cesse, les droits restants (9 000 € pour Karim, soit 40 %) peuvent être repris (Unédic). La vraie différence est ailleurs : le moment où l'argent arrive, et le risque.
+Deux façons de toucher ses droits en créant sa micro-entreprise VTC
+Avec le cumul, l'argent arrive chaque mois et baisse quand l'activité monte ; avec l'ARCE, il arrive en deux fois, quel que soit le chiffre d'affaires.
+Les deux formules ne se cumulent pas : avec l'ARCE, plus de cumul mensuel de l'ARE.
+Vous vers France Travail : vous déclarez chaque mois vos revenus d'activité
+France Travail vers Vous : verse l'ARE diminuée de 70 % du revenu retenu, jusqu'à 60 % des droits restants
+Urssaf vers Vous : accorde l'Acre, condition de l'ARCE
+France Travail vers Vous : verse la moitié du capital au début de l'activité, l'autre moitié 6 mois après
+Ce que chaque formule apporte, d'après les pages officielles
+Maintien de l'ARE : un filet chaque mois, d'autant plus important que les courses rapportent peu au début (1 350 € pour Karim sans chiffre d'affaires).
+Maintien de l'ARE : ouvre des périodes assimilées pour la retraite de base, ce que l'ARCE ne fait pas (service-public.fr, fiche F15252).
+ARCE : une somme connue d'avance (13 095 € pour Karim), utile pour la voiture ou l'apport du démarrage.
+ARCE : le montant ne baisse pas si l'activité marche bien dès les premiers mois.
+ARCE : exige l'Acre, et le second versement suppose que l'activité existe toujours au bout de 6 mois.
+Il n'y a pas de bonne formule en soi : peu de courses prévues au début, le maintien de l'ARE protège ; besoin d'un apport immédiat, l'ARCE le donne. Pour votre cas précis, voyez votre conseiller France Travail ou un expert-comptable.
+Vous rouliez déjà en VTC à côté de votre emploi salarié ? C'est une « activité conservée ». Si vous perdez ensuite votre emploi salarié involontairement, service-public.fr indique que vous pouvez cumuler intégralement l'ARE et les revenus de cette activité. L'ARCE, elle, suppose une entreprise créée après la fin du contrat de travail (fiche F15252).
+L'Acre : 15,9 % de cotisations au lieu de 21,2 %, à demander dans les 60 jours
+15,9 % de cotisations au lieu de 21,2 % pour une micro-entreprise de services
+60 jours pour demander l'Acre après le début d'activité
+30 jours pour la réponse de l'Urssaf ; sans réponse, l'Acre est accordée
+L'Acre (aide à la création ou à la reprise d'une entreprise) réduit les cotisations sociales au début de l'activité. Pour une micro-entreprise créée ou reprise depuis le 1er juillet 2026, la réduction est passée de 50 % à 25 % (décret n° 2026-69 du 6 février 2026, selon service-public.fr). Concrètement, le taux devient 75 % du taux normal : 15,9 % au lieu de 21,2 % du chiffre d'affaires pour les prestations de services commerciales ou artisanales, celles d'un chauffeur VTC.
+Combien de temps ? Jusqu'à la fin du troisième trimestre civil qui suit celui du début d'activité. Exemple de service-public.fr : une activité commencée le 3 septembre 2026 bénéficie de l'Acre jusqu'au 30 juin 2027. Pour Karim, s'il commence le 1er mars 2027, l'Acre court jusqu'au 31 décembre 2027, soit dix mois.
+Ce qu'elle rapporte à Karim (calcul revision-vtc.fr) : sur 2 000 € de chiffre d'affaires dans un mois, il paie 318 € de cotisations au lieu de 424 €, soit 106 € de moins. Sur dix mois au même niveau, l'économie atteint 1 060 €.
+Qui y a droit ? Notamment (service-public.fr, France Travail) :
+demandeur d'emploi indemnisé (ARE) ;
+demandeur d'emploi non indemnisé inscrit à France Travail au moins 6 mois au cours des 18 derniers mois ;
+bénéficiaire du RSA ou de l'ASS ;
+jeune de 18 à 25 ans, ou de moins de 30 ans non indemnisé ou reconnu handicapé.
+Il ne faut pas avoir bénéficié de l'Acre au cours des 3 années précédentes.
+La démarche. L'Acre n'est pas automatique : la demande, avec ses justificatifs, est adressée à l'Urssaf dans les 60 jours qui suivent la date d'ouverture de l'activité indiquée sur le justificatif de création. Sans réponse sous 30 jours, l'Acre est considérée comme accordée (service-public.fr). Sans Acre, pas d'ARCE : ne laissez pas passer ce délai.
+À partir du 1er janvier 2027, les plateformes retiendront les cotisations de leurs chauffeurs micro-entrepreneurs (voir Précompte des cotisations au 1er janvier 2027). Nous n'avons pas trouvé de page officielle qui explique comment le taux réduit de l'Acre est alors appliqué : posez la question à l'Urssaf si vous travaillez avec une plateforme.
+Démissionner pour devenir chauffeur VTC : possible, sous conditions strictes
+Une démission ne donne pas droit au chômage, sauf exceptions. L'une d'elles vise justement les projets de création d'entreprise : la démission pour projet de reconversion professionnelle. France Travail et l'Unédic citent parmi les projets acceptés la « création ou reprise d'entreprise ». Les conditions :
+être en CDI de droit privé (pas de CDD ni d'intérim) ;
+justifier d'au moins 1 300 jours travaillés au cours des 60 derniers mois, soit 5 ans ;
+demander un conseil en évolution professionnelle (CEP) avant de démissionner ;
+faire reconnaître le caractère « réel et sérieux » du projet par la commission régionale Transitions Pro ;
+ne démissionner qu'après cette validation, puis s'inscrire à France Travail dans les 6 mois.
+Service-public.fr prévient : « Si vous démissionnez avant que votre projet ne soit validé », vous ne pourrez pas bénéficier de l'allocation chômage. Ensuite, France Travail contrôle la réalité des démarches dans les 6 mois qui suivent l'ouverture des droits. Sans démarches réelles et sans motif légitime, la sanction est une radiation de 4 mois et la suppression de 4 mois d'allocation (France Travail, Unédic).
+Une fois les droits ouverts, les choix sont les mêmes que pour Karim. Et après les droits au chômage, un indépendant ne cotise pas à l'assurance chômage : voir Protection sociale du chauffeur VTC indépendant.
+Pour garder ses droits au chômage en créant sa micro-entreprise VTC, il faut s'inscrire à France Travail avant de créer l'entreprise.
+Maintien de l'ARE : l'allocation du mois est diminuée de 70 % du chiffre d'affaires après abattement de 50 %, et, pour des droits ouverts après une fin de contrat à partir du 1er avril 2025, le cumul s'arrête quand 60 % des droits restants ont été versés.
+ARCE : un capital de 60 % des droits restants, moins 3 % pour les retraites complémentaires, versé en deux fois à 6 mois d'écart ; elle exige l'Acre et exclut le cumul mensuel.
+Acre : pour une micro-entreprise créée depuis le 1er juillet 2026, cotisations à 15,9 % au lieu de 21,2 % jusqu'à la fin du troisième trimestre civil suivant le début d'activité, à demander à l'Urssaf dans les 60 jours.
+Une démission pour créer une entreprise ouvre droit au chômage seulement en CDI, avec 1 300 jours travaillés sur 5 ans, un conseil en évolution professionnelle et un projet validé par Transitions Pro avant la démission.
+
+Sources : Entreprendre.Service-Public.fr, « Aide à la reprise ou à la création d'entreprise (Arce) » (fiche F15252, vérifiée le 13 août 2026) : conditions, 60 %, retenue de 3 %, deux versements, reprise des droits (https://entreprendre.service-public.gouv.fr/vosdroits/F15252?language=fr) ; Entreprendre.Service-Public.fr, « Peut-on créer une entreprise et continuer à percevoir des allocations chômage ? » (fiche F36613, vérifiée le 29 septembre 2026) : cumul, 70 %, abattements, plafonds, activité conservée (https://entreprendre.service-public.gouv.fr/vosdroits/F36613?profil=tout) ; Unédic, fiche « Aide à la reprise ou à la création d'entreprise (ARCE) » (mise à jour du 5 octobre 2026) : conditions, montant, exemple de calcul, cessation d'activité (https://www.unedic.org/indemnisation/fiches-thematiques/aide-la-reprise-ou-la-creation-dentreprise-arce) ; Unédic, fiche « Cumul ARE-Rémunération » (mise à jour du 5 octobre 2026) : jours indemnisables arrondis, abattements, plafond de 60 %, reprise des 40 % restants (https://www.unedic.org/indemnisation/fiches-thematiques/cumul-allocation-salaire) ; France Travail, « Je crée, je reprends une entreprise » : inscription avant la création, cumul, plafond de 60 % depuis le 1er avril 2025, paiement provisoire et avance (https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/quelle-est-ma-situation-professi/je-reprends-une-activite-ou-une/je-cree-je-reprends-une-entrepri.html) ; France Travail, « ARE, ARCE, Acre : créer son entreprise quand on est chercheur d'emploi, le guide complet 2026 » (14 avril 2026) : étapes, guichet unique (https://www.francetravail.fr/actualites/a-laffiche/2026/are-arce-acre-creer-son-entrepri.html) ; Entreprendre.Service-Public.fr, « Aide à la création ou à la reprise d'une entreprise (Acre) » (fiche F11677, vérifiée le 1er juillet 2026) : bénéficiaires, taux de 75 %, durée, demande dans les 60 jours (https://entreprendre.service-public.gouv.fr/vosdroits/F11677?profil=tout) ; Entreprendre.Service-Public.fr, actualité « Acre : du changement pour le dispositif d'aide » (11 février 2026, décret n° 2026-69 du 6 février 2026) (https://entreprendre.service-public.gouv.fr/actualites/A18795?lang=fr&profil=tout) ; France Travail, « L'Aide aux créateurs ou repreneurs d'entreprise (ACRE) » : bénéficiaires à compter du 1er janvier 2026 (https://www.francetravail.fr/candidat/je-creereprends-une-entreprise/les-aides-financieres-creation-d/laide-aux-createurs-ou-repreneur.html) ; Entreprendre.Service-Public.fr, « Cotisations sociales d'un micro-entrepreneur » (fiche F36232, vérifiée le 1er janvier 2026) : 21,2 % pour les prestations de services BIC (https://entreprendre.service-public.gouv.fr/vosdroits/F36232?lang=fr) ; Entreprendre.Service-Public.fr, « Déterminer la nature de l'activité d'une entreprise » (fiche F32887, vérifiée le 1er septembre 2024) : taxi et VTC parmi les exemples d'activités artisanales (https://entreprendre.service-public.gouv.fr/vosdroits/F32887?profil=tout) ; Service-public.fr, démission pour projet de reconversion professionnelle (fiche F34991, vérifiée le 1er avril 2025) (https://www.service-public.gouv.fr/particuliers/vosdroits/F34991/5?idFicheParent=F89) ; France Travail, « Je veux démissionner et j'ai un projet de reconversion professionnelle » (https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/quelle-est-ma-situation-professi/je-perds-ou-je-quitte-un-emploi/je-veux-demissionner-et-jai-un-p.html) ; Unédic, « Je démissionne pour mener un projet professionnel, ai-je droit aux allocations chômage ? » (https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-demissionne-pour-mener-un-projet-professionnel-ai-je-droit-aux-allocations-chomage).
+
 ### Robotaxis en France : vont-ils remplacer les chauffeurs VTC ? Calendrier 2027-2030, règles et projets
 
 Page : https://revision-vtc.fr/dossiers/robotaxi-france-remplacer-chauffeur-vtc.html
