@@ -1,0 +1,40 @@
+RÉEL · Plateforme VTC : déclare-t-elle les revenus du chauffeur aux impôts ?
+Page : https://revision-vtc.fr/questions/2026-12-20-plateforme-vtc-declare-revenus-impots-dac7.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Ta plateforme VTC déclare-t-elle tes revenus ?
+  Voix : Chauffeur VTC : est-ce que ta plateforme déclare tes revenus aux impôts ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Oui, depuis le 1er janvier 2023
+    Voix : Oui. Pour les courses réalisées depuis le 1er janvier 2023, la plateforme déclare chaque année à l'administration fiscale ce qu'elle a versé à chaque chauffeur.
+  Plan 2
+    Écran : Au plus tard le 31 janvier
+    Voix : La déclaration part au plus tard le 31 janvier de l'année qui suit. Pour les courses de 2026, c'est le 31 janvier 2027.
+  Plan 3
+    Écran : Par trimestre, hors commissions
+    Voix : Elle indique, trimestre par trimestre, la somme versée hors commissions, le nombre d'opérations et les commissions retenues.
+  Plan 4
+    Écran : Le VTC est cité en toutes lettres
+    Voix : L'administration fiscale cite le VTC parmi les services concernés. Le seuil de moins de 30 ventes et 2 000 euros au plus vise seulement les ventes de biens, pas les courses.
+  Plan 5
+    Écran : Le même relevé pour toi
+    Voix : Et la plateforme doit te transmettre les mêmes informations, elle aussi au plus tard le 31 janvier.
+
+CHUTE
+  Écran : Déclaré au plus tard le 31 janvier
+  Voix : Tes courses sont déclarées au plus tard le 31 janvier, et tu reçois le même relevé. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Chauffeur VTC : pour les courses réalisées depuis le 1er janvier 2023, la plateforme déclare à l'administration fiscale les sommes qu'elle vous verse, par trimestre et hors commissions, au plus tard le 31 janvier de l'année qui suit. Elle doit vous transmettre les mêmes informations à la même date.
+  https://revision-vtc.fr/questions/2026-12-20-plateforme-vtc-declare-revenus-impots-dac7.html
+  #examenvtc #chauffeurvtc #vtc #impots #dac7 #microentreprise #plateformevtc
+
+SOURCES
+  - BOFiP, BOI-INT-AEA-30 (version en vigueur depuis le 13 décembre 2023) : https://bofip.impots.gouv.fr/bofip/13742-PGP.html/identifiant%3DBOI-INT-AEA-30-20231213
+  - BOFiP, BOI-INT-AEA-30-10 (version en vigueur depuis le 11 janvier 2023) : https://bofip.impots.gouv.fr/bofip/13729-PGP.html
+  - BOFiP, BOI-INT-AEA-30-40 (version en vigueur depuis le 13 décembre 2023) : https://bofip.impots.gouv.fr/bofip/13765-PGP.html
+  - BOFiP, BOI-INT-AEA-30-30-30 (version en vigueur depuis le 11 janvier 2023) : https://bofip.impots.gouv.fr/doctrine/pgp/13739-PGP
+  - BOFiP, BOI-INT-AEA-30-50 (version en vigueur depuis le 13 décembre 2023) : https://bofip.impots.gouv.fr/doctrine/pgp/14086-PGP
+  - impots.gouv.fr, « Transfert d'informations en application des dispositifs DPI-DAC7 » (mise à jour le 30 octobre 2026) : https://www.impots.gouv.fr/transfert-dinformations-en-application-des-dispositifs-dpi-dac7-plateformes-deconomie-collaborative

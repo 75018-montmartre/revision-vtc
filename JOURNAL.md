@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 20 décembre 2026, 9 h 04 · Question VTC du jour
+
+- Question : « Plateforme VTC : déclare-t-elle les revenus du chauffeur aux impôts ? »
+- Page : https://revision-vtc.fr/questions/2026-12-20-plateforme-vtc-declare-revenus-impots-dac7.html
+- Réponse courte : oui. Pour les courses réalisées depuis le 1er janvier 2023, la plateforme déclare chaque année à l'administration fiscale, au plus tard le 31 janvier de l'année qui suit, les sommes versées à chaque chauffeur VTC, trimestre par trimestre et hors commissions, avec le nombre de courses. Elle doit transmettre les mêmes informations au chauffeur à la même date.
+- Nouveau (premier contenu du site sur le dispositif DPI-DAC7, fiches B4.1, B2.2) : VTC cité en toutes lettres par le BOFiP (§ 230, exemple § 160), seuil de 30 opérations et 2 000 € réservé aux ventes de biens (erreur fréquente), liste des informations déclarées, montant net des commissions, exemple chiffré d'un trimestre (12 000 € payés, 3 000 € de commissions, 9 000 € déclarés), relevé transmis au chauffeur, plateformes établies dans un autre État de l'Union, sanctions de la plateforme, distinction avec le précompte 2027.
+- Infographie : schéma de flux « Qui reçoit quoi, et quand ». Script du réel : `reseaux/reels/2026-12-20-plateforme-vtc-declare-revenus-impots-dac7.txt`.
+- Relecture indépendante : 41 affirmations confirmées, 0 contredite, 1 non trouvée dans les sources citées (précompte au 1er janvier 2027, simple renvoi au guide du site) ; corrigés à sa demande : « calendrier fixé par la loi, rappelé par l'administration fiscale », cas de la plateforme établie dans un autre État de l'Union (page et schéma), seuil « moins de 30 ventes et 2 000 € au plus » et « au plus tard le 31 janvier » dans le script, adresse du BOI-INT-AEA-30-40.
+- Sources lues ce jour : BOFiP BOI-INT-AEA-30 (version du 13 décembre 2023), BOI-INT-AEA-30-10, BOI-INT-AEA-30-30-30 (versions du 11 janvier 2023), BOI-INT-AEA-30-40, BOI-INT-AEA-30-50 (versions du 13 décembre 2023) ; impots.gouv.fr, page DPI-DAC7 (mise à jour le 30 octobre 2026). Non lus : articles 1649 ter A à 1649 ter E du CGI sur Légifrance (cités d'après le BOFiP).
+- Écarté faute de certitude : prime d'activité du chauffeur VTC micro-entrepreneur (sources officielles discordantes sur le revenu retenu : réponse ministérielle de 2019, fiches de la Caf de la Vendée de 2025 ; réforme du 1er avril 2026 non lue sur Légifrance) ; usage des données par l'administration (pré-remplissage, contrôle : rien trouvé dans les sources) ; montant à déclarer à l'Urssaf (brut ou net des commissions : non traité).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 19 décembre 2026, 10 h 50 · Article n° 26 (tâche tous les deux jours)
 
 - Titre : « Devenir chauffeur VTC au chômage : garder l'ARE, prendre l'ARCE et demander l'Acre ? Règles et calculs »

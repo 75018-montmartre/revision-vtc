@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-20",
+ "slug": "plateforme-vtc-declare-revenus-impots-dac7",
+ "question": "Plateforme VTC : déclare-t-elle les revenus du chauffeur aux impôts ?",
+ "reponse_courte": "Oui. Pour les courses réalisées depuis le 1er janvier 2023, la plateforme déclare chaque année à l'administration fiscale, au plus tard le 31 janvier de l'année qui suit, les sommes versées à chaque chauffeur VTC, trimestre par trimestre et hors commissions, avec le nombre de courses. Elle doit transmettre les mêmes informations au chauffeur à la même date.",
+ "sections": [
+  {
+   "titre": "La règle : une déclaration annuelle, avant le 31 janvier",
+   "texte": [
+    "Depuis le 1er janvier 2023, les opérateurs de plateforme déclarent à l'administration fiscale les sommes perçues par les vendeurs et les prestataires qui passent par eux. C'est le dispositif appelé « DPI-DAC7 », prévu par les articles 1649 ter A à 1649 ter E du Code général des impôts. Il transpose une directive européenne, la directive (UE) 2021/514, dite « DAC7 ».",
+    "Le calendrier, fixé par la loi, est rappelé par l'administration fiscale : les obligations déclaratives et l'information des vendeurs « doivent être remplies au plus tard le 31 janvier de l'année qui suit » (BOI-INT-AEA-30). Les opérations réalisées en 2023 ont été déclarées en 2024. Pour les courses de 2026, la date limite est donc le 31 janvier 2027.",
+    "Une plateforme établie dans un autre État de l'Union européenne déclare à l'administration fiscale de cet État. Celle-ci transmet les informations à la France au plus tard le dernier jour de février (BOI-INT-AEA-30, § 1).",
+    "Ce dispositif remplace l'ancien régime « Écollab » de l'article 242 bis du Code général des impôts, qui a servi pour la dernière fois en 2023, pour les opérations de 2022."
+   ]
+  },
+  {
+   "titre": "Le VTC est cité en toutes lettres",
+   "texte": [
+    "Le dispositif vise quatre activités : la vente de biens, le service personnel, la location de moyens de transport et la location de biens immobiliers. Un « service personnel » est un travail à l'heure ou à la tâche, fait par une ou plusieurs personnes physiques, à la demande d'un client, et facilité par une plateforme (BOI-INT-AEA-30, § 20).",
+    "L'administration fiscale range expressément le chauffeur VTC dans cette catégorie. Sa liste d'exemples de services personnels cite le « transport de personnes ou d'objets : taxi, VTC, transport de marchandises » (BOI-INT-AEA-30-10, § 230). Les transports publics à horaires fixés à l'avance, comme le train, le bus ou l'avion, n'en font pas partie. Un exemple du même commentaire décrit des chauffeurs VTC auto-entrepreneurs qui trouvent leurs clients par une plateforme : leur activité est à déclarer (§ 160).",
+    "**L'erreur fréquente** : croire qu'un petit chiffre d'affaires échappe à la déclaration. Le seuil d'exclusion, moins de trente opérations pour 2 000 € au plus, ne concerne que les « opérations de vente de biens » (BOI-INT-AEA-30-10, § 310). Il ne s'applique pas aux courses VTC : un chauffeur qui fait peu de courses est déclaré lui aussi."
+   ]
+  },
+  {
+   "titre": "Ce que la plateforme transmet sur vous",
+   "texte": [
+    "Pour un chauffeur personne physique, la déclaration comprend (BOI-INT-AEA-30-40, § 80 à § 290) :",
+    "1. vos **nom et prénom**, votre **date de naissance** et votre **adresse principale** ;",
+    "2. votre **numéro d'identification fiscale**, et votre numéro de TVA intracommunautaire si vous en avez un ;",
+    "3. l'**identifiant du compte bancaire** sur lequel la plateforme vous paie, s'il est disponible ;",
+    "4. pour **chaque trimestre civil** : la somme qui vous a été versée, le **nombre d'opérations** payées et les **frais, commissions ou taxes** retenus par la plateforme.",
+    "Point important : la somme déclarée est un montant **net**. La contrepartie s'entend hors frais, commissions ou taxes retenus ou prélevés par la plateforme, et ces frais sont déclarés à part (BOI-INT-AEA-30-40, § 250 et § 270). Ils comprennent notamment la commission de la plateforme, les abonnements et les options de visibilité (§ 290)."
+   ]
+  },
+  {
+   "titre": "Exemple chiffré : un trimestre de courses",
+   "texte": [
+    "Exemple fictif. De janvier à mars 2026, un chauffeur fait 600 courses par une plateforme. Les clients paient 12 000 € au total. La plateforme retient 3 000 € de commissions et lui verse le reste.",
+    {
+     "tableau": {
+      "legende": "Ce que la plateforme déclare pour ce trimestre (exemple fictif, calcul revision-vtc.fr)",
+      "colonnes": [
+       "Information déclarée",
+       "Montant ou nombre",
+       "Calcul"
+      ],
+      "nombres": [
+       1
+      ],
+      "lignes": [
+       [
+        "Contrepartie versée au chauffeur",
+        "9 000 €",
+        "12 000 € payés par les clients, moins 3 000 € de commissions"
+       ],
+       [
+        "Frais et commissions retenus",
+        "3 000 €",
+        "Déclarés à part"
+       ],
+       [
+        "Nombre d'opérations",
+        "600",
+        "Courses payées dans le trimestre"
+       ]
+      ]
+     }
+    },
+    "La plateforme fait de même pour les trois autres trimestres de l'année, puis dépose une seule déclaration, au plus tard le 31 janvier suivant.",
+    "Pour savoir comment se calcule la commission retenue sur chaque course, voyez [le guide sur les commissions des plateformes](../dossiers/commission-plateformes-vtc-uber-bolt-heetch.html)."
+   ]
+  },
+  {
+   "titre": "Le même relevé vous est envoyé, et peut partir à l'étranger",
+   "texte": [
+    "La plateforme doit vous fournir les informations qu'elle a transmises à l'administration, « au plus tard le 31 janvier de l'année suivant » l'année déclarée (BOI-INT-AEA-30-30-30, § 10). Elle doit aussi vous prévenir que vos données peuvent être transmises à l'administration fiscale d'un autre État (§ 1).",
+    {
+     "flux": {
+      "titre": "Qui reçoit quoi, et quand",
+      "lecture": "Pour les courses d'une année, la plateforme informe l'administration fiscale et le chauffeur au plus tard le 31 janvier suivant ; si elle est établie dans un autre État de l'Union européenne, cet État transmet les informations à la France au plus tard fin février.",
+      "etats": [
+       {
+        "quand": "Au plus tard le 31 janvier de l'année qui suit",
+        "nouveau": true,
+        "liens": [
+         [
+          "La plateforme",
+          "L'administration fiscale de son État",
+          "déclare, trimestre par trimestre, les sommes versées, le nombre d'opérations et les commissions retenues"
+         ],
+         [
+          "La plateforme",
+          "Vous",
+          "vous transmet les informations déclarées à votre sujet"
+         ]
+        ]
+       },
+       {
+        "quand": "Au plus tard le dernier jour de février",
+        "liens": [
+         [
+          "L'administration fiscale de son État",
+          "L'administration fiscale française",
+          "transmet les informations reçues, quand la plateforme est établie dans un autre État de l'Union européenne"
+         ]
+        ]
+       }
+      ],
+      "source": "BOFiP, BOI-INT-AEA-30 et BOI-INT-AEA-30-30-30 (impots.gouv.fr)"
+     }
+    },
+    "Un conseil pratique : rapprochez ce relevé de votre propre suivi, par exemple de votre [livre des recettes](2026-12-15-livre-des-recettes-vtc-micro-entreprise.html), et gardez-le avec vos justificatifs."
+   ]
+  },
+  {
+   "titre": "Si la plateforme ne déclare pas : ce qu'elle risque",
+   "texte": [
+    "Les sanctions visent la plateforme, pas le chauffeur. L'absence de déclaration est punie d'une amende qui peut aller jusqu'à 10 000 € à la première infraction, 25 000 € à la deuxième et 50 000 € à la troisième (BOI-INT-AEA-30-50, § 50). Ne pas informer les vendeurs ou ne pas respecter les obligations de vérification expose à une amende plafonnée à 10 000 €, puis 20 000 €, puis 50 000 € à partir de la troisième infraction (§ 130 à § 150).",
+    "Ne confondez pas cette déclaration fiscale avec le précompte des cotisations sociales, qui concerne l'Urssaf et s'applique à partir du 1er janvier 2027 : voyez [le guide du précompte](../dossiers/precompte-cotisations-vtc-plateformes-2027.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Pour les courses réalisées depuis le 1er janvier 2023, chaque plateforme déclare à l'administration fiscale les sommes versées aux chauffeurs VTC, au plus tard le 31 janvier de l'année suivante.",
+  "Le montant déclaré est net des commissions, donné par trimestre civil, avec le nombre d'opérations et les frais retenus, et aucun seuil ne dispense une course VTC de déclaration.",
+  "La plateforme doit transmettre au chauffeur les mêmes informations au plus tard le 31 janvier, et les sanctions en cas de manquement visent la plateforme."
+ ],
+ "wiki": [
+  "l3141-1"
+ ],
+ "fiches": [
+  [
+   "B4.1",
+   "Micro ou réel : l'impôt sur le bénéfice"
+  ],
+  [
+   "B2.2",
+   "Le livre des recettes"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "BOFiP, BOI-INT-AEA-30 (dispositif DPI-DAC7, version en vigueur depuis le 13 décembre 2023) : date limite du 31 janvier, opérations depuis le 1er janvier 2023, définitions (§ 20), fin d'Écollab (§ 10)",
+   "url": "https://bofip.impots.gouv.fr/bofip/13742-PGP.html/identifiant%3DBOI-INT-AEA-30-20231213",
+   "date": "20 décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-INT-AEA-30-10 (champ d'application, version en vigueur depuis le 11 janvier 2023) : exemple des chauffeurs VTC (§ 160), « taxi, VTC » (§ 230), seuil des ventes de biens (§ 310)",
+   "url": "https://bofip.impots.gouv.fr/bofip/13729-PGP.html",
+   "date": "20 décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-INT-AEA-30-40 (informations à déclarer, version en vigueur depuis le 13 décembre 2023), § 80 à § 290",
+   "url": "https://bofip.impots.gouv.fr/bofip/13765-PGP.html",
+   "date": "20 décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-INT-AEA-30-30-30 (information des vendeurs, version en vigueur depuis le 11 janvier 2023), § 1 et § 10",
+   "url": "https://bofip.impots.gouv.fr/doctrine/pgp/13739-PGP",
+   "date": "20 décembre 2026"
+  },
+  {
+   "nom": "BOFiP, BOI-INT-AEA-30-50 (sanctions, version en vigueur depuis le 13 décembre 2023), § 50 et § 130 à § 150",
+   "url": "https://bofip.impots.gouv.fr/doctrine/pgp/14086-PGP",
+   "date": "20 décembre 2026"
+  },
+  {
+   "nom": "impots.gouv.fr, « Transfert d'informations en application des dispositifs DPI-DAC7 (plateformes d'économie collaborative) » (page mise à jour le 30 octobre 2026)",
+   "url": "https://www.impots.gouv.fr/transfert-dinformations-en-application-des-dispositifs-dpi-dac7-plateformes-deconomie-collaborative",
+   "date": "20 décembre 2026"
+  }
+ ],
+ "verifie": "20 décembre 2026"
+}
