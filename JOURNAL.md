@@ -6,6 +6,23 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 21 décembre 2026, 8 h 00 · Actualité VTC n° 12 (tâche du lundi)
+
+- **CONTENU À CORRIGER** : https://revision-vtc.fr/actualite/2026-11-23.html donne le 8 janvier 2027 comme date limite d'inscription en Occitanie pour l'examen du 26 janvier 2027 ; la page de la CMA Occitanie affiche le 4 janvier 2027 à 12 h (lue le 21 décembre 2026). Le n° 12 donne la bonne date ; l'ancien numéro n'a pas été modifié.
+- Page : https://revision-vtc.fr/actualite/2026-12-21.html
+- Titre : « Accidents du travail VTC : couverture adoptée, examen VTC de janvier : dates limites »
+- Textes officiels : aucun nouveau texte VTC repéré au Journal officiel du 15 au 21 décembre 2026 (relevés partiels ; sommaires de Légifrance refusés).
+- Examen : inscription jusqu'au 4 janvier 2027 en Occitanie, 5 janvier à Rennes ; 241 € en 2026, 246 € en 2027.
+- Cotisations et statut : couverture accidents du travail des chauffeurs VTC des plateformes adoptée le 18 décembre 2026 (PLFSS 2027, article 58, ancien 33 bis), au plus tard le 1er janvier 2028, pas encore promulguée.
+- Cotisations et statut : précompte par toutes les plateformes au 1er janvier 2027.
+- Cotisations et statut : barème 2027 de l'impôt sur le revenu relevé d'environ 2,2 %, adopté, pas encore promulgué.
+- Europe : avant-projet de loi sur les plateformes annoncé pour la mi-janvier 2027.
+- Infographies : 2 (examen, chiffres clés ; impôt sur le revenu, chiffres clés).
+- Aucune règle du livre modifiée. À suivre : décision du Conseil constitutionnel et promulgation des deux lois budgétaires ; le guide sur l'impôt sur le revenu (barème des revenus de 2025) sera alors à compléter.
+- Simulateur : prix des carburants à jour (19 décembre 2026, mise à jour automatique)
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de l'Actualité, aucun débordement ; page dans sitemap.xml et llms.txt.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 20 décembre 2026, 9 h 04 · Question VTC du jour
 
 - Question : « Plateforme VTC : déclare-t-elle les revenus du chauffeur aux impôts ? »
