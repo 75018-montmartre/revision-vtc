@@ -6,6 +6,17 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 21 décembre 2026, 10 h 41 · Article n° 27 (tâche tous les deux jours)
+
+- Titre : « Arrêter son activité de chauffeur VTC : démarches, délais, registre, carte et CFE »
+- Page : https://revision-vtc.fr/dossiers/arreter-activite-chauffeur-vtc-micro-entreprise.html
+- En bref : cessation déclarée en ligne et gratuitement au guichet des formalités dans les 30 jours, dernière déclaration à l'Urssaf, déclaration 2042-C PRO dans les 60 jours, radiation volontaire du registre des VTC en ligne, carte professionnelle à rendre si l'on quitte définitivement le métier (R3120-6) ; la réduction de CFE se demande au plus tard le 31 décembre de l'année suivante.
+- Infographies : 3 (chiffres clés, flux, barres).
+- Relecture indépendante : 28 points confirmés, calculs refaits ; corrigés : courses déjà déclarées par les plateformes (précompte 2027), radiation après deux ans même avec un chiffre d'affaires nul déclaré, effet de la mise en sommeil sur l'ATI, précisions sur la TVA, la CFE et les assurances.
+- Sources officielles qui ne concordent pas, signalé dans la page : arrêt à signaler au registre dans les 15 jours francs (R3122-1, tout changement) ou dans les 3 mois (fiche F31027).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 21 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Médiateur de la consommation : un chauffeur VTC doit-il en avoir un ? »
