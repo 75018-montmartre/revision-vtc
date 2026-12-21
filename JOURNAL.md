@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 21 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Médiateur de la consommation : un chauffeur VTC doit-il en avoir un ? »
+- Page : https://revision-vtc.fr/questions/2026-12-21-mediateur-consommation-vtc-obligatoire.html
+- Réponse courte : oui, s'il vend ses courses à des particuliers, même en micro-entreprise. Il doit choisir un médiateur de la consommation référencé, le financer et donner ses coordonnées à ses clients (Code de la consommation, articles L612-1 et L616-1). Ne pas informer ses clients expose à une amende administrative de 3 000 € au plus (entrepreneur individuel) ou de 15 000 € au plus (société).
+- Nouveau (premier contenu du site sur la médiation, fiches F2.7, F2.3, F1.2) : micro-entreprise expressément visée (réponse ministérielle du 5 mai 2026), tableau particulier / entreprise, quatre démarches dans l'ordre, exemple de formulation, clause interdite (L612-4), exemple daté, directive européenne 2025/2647 adoptée mais pas encore applicable.
+- Infographie : chiffres clés (1 an, 3 semaines, 90 jours). Script du réel : `reseaux/reels/2026-12-21-mediateur-consommation-vtc-obligatoire.txt`.
+- Relecture indépendante : 28 affirmations confirmées, 1 en partie, 0 contredite, 6 précisées à sa demande (amende rattachée au seul défaut d'information, point de départ et prolongation des 90 jours, périmètre de l'enquête DGCCRF, tableau, dates de la directive, ordre des démarches).
+- Sources lues ce jour : Légifrance, Code de la consommation L611-1 à L616-3 (copie au 6 décembre 2026), R616-1 (5 décembre 2026), L641-1 (29 novembre 2026) ; Entreprendre.Service-Public.fr F33338 (vérifiée le 16 octobre 2026) ; Services Publics+ ; foire aux questions et deux pages DGCCRF du ministère de l'Économie ; directive (UE) 2025/2647 ; réponse ministérielle n° 10046. Non lus : R612-1 à R612-5, R616-2, fiche CECMC pour les professionnels (pages refusées).
+- Écartés faute de certitude : chauffeur qui ne travaille qu'avec des plateformes (le médiateur de la plateforme suffit-il ? non tranché par les sources, dit sur la page) ; tarif d'un médiateur ; nom d'un médiateur compétent pour le VTC.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 21 décembre 2026, 8 h 00 · Actualité VTC n° 12 (tâche du lundi)
 
 - **CONTENU À CORRIGER** : https://revision-vtc.fr/actualite/2026-11-23.html donne le 8 janvier 2027 comme date limite d'inscription en Occitanie pour l'examen du 26 janvier 2027 ; la page de la CMA Occitanie affiche le 4 janvier 2027 à 12 h (lue le 21 décembre 2026). Le n° 12 donne la bonne date ; l'ancien numéro n'a pas été modifié.

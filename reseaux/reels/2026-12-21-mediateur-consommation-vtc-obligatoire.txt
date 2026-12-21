@@ -1,0 +1,40 @@
+RÉEL · Médiateur de la consommation : un chauffeur VTC doit-il en avoir un ?
+Page : https://revision-vtc.fr/questions/2026-12-21-mediateur-consommation-vtc-obligatoire.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Chauffeur VTC : as-tu ton médiateur ?
+  Voix : Chauffeur VTC avec tes propres clients : as-tu un médiateur de la consommation ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Clients particuliers = médiateur obligatoire
+    Voix : Si tu vends des courses à des particuliers, tu dois avoir un médiateur de la consommation. C'est un tiers qui aide à régler un litige sans juge.
+  Plan 2
+    Écran : Même en micro-entreprise
+    Voix : La micro-entreprise n'est pas dispensée. Le Gouvernement l'a rappelé en mai 2026.
+  Plan 3
+    Écran : Nom, adresse, site : visibles
+    Voix : Tu choisis un médiateur référencé, tu le finances, et tu donnes son nom, son adresse et son site à tes clients : sur ton site, tes conditions de vente, tes bons de commande.
+  Plan 4
+    Écran : Jusqu'à 3 000 € d'amende
+    Voix : Si tu ne donnes pas ces informations à tes clients, l'amende peut aller jusqu'à 3 000 euros pour un entrepreneur individuel, et 15 000 euros pour une société.
+
+CHUTE
+  Écran : Des clients particuliers ? Un médiateur
+  Voix : Tu as des clients particuliers : il te faut un médiateur. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Un chauffeur VTC qui vend des courses à des particuliers doit avoir un médiateur de la consommation référencé, même en micro-entreprise. Ne pas donner ses coordonnées aux clients expose à une amende de 3 000 € au plus pour un entrepreneur individuel et de 15 000 € au plus pour une société.
+  https://revision-vtc.fr/questions/2026-12-21-mediateur-consommation-vtc-obligatoire.html
+  #examenvtc #chauffeurvtc #vtc #microentreprise #mediateur #consommation
+
+SOURCES
+  - Code de la consommation, livre VI, articles L611-1 à L616-3 (Légifrance, copie en vigueur au 6 décembre 2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032223333/
+  - Code de la consommation, article R616-1 (Légifrance, copie en vigueur au 5 décembre 2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378
+  - Entreprendre.Service-Public.fr, « Médiation des litiges de la consommation », fiche F33338, vérifiée le 16 octobre 2026 : https://entreprendre.service-public.gouv.fr/vosdroits/F33338?lang=fr
+  - Assemblée nationale, réponse ministérielle à la question écrite n° 10046, publiée au Journal officiel le 5 mai 2026 : https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10046.pdf
+  - Services Publics+, « Je suis un professionnel en relation avec des consommateurs » : obligations et amende maximale : https://www.plus.transformation.gouv.fr/j-ai-droit-a-l-erreur/je-suis-un-professionnel-en-relation-avec-des-consommateurs-quelles-sont-mes
+  - Ministère de l'Économie, foire aux questions sur la médiation de la consommation : https://www.economie.gouv.fr/mediation-conso/faq
+  - DGCCRF, « Taxis et VTC : plus d'un établissement sur trois en anomalie » (enquête de 2022) : https://www.economie.gouv.fr/dgccrf/taxis-et-vtc-plus-dun-etablissement-sur-trois-en-anomalie-0
+  - DGCCRF, « La médiation de la consommation fête ses 10 ans » (écrit le 6 mars 2026) : https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/la-mediation-de-la-consommation-fete-ses-10-ans-un-bilan-positif-et-des-evolutions-venir
+  - Directive (UE) 2025/2647 relative au règlement extrajudiciaire des litiges de consommation (texte publié par le ministère de l'Économie) : https://www.economie.gouv.fr/files/files/directions_services/mediation-conso/Directive_2025_2647_relative_au_RELC.pdf

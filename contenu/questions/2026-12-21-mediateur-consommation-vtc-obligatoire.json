@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-21",
+ "slug": "mediateur-consommation-vtc-obligatoire",
+ "question": "Médiateur de la consommation : un chauffeur VTC doit-il en avoir un ?",
+ "reponse_courte": "Oui, s'il vend ses courses à des particuliers, même en micro-entreprise. Il doit choisir un médiateur de la consommation référencé, le financer et donner ses coordonnées à ses clients (Code de la consommation, articles L612-1 et L616-1). Ne pas informer ses clients expose à une amende administrative de 3 000 € au plus (entrepreneur individuel) ou de 15 000 € au plus (société).",
+ "sections": [
+  {
+   "titre": "La règle : tout professionnel qui a des clients particuliers",
+   "texte": [
+    "Le médiateur de la consommation est un tiers qui aide un client et un professionnel à régler un litige à l'amiable, sans juge. L'article L612-1 du Code de la consommation, en vigueur depuis le 1er juillet 2016, commence ainsi : « Tout consommateur a le droit de recourir gratuitement à un médiateur de la consommation ». C'est au professionnel de garantir ce recours.",
+    "La fiche F33338 d'Entreprendre.Service-Public.fr (vérifiée le 16 octobre 2026) vise « tout professionnel qui vend des biens ou fournit des services à des consommateurs », « quels que soient la taille et le secteur professionnel de l'entreprise ». Une course de VTC payée par un particulier est un service vendu à un consommateur.",
+    "**La micro-entreprise n'est pas dispensée.** Le Gouvernement l'a écrit dans une réponse publiée au Journal officiel le 5 mai 2026 : « Les autoentrepreneurs sont donc, comme tous les professionnels, assujettis aux obligations susvisées ».",
+    "**Le VTC est contrôlé sur ce point.** En 2022, la DGCCRF (la Répression des fraudes) a contrôlé 305 établissements (VTC, taxis indépendants, centrales de taxis et chauffeurs) : 35,41 % présentaient une anomalie, tous types confondus. L'absence d'information sur le médiateur figure parmi les manquements relevés ; le bilan ne dit pas combien de professionnels étaient en faute sur ce point précis."
+   ]
+  },
+  {
+   "titre": "Particulier ou entreprise : le tableau",
+   "texte": [
+    "Tout dépend du client. L'article L611-3 du Code de la consommation écarte les litiges entre professionnels.",
+    {
+     "tableau": {
+      "legende": "Quand un chauffeur VTC doit-il proposer un médiateur de la consommation ?",
+      "colonnes": [
+       "Votre client",
+       "Médiateur à proposer ?",
+       "Pourquoi"
+      ],
+      "lignes": [
+       [
+        "Un particulier qui vous réserve un transfert vers l'aéroport",
+        "Oui",
+        "C'est un consommateur"
+       ],
+       [
+        "Une entreprise qui vous réserve et vous paie une course pour ses besoins professionnels",
+        "Non",
+        "La médiation de la consommation ne s'applique pas entre professionnels"
+       ],
+       [
+        "Des particuliers et des entreprises",
+        "Oui, pour vos clients particuliers",
+        "Avoir des clients particuliers suffit à créer l'obligation, même si vous travaillez aussi avec des entreprises"
+       ]
+      ]
+     }
+    },
+    "**Et les courses des plateformes ?** Les sources lues ne disent pas si le médiateur choisi par la plateforme suffit pour un chauffeur qui ne travaille qu'avec elle : ce cas n'est pas tranché ici. Dès que vous avez aussi vos propres clients particuliers, l'obligation est certaine pour eux. La responsabilité de la plateforme envers le client est un autre sujet, traité dans [notre réponse sur la course qui se passe mal](2026-11-30-plateforme-vtc-responsable-client-course.html)."
+   ]
+  },
+  {
+   "titre": "Que faire, dans l'ordre",
+   "texte": [
+    "**1. Choisir un médiateur référencé.** Il doit être référencé par la Commission d'évaluation et de contrôle de la médiation de la consommation (CECMC). La fiche F33338 cite plusieurs voies, dont le médiateur d'une fédération professionnelle ou une convention avec une association ou une société de médiation.",
+    "**2. Signer la convention.** Elle se signe avant toute médiation et prévoit la rémunération du médiateur. C'est vous qui payez : le service est gratuit pour le client. Demandez les tarifs par écrit avant de signer ; les pages officielles lues n'en publient pas. Faites cette démarche avant d'afficher les coordonnées du médiateur.",
+    "**3. Donner ses coordonnées à vos clients.** L'article R616-1 demande une information visible et lisible sur votre site internet, vos conditions générales de vente ou de service et vos bons de commande. Si vous n'avez aucun de ces supports, un autre moyen approprié convient, par exemple l'affichage. Il faut indiquer le nom du médiateur, son adresse postale et l'adresse de son site internet.",
+    "**4. Redonner l'information en cas de litige.** Si la réclamation d'un client n'aboutit pas, l'article L616-1 vous oblige à lui communiquer de nouveau ces coordonnées.",
+    "Exemple de formulation (rédigé par ce site, ce n'est pas un modèle officiel) : « Si votre réclamation écrite n'a pas abouti, vous pouvez saisir gratuitement notre médiateur de la consommation », suivi de son nom, de son adresse postale et de l'adresse de son site.",
+    "**Erreur fréquente :** écrire dans ses conditions que le client doit passer par le médiateur avant d'aller au tribunal. L'article L612-4 interdit cette clause."
+   ]
+  },
+  {
+   "titre": "Comment se passe une médiation : trois délais",
+   "texte": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "1 an",
+        "texte": "au plus après la réclamation écrite : délai du client pour saisir le médiateur"
+       },
+       {
+        "valeur": "3 semaines",
+        "texte": "pour informer le client si sa demande est rejetée, après réception du dossier"
+       },
+       {
+        "valeur": "90 jours",
+        "texte": "pour proposer une solution, à compter de la notification de la saisine ; prolongeable si le litige est complexe"
+       }
+      ],
+      "source": "Code de la consommation, article L612-2 ; Entreprendre.Service-Public.fr, fiche F33338 ; ministère de l'Économie, foire aux questions"
+     }
+    },
+    "Le client doit d'abord vous adresser une réclamation écrite. Sans elle, le médiateur ne peut pas examiner le litige (article L612-2).",
+    "Exemple : un client conteste le prix d'une course et vous écrit le 21 décembre 2026. Sans accord avec vous, il peut saisir le médiateur jusqu'au 21 décembre 2027, soit 1 an. Si sa demande est rejetée, le médiateur l'en informe dans les 3 semaines qui suivent la réception du dossier. Sinon, il propose une solution dans les 90 jours qui suivent la notification de la saisine, délai qu'il peut prolonger si le litige est complexe (foire aux questions du ministère de l'Économie).",
+    "Seul le client peut lancer cette médiation. Vous ne pouvez pas l'utiliser contre un client qui ne paie pas : l'article L611-3 écarte les procédures engagées par un professionnel contre un consommateur."
+   ]
+  },
+  {
+   "titre": "L'amende et ce qui va changer",
+   "texte": [
+    "Ne pas informer ses clients expose à une amende administrative de 3 000 € au plus pour une personne physique (le chauffeur en entreprise individuelle, micro-entreprise comprise) et de 15 000 € au plus pour une personne morale (une EURL ou une SASU, par exemple). C'est l'article L641-1 du Code de la consommation, cité par la fiche F33338.",
+    "Les contrôles augmentent : tous métiers confondus, 9 300 contrôles ont porté sur la médiation en 2025, selon la réponse ministérielle du 5 mai 2026.",
+    "**Adopté, pas encore applicable.** La directive européenne 2025/2647, publiée le 30 décembre 2025, prévoit que le professionnel devra répondre au médiateur, en principe sous 20 jours ouvrables. Elle doit être transposée en droit français au plus tard le 20 mars 2028, pour s'appliquer à partir du 20 septembre 2028."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un chauffeur VTC qui vend des courses à des particuliers doit avoir un médiateur de la consommation référencé, même en micro-entreprise.",
+  "Le professionnel paie la médiation ; elle est gratuite pour le client, qui a un an après sa réclamation écrite pour saisir le médiateur.",
+  "Ne pas donner les coordonnées du médiateur expose à une amende administrative de 3 000 € au plus pour un entrepreneur individuel et de 15 000 € au plus pour une société."
+ ],
+ "wiki": [
+  "l3142-3"
+ ],
+ "fiches": [
+  [
+   "F2.7",
+   "Gérer une réclamation"
+  ],
+  [
+   "F2.3",
+   "Communication numérique : site, réseaux, mentions légales"
+  ],
+  [
+   "F1.2",
+   "Cibler une clientèle"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code de la consommation, livre VI, articles L611-1 à L616-3 (Légifrance, copie en vigueur au 6 décembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032223333/",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Code de la consommation, article R616-1 (Légifrance, copie en vigueur au 5 décembre 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Médiation des litiges de la consommation », fiche F33338, vérifiée le 16 octobre 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338?lang=fr",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Assemblée nationale, réponse ministérielle à la question écrite n° 10046, publiée au Journal officiel le 5 mai 2026",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10046.pdf",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Services Publics+, « Je suis un professionnel en relation avec des consommateurs » : obligations et amende maximale",
+   "url": "https://www.plus.transformation.gouv.fr/j-ai-droit-a-l-erreur/je-suis-un-professionnel-en-relation-avec-des-consommateurs-quelles-sont-mes",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Ministère de l'Économie, foire aux questions sur la médiation de la consommation",
+   "url": "https://www.economie.gouv.fr/mediation-conso/faq",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "DGCCRF, « Taxis et VTC : plus d'un établissement sur trois en anomalie » (enquête de 2022)",
+   "url": "https://www.economie.gouv.fr/dgccrf/taxis-et-vtc-plus-dun-etablissement-sur-trois-en-anomalie-0",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "DGCCRF, « La médiation de la consommation fête ses 10 ans » (écrit le 6 mars 2026)",
+   "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/la-mediation-de-la-consommation-fete-ses-10-ans-un-bilan-positif-et-des-evolutions-venir",
+   "date": "21 décembre 2026"
+  },
+  {
+   "nom": "Directive (UE) 2025/2647 relative au règlement extrajudiciaire des litiges de consommation (texte publié par le ministère de l'Économie)",
+   "url": "https://www.economie.gouv.fr/files/files/directions_services/mediation-conso/Directive_2025_2647_relative_au_RELC.pdf",
+   "date": "21 décembre 2026"
+  }
+ ],
+ "verifie": "21 décembre 2026"
+}
