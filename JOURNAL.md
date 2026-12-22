@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 22 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Place handicapé : un VTC peut-il s'y arrêter pour déposer son client ? »
+- Page : https://revision-vtc.fr/questions/2026-12-22-place-handicape-vtc-deposer-client.html
+- Réponse courte : oui, si le client transporté est titulaire de la carte mobilité inclusion « stationnement » et que sa carte est fixée contre le pare-brise : elle vaut dans le véhicule qui transporte la personne, quel qu'il soit. Sans carte fixée contre le pare-brise, même un arrêt de quelques instants est un arrêt très gênant, puni d'une amende forfaitaire de 135 € (article R417-11 du Code de la route).
+- Nouveau (premier contenu du site sur les places réservées aux personnes handicapées, fiches A6.1, C4.4, A5.7) : carte attachée à la personne (L241-3 et R241-17 du CASF), quatre situations de course en tableau (client à bord avec ou sans carte affichée, chauffeur qui arrive à vide, client sans carte), arrêt bref sanctionné comme le stationnement, fourrière seulement si le conducteur est absent ou refuse de partir, usage indu de la carte, fin des anciennes cartes au 31 décembre 2026.
+- Infographie : chiffres clés (135 €, 1 500 €, 12 heures). Script du réel : `reseaux/reels/2026-12-22-place-handicape-vtc-deposer-client.txt`.
+- Relecture indépendante : 33 affirmations confirmées (dont 4 déductions jugées fondées), 1 non trouvée sur le texte officiel (R241-21, cité d'après le ministère, attribution conservée), 2 inexactes corrigées (L241-3 vise « toutes les places de stationnement ouvertes au public », pas les places réservées ; redevance des parcs à bornes : faculté, pas obligation). Précisés à sa demande : « carte fixée contre le pare-brise » au lieu de « carte à bord », fourrière conditionnée dans « À retenir » et dans le script, attribution de « au plus tard » au seul ministère, rédaction de R417-11 sur l'ancienne carte.
+- Sources lues ce jour : Légifrance, Code de la route R417-9 à R417-13 (copie au 29 novembre 2026), CASF R241-12 à R241-17-1 (version affichée au 1er janvier 2019) ; CASF L241-3 en vigueur depuis le 14 juin 2026 (texte de Légifrance reproduit par Pappers Justice ; pages Légifrance de l'article refusées) ; ministère chargé des transports (accessibilité du stationnement, 9 juillet 2024) ; Mon Parcours Handicap (29 août 2025) ; Ville de Paris (14 décembre 2026). Non lus : R241-21 du CASF, R417-11 en page d'article (refusée).
+- Écartés faute de certitude : chauffeur qui attend son client sur la place pendant un rendez-vous (aucune source ne le règle, dit sur la page) ; aménagement des épreuves de l'examen pour un candidat handicapé (aucun texte officiel trouvé) ; prix « au compteur » d'une course VTC (règle de L3122-2 censurée en 2015, pas de texte clair). Sujets écartés pour doublon : ceinture du chauffeur VTC (question du siège auto du 4 novembre 2026), passerelle taxi-VTC (guide taxi ou VTC), ressortissants européens (question du 20 novembre 2026), validité de la vignette (question du 3 novembre 2026).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index de la FAQ, aucun débordement ; accueil : seul l'avertissement landmark-complementary-is-top-level déjà présent ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 21 décembre 2026, 10 h 41 · Article n° 27 (tâche tous les deux jours)
 
 - Titre : « Arrêter son activité de chauffeur VTC : démarches, délais, registre, carte et CFE »

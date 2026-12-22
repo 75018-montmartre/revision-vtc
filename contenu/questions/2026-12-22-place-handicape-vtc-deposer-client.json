@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-22",
+ "slug": "place-handicape-vtc-deposer-client",
+ "question": "Place handicapé : un VTC peut-il s'y arrêter pour déposer son client ?",
+ "reponse_courte": "Oui, si le client transporté est titulaire de la carte mobilité inclusion « stationnement » et que sa carte est fixée contre le pare-brise : elle vaut dans le véhicule qui transporte la personne, quel qu'il soit. Sans carte fixée contre le pare-brise, même un arrêt de quelques instants est un arrêt très gênant, puni d'une amende forfaitaire de 135 € (article R417-11 du Code de la route).",
+ "sections": [
+  {
+   "titre": "La règle : la carte suit la personne, pas la voiture",
+   "texte": [
+    "L'article L241-3 du Code de l'action sociale et des familles (version en vigueur depuis le 14 juin 2026) prévoit que la carte mobilité inclusion portant la mention « stationnement pour personnes handicapées » permet « à son titulaire ou à la tierce personne l'accompagnant » d'utiliser « toutes les places de stationnement ouvertes au public ». Les emplacements réservés aux personnes handicapées sont, eux, réservés aux véhicules portant cette carte (article R417-11 du Code de la route, ci-dessous).",
+    "L'article R241-17 du même code précise que cette carte est « apposée en évidence à l'intérieur et fixée contre le pare-brise du véhicule utilisé pour le transport de la personne handicapée ». Il ajoute : « Elle est retirée dès lors que la personne handicapée n'utilise plus le véhicule. »",
+    "Mon Parcours Handicap, site public d'information (page mise à jour le 29 août 2025), le dit simplement : la carte « est accordée à une personne et non à un véhicule », et le titulaire peut l'utiliser « dans n'importe quel véhicule », conducteur ou passager. Le ministère chargé des transports (page sur l'accessibilité du stationnement, mise à jour le 9 juillet 2024) parle de « n'importe quel véhicule dont le conducteur ou le passager est le titulaire de la carte ». Une voiture de transport avec chauffeur qui transporte le titulaire entre dans cette définition, comme toute autre voiture."
+   ]
+  },
+  {
+   "titre": "Quatre situations de course",
+   "texte": [
+    {"tableau": {"legende": "Place réservée aux personnes handicapées : ce que peut faire le chauffeur VTC (Code de la route, article R417-11 ; Code de l'action sociale et des familles, articles L241-3 et R241-17)", "colonnes": ["Situation", "Arrêt sur la place réservée", "Pourquoi"], "lignes": [
+     ["Le client, titulaire de la carte, est à bord et sa carte est fixée contre le pare-brise", "Autorisé", "Le véhicule transporte le titulaire et porte sa carte"],
+     ["Le client est à bord, mais garde sa carte dans son sac", "Risqué : fixez la carte avant de vous arrêter", "R241-17 demande une carte apposée en évidence et fixée contre le pare-brise"],
+     ["Le chauffeur arrive à vide pour prendre en charge un client titulaire de la carte", "Interdit", "Tant que la personne n'est pas à bord, la voiture ne la transporte pas et ne porte pas sa carte"],
+     ["Le client n'a pas de carte, même s'il a du mal à marcher", "Interdit", "Seuls les véhicules portant la carte ont accès à ces emplacements"]
+    ]}},
+    "**Erreur fréquente** : penser qu'un arrêt bref, warnings allumés, n'est pas sanctionné. Le I de l'article R417-11 vise « l'arrêt ou le stationnement » sur ces emplacements : l'arrêt de quelques secondes compte comme le stationnement.",
+    "Le cas du chauffeur qui attend son client sur la place, pendant un rendez-vous par exemple, n'est réglé expressément par aucune des sources lues. Comme R241-17 demande de retirer la carte « dès lors que la personne handicapée n'utilise plus le véhicule », nous ne pouvons pas affirmer que cette attente est permise : déposez le client, puis libérez la place."
+   ]
+  },
+  {
+   "titre": "Sans carte : une amende de 135 €, et la fourrière possible",
+   "texte": [
+    "Le 3° du I de l'article R417-11 du Code de la route (en vigueur depuis le 8 juillet 2023) classe comme « très gênant » l'arrêt ou le stationnement d'un véhicule « sur les emplacements réservés aux véhicules portant une carte mobilité inclusion comportant la mention » stationnement pour personnes handicapées. Le II punit cette infraction de l'amende prévue pour les contraventions de la quatrième classe.",
+    "Le ministère chargé des transports chiffre l'amende forfaitaire à 135 euros, sans perte de point de permis de conduire. Le III de l'article R417-11 permet en outre l'immobilisation et la mise en fourrière lorsque le conducteur est absent ou refuse de faire cesser le stationnement. Les prix et délais de la fourrière sont détaillés dans [notre guide sur la fourrière](../dossiers/fourriere-voiture-vtc-prix-delais-recuperer.html).",
+    {"chiffres": {
+      "items": [
+       {"valeur": "135 €", "texte": "amende forfaitaire pour un arrêt ou un stationnement sans carte sur une place réservée"},
+       {"valeur": "1 500 €", "texte": "amende au plus pour l'usage indu d'une carte de stationnement"},
+       {"valeur": "12 heures", "texte": "durée minimale qu'une commune doit laisser au titulaire de la carte, quand elle fixe une limite"}
+      ],
+      "source": "Code de la route, article R417-11 ; Code de l'action sociale et des familles, article L241-3 ; ministère chargé des transports, page mise à jour le 9 juillet 2024"
+     }},
+    "Utiliser la carte d'un client en dehors de sa présence est aussi sanctionné. Selon le ministère, qui cite l'article R241-21 du Code de l'action sociale et des familles, l'usage indu d'une carte de stationnement est une contravention de cinquième classe, punie d'une amende d'au maximum 1 500 €, portée à 3 000 € en cas de récidive dans l'année."
+   ]
+  },
+  {
+   "titre": "Ce que la carte donne aussi au titulaire",
+   "texte": [
+    "L'article L241-3 accorde au titulaire de la carte, ou à la personne qui l'accompagne, le stationnement « à titre gratuit et sans limitation de la durée de stationnement » sur toutes les places ouvertes au public. Les communes peuvent fixer une durée maximale, qui ne peut être inférieure à 12 heures. Dans les parcs de stationnement disposant de bornes d'entrée et de sortie, les autorités compétentes peuvent soumettre le titulaire au paiement de la redevance en vigueur.",
+    "Ces droits ne changent pas les autres règles du VTC. Une fois la course terminée, le chauffeur ne reste pas sur la voie publique en attendant un autre client : lisez [« Retour à la base VTC : où attendre entre deux courses ? »](../questions/2026-11-26-retour-a-la-base-vtc-entre-deux-courses.html). Et l'emplacement réservé aux taxis reste interdit au VTC, client handicapé ou non : voir [« Station de taxis : un VTC peut-il s'y arrêter pour déposer un client ? »](../questions/2026-12-05-station-taxi-vtc-arret-amende.html)."
+   ]
+  },
+  {
+   "titre": "Au 1er janvier 2027 : vérifiez le modèle de carte",
+   "texte": [
+    "L'article R417-11 cite encore l'ancienne carte de stationnement pour personnes handicapées, celle de l'article L241-3 « dans sa rédaction antérieure au 1er janvier 2017 ». Le ministère chargé des transports indique que ces anciennes cartes restent valables jusqu'à leur date d'expiration, fixée au 31 décembre 2026 au plus tard. Mon Parcours Handicap (« valable jusqu'au 31 décembre 2026 ») et la Ville de Paris (page mise à jour le 14 décembre 2026 : les cartes européennes de stationnement « expirent au 31 décembre 2026 ») vont dans le même sens. Mon Parcours Handicap précise que les invalides de guerre, à qui la carte mobilité inclusion n'est pas délivrée, conservent le bénéfice de la carte européenne de stationnement.",
+    "Accueillir un client en situation de handicap pose d'autres questions : son chien guide ([« Chien guide d'aveugle en VTC : le chauffeur peut-il refuser ? »](../questions/2026-11-08-chien-guide-vtc-refus.html)) et le refus de course ([« Refuser un client en VTC : quand est-ce une discrimination punie par la loi ? »](../questions/2026-12-09-discrimination-client-vtc-refus-course.html))."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un VTC peut s'arrêter sur une place réservée aux personnes handicapées pour déposer un client titulaire de la carte mobilité inclusion « stationnement », à condition que la carte soit fixée contre le pare-brise.",
+  "Sans carte fixée contre le pare-brise, l'arrêt même bref sur une place réservée est un arrêt très gênant, puni d'une amende forfaitaire de 135 € ; l'immobilisation et la fourrière sont possibles si le conducteur est absent ou refuse de partir.",
+  "La carte appartient à la personne : le chauffeur qui arrive à vide ou qui reste seul dans la voiture ne peut pas s'en servir."
+ ],
+ "wiki": ["l3120-2", "l3122-9"],
+ "fiches": [["A6.1", "Accueillir un client en fauteuil roulant"], ["C4.4", "Monter et descendre en sécurité"], ["A5.7", "Immobilisation et fourrière"]],
+ "sources": [
+  {"nom": "Code de la route, section « Arrêt ou stationnement dangereux, gênant ou abusif », articles R417-9 à R417-13 (Légifrance, version en vigueur au 29 novembre 2026 ; R417-11 en vigueur depuis le 8 juillet 2023, modifié par le décret n° 2023-563 du 5 juillet 2023)", "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074228/LEGISCTA000006177136/", "date": "22 décembre 2026"},
+  {"nom": "Code de l'action sociale et des familles, article L241-3, version en vigueur depuis le 14 juin 2026, modifiée par la loi n° 2026-492 du 12 juin 2026 (texte de Légifrance reproduit par Pappers Justice)", "url": "https://justice.pappers.fr/loi/LEGITEXT000006074069/article/LEGIARTI000054251302", "date": "22 décembre 2026"},
+  {"nom": "Code de l'action sociale et des familles, articles R241-12 à R241-17-1, dont R241-17 en vigueur depuis le 1er janvier 2017 (Légifrance, version affichée au 1er janvier 2019, sans version postérieure signalée ; règle reprise par le ministère chargé des transports en 2024)", "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000037544096/2019-01-01", "date": "22 décembre 2026"},
+  {"nom": "Ministère chargé des transports, « L'accessibilité du stationnement », mise à jour le 9 juillet 2024", "url": "https://www.ecologie.gouv.fr/politiques-publiques/laccessibilite-du-stationnement", "date": "22 décembre 2026"},
+  {"nom": "Mon Parcours Handicap, « La carte mobilité inclusion, mention stationnement », mise à jour le 29 août 2025", "url": "https://www.monparcourshandicap.gouv.fr/aides/la-carte-mobilite-inclusion-mention-stationnement", "date": "22 décembre 2026"},
+  {"nom": "Ville de Paris, « Le stationnement pour les personnes en situation de handicap », mise à jour le 14 décembre 2026", "url": "https://www.paris.fr/pages/le-stationnement-pour-les-personnes-en-situation-de-handicap-7844", "date": "22 décembre 2026"}
+ ],
+ "verifie": "22 décembre 2026"
+}
