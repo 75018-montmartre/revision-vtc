@@ -6,6 +6,24 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 23 décembre 2026, 8 h 06 · Veille du wiki (tâche du mercredi)
+
+- **PROBLÈME : 66 textes sur 78 confirmés identiques à Légifrance ; 12 non lus** (Légifrance répondait « client_error » à presque toutes les pages ce matin ; seules les copies déjà gardées par l'outil de lecture passaient). Non lus : L3142-1, L3142-2, L3142-3, L3142-4, L3143-3, L3143-5, R3122-5-1 et les 5 arrêtés. Date « vérifié » laissée au 25 octobre 2026.
+- Aucun texte modifié, aucun article abrogé, aucune date de vigueur à corriger. Toutes les mentions de vigueur lues concordent.
+- Versions lues : copies Légifrance « en vigueur au » 5 novembre au 16 décembre 2026 (L3120 à L3124 : copie du 11 novembre ; L1326, L3141, L3143-1, -2, -4 : 8 novembre au 16 décembre ; R3120, D3120 : 5 novembre au 2 décembre ; R3141 : 16 décembre pour R3141-4). Une partie des R3122, R3124 et D3120-21, D3120-32, R3141 a été comparée sur des pages datées (2016 à 2022) où la version actuelle n'a aucune date de fin. Aucune version postérieure au 16 décembre n'a pu être lue.
+- Méthode : comparaison mot à mot faite par l'outil de lecture sur le texte intégral ; une erreur volontaire glissée dans chaque lot : toutes repérées là où la page a été lue (A, B, C, D, E, signalétique).
+- Contrôles secondaires (ne valent pas vérification) : L3142-1 à L3142-4 et L3143-3 identiques au recueil du ministère (2018) ; L3143-5 identique au JO de la loi n° 2026-534, sauf un mot du II à confirmer (« déterminées » ou « définies » par décret en Conseil d'État) ; arrêté du 26 mars 2015 identique à une reproduction de la version consolidée (4 juillet 2026) ; arrêté signalétique : articles 1 à 3 et annexe identiques au JO de 2017, article 4 (modifié en 2025) non vérifié.
+- Points tranchés sur Légifrance : la double virgule de R3122-1 (« L. 3120-4 et,, d'une copie ») figure bien sur Légifrance ; R3122-4 « registre mentionnée », R3122-8 « Imprimerie nationale », R3124-11 (virgule) conformes.
+- Explications améliorées :
+  - https://revision-vtc.fr/wiki/r3124-1.html : **imprécision corrigée**. La page disait au chauffeur VTC que la préfecture qui a délivré sa carte peut la retirer ; or R3124-1 se trouve dans la section du code consacrée aux taxis. Pour un VTC, c'est R3124-4 (préfet du lieu de l'infraction). Titre : « Qui sanctionne le chauffeur de taxi » (adresse inchangée).
+  - https://revision-vtc.fr/wiki/r3122-2.html : « Inscription au registre VTC : … » en tête ; attestation, refus motivé après mise en demeure ; exemple daté (dossier du 2 mars, inscription au plus tard le 2 mai).
+  - https://revision-vtc.fr/wiki/r3120-7.html : « Examen VTC : … » en tête ; exemple de l'exclusion pour fraude (mars 2025, pas avant mars 2030).
+- Questions VTC et articles corrigés : aucun.
+- Toujours à trancher : date d'entrée en vigueur de l'arrêté du 6 août 2025 (wiki : 30 août 2025 ; toutes les sources lues donnent le 29 octobre 2025, deux mois après le JO du 29 août ; article 4 non lu). Le wiki ne recopie que l'article 1 de cet arrêté.
+- Repéré : R3122-11 affiché abrogé en 2026 sur une page Légifrance (pas de page sur le wiki, à confirmer) ; notes transitoires du décret n° 2026-764 sous R3120-6 et R3120-8-1 (demandes de carte déposées avant le 12 août 2026 : règles antérieures) non reproduites sur le wiki ; L3141-3 et L3141-4 toujours différés, aucun décret trouvé.
+- Contrôle technique : génération réussie, pages dans le sitemap avec titre, description et données structurées, llms.txt et llms-full.txt à jour, aucun lien interne cassé dans le wiki, axe sans erreur en clair et en sombre à 320 et 1 366 px (3 pages et index du wiki), aucun débordement.
+- Détail : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 22 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Place handicapé : un VTC peut-il s'y arrêter pour déposer son client ? »

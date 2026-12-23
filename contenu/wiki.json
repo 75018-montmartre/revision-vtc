@@ -276,8 +276,8 @@
    "source": "Code des transports",
    "theme": "conducteur",
    "titre": "L'examen d'accès à la profession",
-   "en_clair": "L'aptitude est constatée par un examen propre à chaque profession : des épreuves écrites d'admissibilité puis une épreuve pratique d'admission. On ne peut pas s'y inscrire après un retrait définitif de carte de moins de dix ans, une exclusion pour fraude de moins de cinq ans, ou avec un permis encore probatoire.",
-   "concretement": "Un candidat dont le permis est en période probatoire doit attendre la fin de celle-ci pour s'inscrire.",
+   "en_clair": "Examen VTC : l'aptitude professionnelle se prouve par un examen propre à chaque profession, avec des écrits d'admissibilité puis une épreuve pratique d'admission. On ne peut pas s'y inscrire après un retrait définitif de carte dans les dix ans, une exclusion pour fraude à un examen du T3P dans les cinq ans, ou tant que le délai probatoire du permis n'est pas expiré.",
+   "concretement": "Un candidat dont le permis est en période probatoire doit attendre la fin de celle-ci pour s'inscrire. Un candidat exclu pour fraude en mars 2025 ne peut pas se réinscrire avant mars 2030.",
    "fiches": [
     [
      "A2.4",
@@ -611,8 +611,8 @@
    "source": "Code des transports",
    "theme": "exploitant",
    "titre": "Délai d'inscription et renouvellement",
-   "en_clair": "L'inscription intervient dans les deux mois suivant l'envoi du dossier complet et le paiement des frais. Elle peut être refusée si le dossier est incomplet, après une mise en demeure. Le renouvellement se demande au moins trois mois avant la fin de validité.",
-   "concretement": "Une inscription qui expire en juin se renouvelle au plus tard en mars.",
+   "en_clair": "Inscription au registre VTC : elle intervient dans les deux mois suivant l'envoi du dossier complet, une fois transmis le récépissé de paiement des frais. Une attestation d'inscription est envoyée à l'exploitant. L'inscription est refusée si le dossier est incomplet ou ne prouve pas que l'exploitant remplit ses obligations, après une mise en demeure restée sans effet ; le refus est motivé. Le renouvellement se demande au moins trois mois avant la fin de validité.",
+   "concretement": "Un exploitant envoie un dossier complet le 2 mars et transmet le récépissé de paiement des frais : son inscription doit intervenir au plus tard le 2 mai. Une inscription qui expire en juin se renouvelle en faisant la demande au plus tard en mars.",
    "fiches": [
     [
      "G1.2",
@@ -1670,9 +1670,9 @@
    "num": "R3124-1",
    "source": "Code des transports",
    "theme": "sanctions",
-   "titre": "Qui sanctionne le conducteur",
-   "en_clair": "Pour le retrait de carte (L3124-11), l'autorité compétente est celle qui a délivré la carte professionnelle.",
-   "concretement": "C'est la préfecture qui vous a délivré la carte qui peut la retirer.",
+   "titre": "Qui sanctionne le chauffeur de taxi",
+   "en_clair": "Taxi : l'autorisation de stationnement et la carte professionnelle sont sanctionnées par l'autorité qui les a délivrées. Cet article se trouve dans la partie du code consacrée aux taxis. Pour un chauffeur VTC, c'est l'article R3124-4 qui s'applique : l'avertissement ou le retrait de la carte VTC relève du préfet du lieu de l'infraction (préfet de police à Paris).",
+   "concretement": "Un chauffeur de taxi dont la carte a été délivrée dans le Rhône est sanctionné par l'autorité du Rhône qui la lui a délivrée. Un chauffeur VTC qui commet une infraction à Nice relève, lui, du préfet des Alpes-Maritimes (R3124-4).",
    "fiches": [
     [
      "A5.4",
