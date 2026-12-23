@@ -1,0 +1,45 @@
+RÉEL · Retraité : peut-on devenir chauffeur VTC et cumuler avec sa pension ?
+Page : https://revision-vtc.fr/questions/2026-12-23-retraite-chauffeur-vtc-cumul-pension.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Retraité et chauffeur VTC : c'est possible ?
+  Voix : Retraité, tu veux devenir chauffeur VTC ? Voici ce que dit la règle.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Pas d'âge maximum pour la carte
+    Voix : Les conditions de la carte VTC ne comportent aucun âge maximum. Il faut le permis, l'examen, un casier compatible et un avis médical favorable d'un médecin agréé.
+  Plan 2
+    Écran : Retraite avant 2027 : plafond 24 030 € en 2026
+    Voix : Retraite prise avant 2027, sans toutes tes retraites ou sans l'âge du taux plein : au-delà de 24 030 euros de revenus d'indépendant en 2026, ta pension est réduite du dépassement. Ce plafond suit chaque année celui de la Sécurité sociale.
+  Plan 3
+    Écran : Avant 2027, taux plein : sans plafond
+    Voix : Retraite prise avant 2027, avec toutes tes retraites et l'âge du taux plein : cumul sans plafond.
+  Plan 4
+    Écran : Retraite dès 2027 : seul l'âge compte
+    Voix : Première retraite à partir du 1er janvier 2027 : avant l'âge légal, tes revenus sont déduits de ta pension, dans la limite d'un tiers. De l'âge légal à 67 ans, 7 000 euros brut par an sans réduction ; au-delà, la pension baisse de la moitié du dépassement. Dès 67 ans, cumul intégral.
+  Plan 5
+    Écran : Préviens ta caisse dans le mois
+    Voix : Dans le mois qui suit ta reprise d'activité, préviens ta caisse de retraite, par écrit.
+
+CHUTE
+  Écran : Retraité ? La carte VTC reste ouverte
+  Voix : Pas d'âge maximum, mais des règles de cumul à connaître. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Un retraité peut devenir chauffeur VTC : les conditions de la carte ne comportent aucun âge maximum. Le cumul avec la pension dépend de la date de la retraite : avant 2027, plafond de 24 030 € par an en 2026 si le cumul n'est pas intégral ; à partir de 2027, règles fondées sur l'âge.
+  https://revision-vtc.fr/questions/2026-12-23-retraite-chauffeur-vtc-cumul-pension.html
+  #examenvtc #chauffeurvtc #vtc #retraite #cumulemploiretraite #microentreprise
+
+SOURCES
+  - Code des transports, article R3120-6 (texte de Légifrance recopié dans le wiki du site) : https://revision-vtc.fr/wiki/r3120-6.html
+  - Entreprendre.Service-Public.fr, fiche F31027, vérifiée le 12 août 2026 : https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr
+  - Service-public.fr, actualité A18914, mise à jour le 10 novembre 2026 : https://www.service-public.gouv.fr/particuliers/actualites/A18914?lang=fr
+  - Service-public.fr, fiche F13243, vérifiée le 12 novembre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F13243?lang=fr
+  - Circulaire Cnav n° 2026-01 du 5 janvier 2026 : https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2026_01_05012026.pdf
+  - L'Assurance retraite, « Cumuler emploi et retraite » : https://www.lassuranceretraite.fr/portail-info/home/actif/montant-retraite/cumuler-emploi-retraite.html
+  - L'Assurance retraite, « Travailleurs indépendants : le cumul emploi-retraite » : https://www.lassuranceretraite.fr/portail-info/hors-menu/actualites-nationales/retraite/2025/travailleurs-independants-le-cum.html
+  - La retraite en clair, « Cumuler sa retraite avec une activité d'indépendant » : https://www.la-retraite-en-clair.fr/vivre-retraite/ameliorer-revenus-cumul-emploi-retraite/cumuler-retraite-activite-independant
+  - Bpifrance Création, « Le retraité créateur » : https://bpifrance-creation.fr/pid1672/le-retraite-createur.html
+  - Code de la sécurité sociale, article D634-11-2 (Doctrine) : https://www.doctrine.fr/l/texts/codes/LEGITEXT000006073189/articles/LEGIARTI000006737985
+  - Code de la sécurité sociale, article D634-11-1 (Doctrine) : https://www.doctrine.fr/l/texts/codes/LEGITEXT000006073189/articles/LEGIARTI000006737983

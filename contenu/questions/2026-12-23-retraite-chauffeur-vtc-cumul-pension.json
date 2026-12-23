@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-23",
+ "slug": "retraite-chauffeur-vtc-cumul-pension",
+ "question": "Retraité : peut-on devenir chauffeur VTC et cumuler avec sa pension ?",
+ "reponse_courte": "Oui. La carte VTC n'a pas d'âge maximum et la pension se cumule avec l'activité. Retraite prise avant 2027 : cumul sans plafond si vous avez toutes vos retraites et l'âge du taux plein ; sinon, au-delà de 24 030 € de revenus d'indépendant en 2026, la pension est réduite du dépassement. Dès 2027, une première retraite suit des règles fondées sur l'âge.",
+ "domaine": "B",
+ "sections": [
+  {
+   "titre": "Aucun âge maximum pour la carte VTC",
+   "texte": [
+    "L'article R3120-6 du Code des transports donne trois conditions pour obtenir la carte professionnelle : un permis de conduire dont le délai probatoire est expiré, l'aptitude professionnelle (l'examen) et l'honorabilité (pas de condamnation qui l'interdit). Aucun âge maximum n'y figure.",
+    "La fiche F31027 d'Entreprendre.Service-Public.fr (« Devenir chauffeur de VTC », vérifiée le 12 août 2026) ne mentionne pas non plus de limite d'âge du conducteur. Elle rappelle l'avis médical favorable d'un médecin agréé, qui « n'est pas votre médecin traitant ». Le rythme de cette visite selon l'âge est détaillé dans [notre réponse sur la visite médicale VTC](2026-11-02-visite-medicale-vtc-tous-les-combien.html).",
+    "Depuis le 12 août 2026, l'examen est la seule voie d'accès : l'expérience professionnelle ne suffit plus (fiche F31027). Un ancien salarié retraité passe donc l'examen comme tout candidat."
+   ]
+  },
+  {
+   "titre": "Retraite prise avant le 1er janvier 2027 : cumul intégral ou plafonné",
+   "texte": [
+    "**Cumul intégral (sans plafond).** Deux conditions, selon l'Assurance retraite et la-retraite-en-clair.fr : avoir obtenu toutes ses retraites de base et complémentaires, françaises et étrangères ; avoir l'âge du taux plein, c'est-à-dire l'âge légal avec la durée d'assurance demandée, ou 67 ans quelle que soit cette durée (pour les personnes nées en 1955 ou après).",
+    "**Cumul plafonné.** Si l'une de ces conditions manque, vous pouvez quand même travailler, mais vos revenus professionnels d'indépendant sont comparés à la moitié du plafond annuel de la Sécurité sociale. La circulaire de la Caisse nationale d'assurance vieillesse (Cnav) n° 2026-01 du 5 janvier 2026 fixe cette limite à 24 030 € pour 2026. En zone de revitalisation rurale (ZRR) ou en quartier prioritaire de la politique de la ville, elle est de 48 060 € en 2026.",
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "24 030 €",
+        "texte": "par an en 2026 : au-delà de ces revenus d'indépendant, la pension est réduite (cumul plafonné)"
+       },
+       {
+        "valeur": "48 060 €",
+        "texte": "par an en zone de revitalisation rurale ou en quartier prioritaire, en 2026"
+       },
+       {
+        "valeur": "2 403 €",
+        "texte": "brut par an : montant maximal de la seconde pension en 2026"
+       }
+      ],
+      "source": "Circulaire Cnav n° 2026-01 du 5 janvier 2026 (24 030 € et 48 060 €) ; service-public.fr, fiche F13243, et Bpifrance Création (seconde pension, 2 403 €)"
+     }
+    },
+    "**En cas de dépassement**, la pension est réduite du montant du dépassement. Exemple : avec 30 000 € de revenus professionnels retenus en 2026, le dépassement est de 5 970 € (30 000 € moins 24 030 €), et la pension est réduite d'autant. Si l'activité a duré moins d'un an, les revenus sont rapportés à cette durée (article D634-11-2 du Code de la sécurité sociale).",
+    "**Retraite anticipée** (carrière longue, handicap) : jusqu'à l'âge légal, seul le cumul plafonné est possible (la-retraite-en-clair.fr, Bpifrance Création).",
+    "**Seconde pension.** Depuis le 1er septembre 2023, une activité exercée en cumul intégral depuis le 1er janvier 2023 permet d'acquérir une seconde pension. Elle ne peut pas dépasser 5 % du plafond annuel de la Sécurité sociale, soit 2 403 € brut par an en 2026."
+   ]
+  },
+  {
+   "titre": "Première retraite à partir du 1er janvier 2027 : seul l'âge compte",
+   "texte": [
+    "La loi de financement de la sécurité sociale pour 2026 (loi n° 2025-1403 du 30 décembre 2025, article 102) et deux décrets du 2 novembre 2026 changent le cumul. Service-public.fr (actualité mise à jour le 10 novembre 2026) indique que la réforme s'applique aux assurés qui obtiennent **pour la première fois** une pension à partir du 1er janvier 2027. Les personnes déjà retraitées avant cette date gardent les anciennes règles. Pour ces nouvelles pensions, le décret n° 2026-1017 abroge les articles D634-11-1 et D634-11-2 du Code de la sécurité sociale, qui organisaient le cumul plafonné propre aux indépendants.",
+    {
+     "tableau": {
+      "legende": "Cumul emploi-retraite pour une première pension à partir du 1er janvier 2027",
+      "colonnes": [
+       "Votre âge",
+       "Effet de vos revenus d'activité et de remplacement sur la pension"
+      ],
+      "lignes": [
+       [
+        "Avant l'âge légal",
+        "Revenus déduits en totalité de la pension, dès le premier euro ; la pension ne peut pas être réduite de plus d'un tiers"
+       ],
+       [
+        "De l'âge légal à 67 ans",
+        "Pas de réduction jusqu'à 7 000 € brut par année civile ; au-delà, pension réduite de 50 % du dépassement"
+       ],
+       [
+        "À partir de 67 ans",
+        "Cumul intégral, sans plafond ; les cotisations ouvrent de nouveaux droits à retraite"
+       ]
+      ]
+     }
+    },
+    "Les revenus pris en compte sont les revenus d'activité et les revenus de remplacement, comme les indemnités journalières (service-public.fr). Des dérogations sont prévues pour certaines professions (difficultés de recrutement, intérêt général) : le métier de chauffeur VTC n'y est pas cité dans les pages lues.",
+    "Exemple : un chauffeur VTC de 65 ans, retraité depuis 2027, a 10 000 € de revenus d'activité retenus sur l'année. Le dépassement est de 3 000 € (10 000 € moins 7 000 €) et sa pension est réduite de 1 500 € sur l'année (50 % de 3 000 €). Le seuil de 7 000 € est revalorisé chaque année au 1er janvier, comme le plafond de la Sécurité sociale.",
+    "Pour un micro-entrepreneur, le revenu que la caisse retient à partir du chiffre d'affaires n'est pas détaillé par les pages officielles lues : demandez-le à votre caisse avant de vous lancer."
+   ]
+  },
+  {
+   "titre": "La démarche à ne pas oublier : prévenir sa caisse dans le mois",
+   "texte": [
+    "Dans le mois qui suit votre reprise d'activité, vous devez prévenir l'organisme qui verse votre retraite (l'Assurance retraite) ; la-retraite-en-clair.fr précise que cette déclaration se fait par écrit.",
+    "Pour la protection sociale du chauffeur indépendant (maladie, accident, retraite), voir [notre guide sur la protection sociale du chauffeur VTC](../dossiers/protection-sociale-chauffeur-vtc-independant.html) ; pour le choix du statut, [micro-entreprise, EURL ou SASU](../dossiers/statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Les conditions de la carte VTC (article R3120-6 du Code des transports) ne comportent aucun âge maximum : un retraité peut passer l'examen et exercer, avec un avis médical favorable d'un médecin agréé.",
+  "Pour une retraite prise avant 2027, le cumul est sans plafond si toutes les retraites sont obtenues et l'âge du taux plein atteint ; sinon, au-delà de 24 030 € de revenus d'indépendant en 2026, la pension est réduite du dépassement.",
+  "Pour une première retraite à partir du 1er janvier 2027, seul l'âge compte : revenus déduits avant l'âge légal, 7 000 € par an sans réduction de l'âge légal à 67 ans, cumul intégral après."
+ ],
+ "wiki": [
+  "r3120-6",
+  "r3120-7",
+  "d3120-5"
+ ],
+ "fiches": [
+  [
+   "B5.1",
+   "Les cotisations du micro-entrepreneur"
+  ],
+  [
+   "B1.2",
+   "La micro-entreprise : un régime, pas une société"
+  ],
+  [
+   "B1.6",
+   "Déclarer son entreprise ; le rôle de la CMA"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, article R3120-6, version en vigueur depuis le 12 août 2026 (texte de Légifrance recopié dans le wiki du site, confirmé identique à Légifrance par la veille du wiki du 23 décembre 2026)",
+   "url": "https://revision-vtc.fr/wiki/r3120-6.html",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC », fiche F31027, vérifiée le 12 août 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Des nouvelles règles pour le cumul emploi-retraite à partir de 2027 », actualité A18914, mise à jour le 10 novembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18914?lang=fr",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, « Cumul emploi-retraite du salarié », fiche F13243, vérifiée le 12 novembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13243?lang=fr",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Caisse nationale d'assurance vieillesse, circulaire n° 2026-01 du 5 janvier 2026 (plafonds 2026)",
+   "url": "https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2026_01_05012026.pdf",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "L'Assurance retraite, « Cumuler emploi et retraite »",
+   "url": "https://www.lassuranceretraite.fr/portail-info/home/actif/montant-retraite/cumuler-emploi-retraite.html",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "L'Assurance retraite, « Travailleurs indépendants : le cumul emploi-retraite », mis à jour le 24 septembre 2025",
+   "url": "https://www.lassuranceretraite.fr/portail-info/hors-menu/actualites-nationales/retraite/2025/travailleurs-independants-le-cum.html",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "La retraite en clair, « Cumuler sa retraite avec une activité d'indépendant »",
+   "url": "https://www.la-retraite-en-clair.fr/vivre-retraite/ameliorer-revenus-cumul-emploi-retraite/cumuler-retraite-activite-independant",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Bpifrance Création, « Le retraité créateur » (avril 2026)",
+   "url": "https://bpifrance-creation.fr/pid1672/le-retraite-createur.html",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Code de la sécurité sociale, article D634-11-2, abrogé par le décret n° 2026-1017 du 2 novembre 2026 pour les pensions prenant effet à compter du 1er janvier 2027 (reproduction du texte de Légifrance par Doctrine)",
+   "url": "https://www.doctrine.fr/l/texts/codes/LEGITEXT000006073189/articles/LEGIARTI000006737985",
+   "date": "23 décembre 2026"
+  },
+  {
+   "nom": "Code de la sécurité sociale, article D634-11-1, abrogé par le même décret, même date d'application (reproduction du texte de Légifrance par Doctrine)",
+   "url": "https://www.doctrine.fr/l/texts/codes/LEGITEXT000006073189/articles/LEGIARTI000006737983",
+   "date": "23 décembre 2026"
+  }
+ ],
+ "verifie": "23 décembre 2026"
+}

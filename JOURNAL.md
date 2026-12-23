@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 23 décembre 2026, 9 h 06 · Question VTC du jour
+
+- Question : « Retraité : peut-on devenir chauffeur VTC et cumuler avec sa pension ? »
+- Page : https://revision-vtc.fr/questions/2026-12-23-retraite-chauffeur-vtc-cumul-pension.html
+- Réponse courte : oui. La carte VTC n'a pas d'âge maximum et la pension se cumule avec l'activité. Retraite prise avant 2027 : cumul sans plafond si toutes les retraites sont obtenues et l'âge du taux plein atteint ; sinon, au-delà de 24 030 € de revenus d'indépendant en 2026, la pension est réduite du dépassement. Dès 2027, une première retraite suit des règles fondées sur l'âge.
+- Nouveau (premier contenu du site sur le cumul emploi-retraite, fiches B5.1, B1.2, B1.6) : conditions de la carte sans âge maximum (R3120-6, F31027), cumul intégral ou plafonné pour un indépendant (24 030 €, 48 060 € en ZRR ou quartier prioritaire, circulaire Cnav 2026-01), exemple de dépassement, retraite anticipée, seconde pension (2 403 € en 2026), tableau des règles pour une première pension à partir du 1er janvier 2027 (loi n° 2025-1403, article 102 ; décrets du 2 novembre 2026), exemple chiffré, déclaration à la caisse dans le mois.
+- Infographie : chiffres clés (24 030 €, 48 060 €, 2 403 €). Script du réel : `reseaux/reels/2026-12-23-retraite-chauffeur-vtc-cumul-pension.txt`.
+- Relecture indépendante : 28 affirmations de la page vérifiées, calculs refaits ; corrigés à sa demande : source de l'infographie (2 403 € : F13243 et Bpifrance, pas la circulaire Cnav), phrase « pension suspendue à titre conservatoire » retirée (F13243 la prévoit pour le salarié), source propre ajoutée pour D634-11-1, revenus « d'activité et de remplacement » et dérogations dans la partie 2027, proratisation du plafond ; script : « avant 2027 » répété, « au-delà » au lieu de « limités à », « dès 67 ans », tranche avant l'âge légal ajoutée.
+- Sources lues ce jour : Entreprendre.Service-Public.fr F31027 (vérifiée le 12 août 2026) ; service-public.fr A18914 (mise à jour le 10 novembre 2026) et F13243 (vérifiée le 12 novembre 2026) ; circulaire Cnav n° 2026-01 du 5 janvier 2026 ; L'Assurance retraite (deux pages) ; la-retraite-en-clair.fr ; Bpifrance Création (avril 2026) ; Code de la sécurité sociale D634-11-1 et D634-11-2 (reproduction Doctrine) ; Code des transports R3120-6 (copie du wiki, confirmée identique à Légifrance par la veille de ce jour). Non lus : pages Légifrance de L161-22, L634-6, de la loi n° 2025-1403 et des décrets n° 2026-1016 et 2026-1017 (« client_error »), page du ministère de l'Économie sur le cumul.
+- Écartés faute de certitude : revenu retenu pour un micro-entrepreneur à partir de son chiffre d'affaires (non détaillé par les pages officielles lues ; un site privé parle du chiffre d'affaires sous les règles 2027 : à vérifier dans les décrets) ; plafond 2027 du cumul plafonné ; sanction exacte d'un indépendant qui ne déclare pas sa reprise. Sujets écartés pour doublon : interdiction de fumer (texte non tranché pour un VTC), carte VTC perdue ou volée (guide de la carte), capacité financière (question du registre), voies réservées (question du couloir de bus).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 23 décembre 2026, 8 h 06 · Veille du wiki (tâche du mercredi)
 
 - **PROBLÈME : 66 textes sur 78 confirmés identiques à Légifrance ; 12 non lus** (Légifrance répondait « client_error » à presque toutes les pages ce matin ; seules les copies déjà gardées par l'outil de lecture passaient). Non lus : L3142-1, L3142-2, L3142-3, L3142-4, L3143-3, L3143-5, R3122-5-1 et les 5 arrêtés. Date « vérifié » laissée au 25 octobre 2026.
