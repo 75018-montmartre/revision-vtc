@@ -1,0 +1,443 @@
+{
+ "numero": 28,
+ "slug": "controle-chauffeur-vtc-documents-amendes-sanctions",
+ "domaine": "A",
+ "date": "2026-12-23",
+ "titre": "Contrôle d'un chauffeur VTC : documents à présenter, amendes et sanctions (tableau complet)",
+ "titre_page": "Contrôle VTC : documents à présenter, amendes et sanctions",
+ "description": "Contrôle VTC : carte pro, réservation, assurance, vignette. Amendes de 38 € à 1 500 €, délits punis de 3 ans et 45 000 €, retrait de carte.",
+ "mots_cles": [
+  "contrôle VTC",
+  "contrôle routier chauffeur VTC",
+  "documents obligatoires VTC",
+  "amende VTC",
+  "sanctions VTC",
+  "papiers VTC contrôle",
+  "retrait carte VTC",
+  "contravention VTC classe"
+ ],
+ "chapeau": "Un contrôle dure quelques minutes, mais un document manquant peut coûter une amende, un procès ou la carte professionnelle. Voici, texte par texte, ce que les agents peuvent vous demander, ce que risque chaque oubli et la liste à vérifier avant de prendre le volant.",
+ "en_bref": [
+  "Lors d'un contrôle, un chauffeur VTC doit pouvoir montrer **sa carte professionnelle** (posée sur le pare-brise, photo visible de l'extérieur), **le justificatif de la réservation** de la course (papier ou écran), **le justificatif d'assurance** pour le transport de personnes contre paiement, ainsi que son **permis** et le **certificat d'immatriculation**. La voiture porte la **vignette VTC**.",
+  "La plupart des manquements sont des contraventions de la **1re à la 5e classe**, punies d'une amende de **38 € à 1 500 €** au plus. Prendre un client sans réservation, conduire sans carte professionnelle ou travailler sans être inscrit au registre des VTC sont des **délits** : jusqu'à **3 ans de prison et 45 000 € d'amende** depuis le 27 juin 2026. Le préfet peut en plus donner un avertissement ou retirer la carte."
+ ],
+ "sections": [
+  {
+   "id": "exemple",
+   "titre": "Un exemple : contrôle à la dépose, devant une gare",
+   "blocs": [
+    "Nadia (exemple inventé) dépose un client devant une gare, un mardi soir. Deux agents s'approchent et lui demandent ses papiers. Elle est chauffeuse VTC à son compte, inscrite au registre, et travaille avec une application.",
+    "Voici ce qu'on lui demande, et ce qu'elle montre :",
+    {
+     "liste": [
+      "**sa carte professionnelle** : elle est posée contre le pare-brise, photo tournée vers l'extérieur ; l'agent la prend en main pour vérifier qu'elle est en cours de validité ;",
+      "**la preuve de la réservation** : elle ouvre l'application et montre la course qu'elle vient de terminer ;",
+      "**le justificatif d'assurance** pour le transport de personnes contre paiement : il est dans la boîte à gants ;",
+      "**son permis** et **le certificat d'immatriculation** de la voiture.",
+      "La vignette VTC est en place sur la voiture."
+     ]
+    },
+    "Tout est en ordre : le contrôle s'arrête là. Mais si un seul de ces éléments avait manqué, la sanction aurait été très différente d'un document à l'autre : de l'amende de 1re classe au délit. Les sections suivantes reprennent chaque point."
+   ]
+  },
+  {
+   "id": "documents",
+   "titre": "Les documents à présenter : la liste complète",
+   "blocs": [
+    "Chaque document vient d'un texte précis. Le tableau donne, pour chacun, l'article qui l'impose et ce que prévoit le texte si vous ne l'avez pas.",
+    {
+     "tableau": {
+      "legende": "Documents qu'un chauffeur VTC doit pouvoir présenter lors d'un contrôle, et sanction prévue (Code des transports, sauf mention contraire)",
+      "colonnes": [
+       "Document",
+       "Ce que dit le texte",
+       "Si vous ne l'avez pas"
+      ],
+      "lignes": [
+       [
+        "Carte professionnelle, posée sur le pare-brise",
+        "Photo « facilement visible de l'extérieur » (R3120-6)",
+        "Contravention de 1re classe (R3124-12, I)"
+       ],
+       [
+        "Carte professionnelle, présentée aux agents",
+        "Présentée « immédiatement », en cours de validité (R3124-12, II)",
+        "Contravention de 2e classe ; de 4e classe si, invité à la justifier dans un délai de cinq jours, vous ne la présentez pas (R3124-12, III)"
+       ],
+       [
+        "Justificatif de réservation",
+        "Papier ou électronique, présenté « à toute demande des agents » (R3120-2)",
+        "Sans réservation préalable, prendre le client est un délit (L3124-12)"
+       ],
+       [
+        "Justificatif d'assurance pour le transport de personnes à titre onéreux",
+        "À présenter « à tout moment » (R3120-4)",
+        "Contravention de 5e classe (R3124-11)"
+       ],
+       [
+        "Permis de conduire et certificat d'immatriculation",
+        "À présenter aux agents (Code de la route, R233-1)",
+        "Contravention de 1re classe s'ils ne sont pas présentés immédiatement (R233-1)"
+       ]
+      ]
+     }
+    },
+    "**La carte professionnelle compte deux fois.** Il faut la poser sur le pare-brise ou, à défaut, sur le véhicule, photo visible de l'extérieur ([article R3120-6](../wiki/r3120-6.html)). Il faut aussi la tendre aux agents sur-le-champ ([article R3124-12](../wiki/r3124-12.html)). Les quatre cas, de la carte oubliée à la carte expirée, sont détaillés dans [Carte VTC oubliée lors d'un contrôle](../questions/2026-11-23-carte-vtc-oubliee-controle-amende.html).",
+    "**Le justificatif de réservation** peut être un écran de téléphone : le texte accepte un document « sur un support papier ou électronique » ([article R3120-2](../wiki/r3120-2.html)). Ses mentions obligatoires sont fixées par arrêté : voyez [les mentions du justificatif](../questions/2026-11-11-justificatif-reservation-vtc-mentions.html). Il sert à prouver que la course a été réservée avant la prise en charge. C'est cette réservation qui sépare le VTC du taxi.",
+    "**L'assurance** : il s'agit du justificatif d'assurance « pour le transport public de personnes à titre onéreux » ([article R3120-4](../wiki/r3120-4.html)), c'est-à-dire une assurance qui couvre bien l'usage professionnel de la voiture. Les assurances obligatoires sont expliquées dans [notre guide de l'assurance VTC](../dossiers/assurance-vtc-obligations-chauffeur.html).",
+    {
+     "note": "Vous conduisez une voiture louée ou celle d'une société ? Les obligations du conducteur restent les mêmes : carte, réservation et justificatif d'assurance doivent être à bord. Demandez au loueur ou à l'exploitant les documents de la voiture avant votre premier service."
+    }
+   ]
+  },
+  {
+   "id": "voiture-registre",
+   "titre": "La voiture et le registre : ce que les agents vérifient aussi",
+   "blocs": [
+    "Le contrôle ne porte pas que sur vos papiers. Il peut aussi viser la voiture et l'entreprise qui l'exploite. Plusieurs de ces règles s'adressent à l'**exploitant** : si vous êtes à votre compte, c'est vous.",
+    {
+     "tableau": {
+      "legende": "Règles sur la voiture, le registre et la façon de travailler, et sanction prévue (Code des transports)",
+      "colonnes": [
+       "Règle",
+       "Texte",
+       "Sanction prévue"
+      ],
+      "lignes": [
+       [
+        "Vignette VTC sur la voiture",
+        "R3122-8",
+        "Contravention de 4e classe, sans vignette ou avec une vignette mal utilisée (R3124-6)"
+       ],
+       [
+        "Voiture de 4 à 9 places, conducteur compris, conforme aux critères fixés par arrêté",
+        "R3122-6",
+        "Contravention de 3e classe (R3124-5)"
+       ],
+       [
+        "Aucun équipement propre aux taxis à bord",
+        "R3122-7",
+        "Contravention de 3e classe (R3124-5)"
+       ],
+       [
+        "Changements signalés au registre des VTC",
+        "R3122-1",
+        "Contravention de 4e classe (R3124-7)"
+       ],
+       [
+        "Inscription au registre des VTC",
+        "L3122-3",
+        "Délit (L3124-7)"
+       ],
+       [
+        "Pas de circulation ou d'arrêt « en quête de clients »",
+        "L3120-2, II, 2°",
+        "Contravention de 5e classe (R3124-11)"
+       ],
+       [
+        "Attente limitée devant les gares et aéroports",
+        "L3120-2, II, 3°",
+        "Contravention de 5e classe (R3124-11)"
+       ]
+      ]
+     }
+    },
+    "**La vignette** est délivrée par l'Imprimerie nationale ([article R3122-8](../wiki/r3122-8.html)). Où la coller et quand elle cesse de valoir : voyez [Vignette VTC : où la coller](../questions/2026-11-03-vignette-vtc-ou-la-coller.html).",
+    "**Le registre** : un changement des informations de votre inscription se signale par voie électronique, dans les 15 jours francs ([article R3122-1](../wiki/r3122-1.html)). Le délai est expliqué dans [Changer de voiture VTC](../questions/2026-11-21-changer-voiture-vtc-declaration-registre.html). Ne pas le faire est une contravention de 4e classe ([article R3124-7](../wiki/r3124-7.html)) ; ne pas être inscrit du tout est un délit ([article L3124-7](../wiki/l3124-7.html)).",
+    "**L'attente** : devant une gare ou un aéroport, la durée de stationnement avant la prise en charge est limitée par décret ; les règles sont dans [Combien de temps un VTC peut-il attendre](../questions/2026-10-25-vtc-attente-gare-aeroport.html). Le contrôle technique de la voiture a lui aussi son rythme : voyez [Contrôle technique VTC](../questions/2026-11-07-controle-technique-vtc-tous-les-combien.html)."
+   ]
+  },
+  {
+   "id": "amendes",
+   "titre": "Combien coûte chaque classe d'amende",
+   "blocs": [
+    "Les textes du Code des transports ne donnent pas de montant en euros. Ils disent « l'amende prévue pour les contraventions de la quatrième classe », par exemple. Le montant se lit dans l'article 131-13 du Code pénal, qui fixe un **plafond** par classe : le montant prononcé peut être inférieur.",
+    {
+     "tableau": {
+      "legende": "Montant maximum de l'amende par classe de contravention (Code pénal, article 131-13) et exemples tirés du Code des transports",
+      "colonnes": [
+       "Classe",
+       "Amende maximum",
+       "Exemple pour un chauffeur VTC"
+      ],
+      "nombres": [
+       1
+      ],
+      "lignes": [
+       [
+        "1re classe",
+        "38 €",
+        "Carte professionnelle non posée sur le pare-brise"
+       ],
+       [
+        "2e classe",
+        "150 €",
+        "Carte professionnelle non présentée immédiatement"
+       ],
+       [
+        "3e classe",
+        "450 €",
+        "Équipement de taxi à bord d'un VTC"
+       ],
+       [
+        "4e classe",
+        "750 €",
+        "Voiture sans vignette VTC ; changement non signalé au registre"
+       ],
+       [
+        "5e classe",
+        "1 500 €",
+        "Justificatif d'assurance absent ; circuler en quête de clients ; conduire sans carte en cours de validité"
+       ]
+      ]
+     }
+    },
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Amende maximum par classe de contravention",
+      "lecture": "Le plafond grimpe vite d'une classe à l'autre : une contravention de 5e classe peut coûter jusqu'à 1 500 €, près de quarante fois le plafond de la 1re classe.",
+      "series": [
+       "Amende maximum"
+      ],
+      "groupes": [
+       {
+        "libelle": "1re classe",
+        "valeurs": [
+         38
+        ],
+        "affiche": [
+         "38 €"
+        ]
+       },
+       {
+        "libelle": "2e classe",
+        "valeurs": [
+         150
+        ],
+        "affiche": [
+         "150 €"
+        ]
+       },
+       {
+        "libelle": "3e classe",
+        "valeurs": [
+         450
+        ],
+        "affiche": [
+         "450 €"
+        ]
+       },
+       {
+        "libelle": "4e classe",
+        "valeurs": [
+         750
+        ],
+        "affiche": [
+         "750 €"
+        ]
+       },
+       {
+        "libelle": "5e classe",
+        "valeurs": [
+         1500
+        ],
+        "affiche": [
+         "1 500 €"
+        ]
+       }
+      ],
+      "source": "Code pénal, article 131-13 ; service-public.fr, fiche F32803"
+     }
+    },
+    "**Exemple chiffré.** Vous avez laissé votre carte chez vous. Ne pas la présenter sur-le-champ est une contravention de 2e classe : **150 € au plus**. Si l'agent vous invite à la présenter dans un délai de cinq jours et que vous ne le faites pas, c'est une contravention de 4e classe : **750 € au plus**, cinq fois plus. Apporter la carte à temps évite donc la sanction la plus lourde des deux ([article R3124-12](../wiki/r3124-12.html))."
+   ]
+  },
+  {
+   "id": "delits",
+   "titre": "Les délits : jusqu'à 3 ans de prison et 45 000 € d'amende",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "3 ans",
+        "texte": "de prison au plus pour ces trois délits"
+       },
+       {
+        "valeur": "45 000 €",
+        "texte": "d'amende au plus, depuis le 27 juin 2026"
+       },
+       {
+        "valeur": "5 ans",
+        "texte": "de suspension du permis au plus, en peine complémentaire"
+       },
+       {
+        "valeur": "1 an",
+        "texte": "d'immobilisation du véhicule au plus"
+       }
+      ],
+      "source": "Code des transports, articles L3124-7 et L3124-12 (loi n° 2026-534 du 25 juin 2026, article 28)"
+     }
+    },
+    "Trois comportements ne sont pas de simples contraventions, mais des **délits**, jugés par le tribunal correctionnel. Ils sont punis de **3 ans d'emprisonnement et de 45 000 € d'amende** au plus :",
+    {
+     "liste": [
+      "**travailler comme exploitant de VTC sans être inscrit au registre** ([article L3124-7](../wiki/l3124-7.html)) ;",
+      "**prendre en charge un client sur la voie publique sans réservation préalable**, ou démarcher un client, ou proposer à la vente une telle prise en charge ([article L3124-12](../wiki/l3124-12.html)) ;",
+      "**réaliser ou faire réaliser des courses par un conducteur qui n'a pas la carte professionnelle** correspondant à l'activité (même article)."
+     ]
+    },
+    "**Une hausse récente.** La loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales (article 28) a porté les peines d'un an d'emprisonnement et de 15 000 € d'amende à trois ans et 45 000 €. Elle a aussi élargi le délit de l'article L3124-12 : avant elle, il ne visait que la location « à la place » et la prise en charge sans réservation ; il couvre désormais le démarchage, la mise en vente d'une telle prise en charge et les courses sans carte professionnelle. Les nouvelles versions de L3124-7 et L3124-12, et le nouvel article L3124-13, sont en vigueur depuis le 27 juin 2026.",
+    "**Les peines complémentaires.** Le juge peut aussi prononcer contre une personne physique :",
+    {
+     "liste": [
+      "la **suspension du permis de conduire**, pour 5 ans au plus ;",
+      "l'**immobilisation du véhicule** qui a servi à l'infraction, pour 1 an au plus ;",
+      "la **confiscation** de ce véhicule ;",
+      "l'**interdiction de paraître** dans certains lieux ou catégories de lieux (article 131-6 du Code pénal, 12°, auquel renvoient les deux articles)."
+     ]
+    },
+    "**Le cas de la carte.** Exercer comme conducteur sans carte professionnelle en cours de validité est une contravention de 5e classe ([article R3124-12](../wiki/r3124-12.html), IV). Le délit de l'article L3124-12 vise, lui, le fait de réaliser ou de faire réaliser des courses lorsque le conducteur « ne dispose pas » de la carte correspondant à l'activité. Le texte ne dit pas comment il s'applique à une carte simplement expirée : la contravention est le seul cas certain.",
+    "**Un contrôle peut être discret.** Quand la preuve d'un de ces délits en dépend, les agents peuvent ne dire qu'ils sont agents qu'au moment où ils vous informent de l'infraction ([article L3124-13](../wiki/l3124-13.html)). Un faux client peut donc être un agent : voyez [Contrôle VTC en civil](../questions/2026-12-10-controle-vtc-agent-civil-incognito.html) et [Maraude VTC : quelle sanction](../questions/2026-11-19-maraude-vtc-sanction.html)."
+   ]
+  },
+  {
+   "id": "prefet",
+   "titre": "En plus du juge : l'avertissement ou le retrait de la carte",
+   "blocs": [
+    "Une amende n'est pas la seule suite possible. En cas de violation de la réglementation de la profession, l'autorité administrative peut **donner un avertissement** au conducteur, ou **lui retirer sa carte professionnelle**, pour un temps ou définitivement ([article L3124-11](../wiki/l3124-11.html)).",
+    {
+     "liste": [
+      "**Qui décide ?** Le préfet du département où l'infraction a été commise ; à Paris, le préfet de police ([article R3124-4](../wiki/r3124-4.html)). Ce n'est donc pas forcément la préfecture qui vous a délivré la carte.",
+      "**Avec quel avis ?** Les sections disciplinaires de la commission des transports publics particuliers sont consultées pour avis, dans des conditions fixées par l'autorité qui délivre les cartes ([article D3120-38](../wiki/d3120-38.html)).",
+      "**Un autre fondement.** Cette sanction relève du préfet, pas du juge. Le texte ne la soumet pas à une condamnation : il vise toute « violation de la réglementation applicable à la profession »."
+     ]
+    },
+    {
+     "idee_recue": {
+      "idee": "J'ai payé l'amende, l'affaire est close",
+      "realite": "Pas forcément. L'amende relève de la procédure pénale ; l'avertissement et le retrait de la carte relèvent du préfet, sur un autre texte ([article L3124-11](../wiki/l3124-11.html)). Ce qui se passe après un retrait définitif : voyez [Retrait définitif de la carte VTC](../questions/2026-11-24-retrait-carte-vtc-repasser-examen.html)."
+     }
+    },
+    "Si votre voiture est emmenée en fourrière après un contrôle, les frais et les démarches sont dans [Voiture VTC en fourrière](../dossiers/fourriere-voiture-vtc-prix-delais-recuperer.html)."
+   ]
+  },
+  {
+   "id": "check-list",
+   "titre": "La liste à vérifier avant de prendre le volant",
+   "blocs": [
+    "Une minute avant le premier client suffit. Voici la liste :",
+    {
+     "liste": [
+      "**Carte professionnelle** : sur le pare-brise, photo vers l'extérieur, date de validité non dépassée.",
+      "**Permis de conduire** et **certificat d'immatriculation** de la voiture conduite.",
+      "**Justificatif d'assurance** pour le transport de personnes à titre onéreux.",
+      "**Vignettes VTC** en place et correspondant à la voiture.",
+      "**Téléphone chargé**, pour montrer chaque réservation ; pour un client direct, un bon de réservation écrit ou électronique.",
+      "**Registre des VTC** : inscription à jour, voiture et adresse déclarées.",
+      "**Rien qui ressemble à un taxi** : pas de lumineux ni d'équipement de taxi."
+     ]
+    },
+    {
+     "pour_contre": {
+      "titre": "Ce qui se règle par une amende, ce qui mène au tribunal correctionnel",
+      "pour": [
+       "Carte non posée sur le pare-brise ou non présentée sur-le-champ : 1re ou 2e classe",
+       "Vignette absente ou changement non signalé au registre : 4e classe",
+       "Justificatif d'assurance absent ou circulation en quête de clients : 5e classe"
+      ],
+      "contre": [
+       "Client pris sans réservation préalable : délit",
+       "Courses sans carte professionnelle : délit",
+       "Activité d'exploitant sans inscription au registre : délit"
+      ],
+      "libelles": [
+       "Contraventions",
+       "Délits"
+      ]
+     }
+    },
+    "Pour aller plus loin, voyez [les 10 erreurs du débutant](../dossiers/erreurs-chauffeur-vtc-debutant.html) et [le lexique du VTC](../dossiers/lexique-vtc-mots-du-metier.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Lors d'un contrôle, un chauffeur VTC doit montrer sa carte professionnelle (posée sur le pare-brise), le justificatif de réservation, le justificatif d'assurance pour le transport de personnes contre paiement, son permis et le certificat d'immatriculation.",
+  "La plupart des manquements aux règles du VTC sont des contraventions de la 1re à la 5e classe, punies de 38 € à 1 500 € d'amende au plus (article 131-13 du Code pénal).",
+  "Prendre un client sans réservation, faire rouler un conducteur sans carte ou exercer sans inscription au registre sont des délits punis de 3 ans de prison et 45 000 € d'amende depuis le 27 juin 2026 ; le préfet peut aussi retirer la carte."
+ ],
+ "wiki": [
+  "r3124-12",
+  "r3120-6",
+  "r3120-2",
+  "r3120-4",
+  "r3124-11",
+  "r3124-6",
+  "l3124-12",
+  "l3124-7",
+  "l3124-11",
+  "r3124-4"
+ ],
+ "fiches": [
+  [
+   "A5.2",
+   "Le contrôle, en course et à vide"
+  ],
+  [
+   "A2.8",
+   "Carte expirée, oubliée ou prêtée"
+  ],
+  [
+   "A5.4",
+   "Avertissement, retrait : les sanctions administratives"
+  ],
+  [
+   "A5.6",
+   "Exercer sans carte ou sans inscription"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, articles L3120-2, L3122-3, R3120-2, R3120-4, R3120-6, R3122-1, R3122-6, R3122-7, R3122-8, R3124-4 à R3124-7, R3124-11 à R3124-13, L3124-7, L3124-11 à L3124-13 et D3120-38 : textes recopiés de Légifrance dans le wiki du site, comparés à Légifrance par la veille du 23 décembre 2026",
+   "url": "https://revision-vtc.fr/wiki/r3124-12.html",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Ministère chargé des transports (DGITM), « Recueil des textes applicables au transport public particulier de personnes », mis à jour le 7 janvier 2020 (chapitre IV, sanctions ; R3120-2, R3120-4)",
+   "url": "https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, article 28 (Journal officiel du 26 juin 2026, copie diffusée par l'AFG) : nouvelles peines de L3124-7 et L3124-12, L3124-13",
+   "url": "https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Code pénal, article 131-13 (Légifrance, version du 13 juin 2003 ; montants inchangés selon les fiches de service-public.fr) : montant de l'amende par classe de contravention",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006417258/2003-06-13",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, fiche F32803 « Amendes » (montant maximum par classe de contravention ; copie diffusée par la DILA, mise à jour du 26 janvier 2017)",
+   "url": "https://sites.service-information-publique.fr/malaunay/guide-particuliers/F32803.html",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Service-public.fr, fiche F18509 « Amende forfaitaire en cas de contravention au code de la route » (vérifiée le 20 novembre 2026) : plafond de 1 500 €, 3 000 € en récidive",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18509?lang=fr",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "OPPBTP, article R233-1 du Code de la route (texte reproduit, mise à jour du 2 janvier 2026) : documents à présenter, contravention de 1re classe",
+   "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r233-1-du-code-de-la-route-risque-routier-documents-obligatoires.pdf",
+   "date": "consulté le 23 décembre 2026"
+  },
+  {
+   "nom": "Portail Carte Grise, « Contrôle routier : les articles du Code de la route » (mis à jour le 1er août 2026) : permis et certificat d'immatriculation à présenter",
+   "url": "https://www.portail-cartegrise.fr/h/controle-routier-articles-code-de-la-route",
+   "date": "consulté le 23 décembre 2026"
+  }
+ ],
+ "verifie": "23 décembre 2026"
+}

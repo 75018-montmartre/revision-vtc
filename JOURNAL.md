@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 23 décembre 2026, 10 h 40 · Article n° 28 (tâche tous les deux jours)
+
+- Titre : « Contrôle d'un chauffeur VTC : documents à présenter, amendes et sanctions (tableau complet) »
+- Page : https://revision-vtc.fr/dossiers/controle-chauffeur-vtc-documents-amendes-sanctions.html
+- En bref : lors d'un contrôle, le chauffeur VTC montre sa carte professionnelle (posée sur le pare-brise), le justificatif de réservation, le justificatif d'assurance pour le transport de personnes à titre onéreux, son permis et le certificat d'immatriculation ; la voiture porte la vignette. La plupart des manquements sont des contraventions de la 1re à la 5e classe (38 € à 1 500 € au plus) ; prise en charge sans réservation, courses sans carte et exercice sans inscription au registre sont des délits punis de 3 ans et 45 000 € depuis le 27 juin 2026 ; le préfet du lieu de l'infraction peut aussi avertir ou retirer la carte.
+- Nouveau (synthèse inédite sur le site) : tableau des documents avec texte et sanction, tableau voiture et registre, tableau et graphique des plafonds par classe, les trois délits et leurs peines complémentaires, élargissement du délit de L3124-12 par la loi n° 2026-534, sanctions administratives, liste à vérifier avant de rouler.
+- Infographies : 2 (graphique en barres des plafonds par classe, chiffres clés des délits).
+- Relecture indépendante : 36 points confirmés, 3 non trouvés et 1 contredit, tous corrigés ou retirés (ancienne peine présentée pour les trois délits, emplacement des vignettes, cumul des sanctions, retour au métier) ; précisés à sa demande : récidive à 3 000 € retirée (aucune contravention VTC citée ne la prévoit), « sont consultées pour avis » (D3120-38), carte expirée rattachée à la seule contravention, délai de cinq jours prévu par le texte, sources complétées.
+- Sources lues ce jour : wiki du site (textes de Légifrance, comparés par la veille du 23 décembre 2026) ; recueil DGITM du T3P (7 janvier 2020) ; loi n° 2026-534, article 28 (copie AFG) ; Code pénal 131-13 (Légifrance, version 2003) ; service-public.fr F32803 et F18509 ; OPPBTP et Portail Carte Grise (R233-1 du Code de la route). Non lus : pages Légifrance des articles (« client_error »), copies préfectorales (Isère, Pyrénées-Atlantiques, Vienne : maintenance ou erreur), communiqués du ministère des transports.
+- Écartés faute de certitude : montants de l'amende forfaitaire délictuelle (500 €, 400 €, 1 000 €) faute de seconde source officielle lue ce jour ; amende forfaitaire des contraventions du Code des transports ; 4e classe pour permis ou carte grise non présentés sous cinq jours (source privée seulement).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 23 décembre 2026, 9 h 06 · Question VTC du jour
 
 - Question : « Retraité : peut-on devenir chauffeur VTC et cumuler avec sa pension ? »
