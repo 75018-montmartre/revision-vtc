@@ -1,0 +1,41 @@
+RÉEL · Salarié : peut-on être chauffeur VTC en parallèle de son emploi ?
+Page : https://revision-vtc.fr/questions/2026-12-24-salarie-chauffeur-vtc-en-parallele.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Salarié et VTC le week-end : c'est permis ?
+  Voix : Tu es salarié et tu veux faire du VTC à côté ? Voici la règle.
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : Carte VTC : pas besoin de démissionner
+    Voix : Les conditions de la carte VTC, permis, examen, casier, visite médicale, ne portent pas sur ton emploi. Pas besoin de démissionner.
+  Plan 2
+    Écran : Clause d'exclusivité : bloquée un an
+    Voix : Ton contrat a une clause d'exclusivité ? Quand tu crées ou reprends une entreprise, ton employeur ne peut pas te l'opposer pendant un an. Sauf si tu es VRP.
+  Plan 3
+    Écran : Temps partiel : pas de clause
+    Voix : Selon service-public.fr, un contrat à temps partiel ne peut pas contenir de clause d'exclusivité.
+  Plan 4
+    Écran : Jamais pendant tes heures de travail
+    Voix : Tu restes tenu à la loyauté : pas de concurrence avec ton employeur, et le VTC se fait en dehors de ton temps de travail salarié.
+  Plan 5
+    Écran : Sinon : licenciement pour faute grave ou lourde
+    Voix : Si tu ne respectes pas ces règles, tu risques un licenciement pour faute grave ou lourde.
+
+CHUTE
+  Écran : Salarié ? Le VTC reste possible
+  Voix : C'est possible. Ta clause d'exclusivité n'est bloquée qu'un an, et pas de concurrence avec ton employeur. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Un salarié peut devenir chauffeur VTC sans démissionner : les conditions de la carte ne portent pas sur l'emploi. L'employeur ne peut opposer aucune clause d'exclusivité pendant un an au salarié qui crée ou reprend une entreprise, sauf pour les VRP (article L1222-5 du Code du travail), mais la loyauté reste due : pas de concurrence, pas de courses pendant les heures de travail.
+  https://revision-vtc.fr/questions/2026-12-24-salarie-chauffeur-vtc-en-parallele.html
+  #examenvtc #chauffeurvtc #vtc #salarie #microentreprise #creationentreprise #droitdutravail
+
+SOURCES
+  - Code du travail, article L1222-5 : https://code.travail.gouv.fr/code-du-travail/l1222-5
+  - Entreprendre.Service-Public.fr, fiche F23264, vérifiée le 10 avril 2026 : https://www.service-public.gouv.fr/entreprendre/vosdroits/F23264
+  - Justice.fr, mise à jour le 10 avril 2026 : https://www.justice.fr/fiche/cumuler-statuts-salarie-micro-entrepreneur
+  - Bpifrance Création, « Le salarié créateur » : https://bpifrance-creation.fr/encyclopedie/porteur-projet-preparation-droits-obligations/situation-droits-obligations/salarie
+  - Entreprendre.Service-Public.fr, fiche F31027, vérifiée le 12 août 2026 : https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr
+  - Code des transports, article R3120-6 (wiki du site) : https://revision-vtc.fr/wiki/r3120-6.html
+  - Code des transports, article D3120-5 (wiki du site) : https://revision-vtc.fr/wiki/d3120-5.html

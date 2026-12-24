@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-24",
+ "slug": "salarie-chauffeur-vtc-en-parallele",
+ "question": "Salarié : peut-on être chauffeur VTC en parallèle de son emploi ?",
+ "reponse_courte": "Oui. Les conditions de la carte VTC ne portent pas sur la situation d'emploi, et l'employeur ne peut opposer aucune clause d'exclusivité pendant un an au salarié qui crée ou reprend une entreprise (article L1222-5 du Code du travail). L'activité VTC se fait en dehors du temps de travail salarié et sans concurrence avec l'employeur.",
+ "sections": [
+  {
+   "titre": "La carte VTC ne demande pas de quitter son emploi",
+   "texte": [
+    "L'article [R3120-6 du Code des transports](../wiki/r3120-6.html), en vigueur depuis le 12 août 2026, délivre la carte professionnelle à toute personne qui remplit trois conditions : un permis de conduire dont le délai probatoire est expiré, une condition d'aptitude professionnelle (l'examen) et une condition d'honorabilité. S'y ajoute la visite médicale ([article D3120-5](../wiki/d3120-5.html)), que seul un médecin agréé peut faire selon service-public.fr.",
+    "Aucune de ces conditions ne porte sur la situation d'emploi du candidat. La fiche « Devenir chauffeur de VTC » d'Entreprendre.Service-Public.fr (vérifiée le 12 août 2026) les reprend : permis B depuis 3 ans au moins (2 ans après une conduite accompagnée), casier judiciaire exempt de certaines condamnations, avis médical positif, réussite à l'examen théorique et pratique. Elle ne pose aucune condition liée à un autre emploi.",
+    "Un salarié peut donc passer l'examen, obtenir sa carte et créer son entreprise de VTC (une micro-entreprise par exemple) sans démissionner. Les limites viennent du droit du travail (contrat, convention ou accord collectif), pas du Code des transports. Cette page vise le salarié du secteur privé qui crée ou reprend sa propre entreprise de VTC ; le cumul avec un second emploi salarié ou avec un emploi d'agent public obéit à d'autres règles, non traitées ici."
+   ]
+  },
+  {
+   "titre": "La clause d'exclusivité : bloquée pendant un an",
+   "texte": [
+    "Une clause d'exclusivité interdit au salarié d'exercer une autre activité professionnelle, salariée ou indépendante (définition de Bpifrance Création). Selon service-public.fr, elle peut figurer dans le contrat d'un salarié embauché à temps plein, mais pas dans celui d'un salarié à temps partiel.",
+    "L'article L1222-5 du Code du travail neutralise cette clause pour le salarié qui se lance : l'employeur « ne peut opposer aucune clause d'exclusivité pendant une durée d'un an au salarié qui crée ou reprend une entreprise », « même en présence de stipulation contractuelle ou conventionnelle contraire ». Le même article prévoit une exception, les voyageurs, représentants ou placiers (VRP), et un prolongement : lorsqu'un congé pour la création ou la reprise d'entreprise est prolongé, la règle s'applique jusqu'au terme de la prolongation.",
+    {"tableau": {"legende": "Salarié qui crée son entreprise de VTC : la clause d'exclusivité joue-t-elle ? (Code du travail, article L1222-5 ; service-public.fr, fiche F23264 ; Bpifrance Création)", "colonnes": ["Votre situation", "Ce que prévoient les textes"], "lignes": [
+     ["Temps plein, sans clause d'exclusivité", "Pas de clause à opposer. Restent la loyauté, l'absence de concurrence et les éventuelles règles de la convention collective."],
+     ["Temps plein, avec clause d'exclusivité", "La clause ne peut pas vous être opposée pendant un an quand vous créez ou reprenez une entreprise."],
+     ["Temps partiel", "Une clause d'exclusivité n'est pas possible dans le contrat (service-public.fr)."],
+     ["Congé pour création ou reprise d'entreprise, prolongé", "La protection d'un an court jusqu'au terme de la prolongation."],
+     ["VRP (voyageur, représentant, placier)", "Exception : la protection d'un an ne s'applique pas à leur clause d'exclusivité."]
+    ]}},
+    "**Erreur fréquente** : croire que la protection est définitive. Elle dure un an, sauf prolongation d'un congé pour création ou reprise d'entreprise. Bpifrance Création prévient que le salarié qui continue au-delà s'expose à une sanction pouvant aller jusqu'au licenciement pour faute grave. Service-public.fr ajoute que certains cumuls d'emplois peuvent être soumis à une autorisation préalable de l'employeur, voire interdits, par une convention ou un accord collectif de travail : relisez aussi le texte applicable à votre entreprise."
+   ]
+  },
+  {
+   "titre": "Ce qui reste interdit : concurrence et VTC pendant les heures de travail",
+   "texte": [
+    "Le dernier alinéa de l'article L1222-5 est clair : « Le salarié reste soumis à l'obligation de loyauté à l'égard de son employeur. » Service-public.fr en tire deux règles pratiques.",
+    "**Pas de concurrence.** Le salarié ne peut pas créer une entreprise dont l'activité génère une concurrence avec son employeur. Le cas à examiner en premier est celui du salarié dont l'employeur fait lui-même du transport de personnes.",
+    "**Pas pendant les heures de travail.** L'activité de micro-entrepreneur doit être exercée en dehors du temps de travail salarié. Concrètement : des courses le soir, le week-end ou pendant vos congés, pas pendant vos horaires de travail.",
+    "La sanction est lourde : selon service-public.fr, le salarié qui ne respecte pas ces conditions encourt un licenciement pour faute grave ou faute lourde."
+   ]
+  },
+  {
+   "titre": "Faut-il prévenir son employeur ?",
+   "texte": [
+    "Bpifrance Création répond non à cette question : vous devez exécuter votre contrat de travail de bonne foi, et la décision de prévenir votre employeur de votre projet vous appartient. Elle ajoute qu'il peut être préférable de le faire pour éviter toute difficulté ultérieure.",
+    "Deux réserves découlent des textes lus plus haut : si votre contrat comporte une clause d'exclusivité, la protection de l'article L1222-5 ne dure qu'un an ; si une convention ou un accord collectif soumet le cumul à une autorisation préalable, cette autorisation est à demander."
+   ]
+  },
+  {
+   "titre": "Cotisations : deux statuts en même temps",
+   "texte": [
+    "Selon service-public.fr, le salarié micro-entrepreneur cumule deux statuts sociaux. Il cotise à la fois comme salarié (prélèvement sur le salaire) et comme micro-entrepreneur (prélèvement sur le chiffre d'affaires de ses courses).",
+    "Les droits aux prestations sont ouverts dans le régime de l'activité exercée avant le cumul. Pour un salarié qui démarre une activité VTC, les droits aux prestations relèvent donc du régime général des salariés ; la même fiche précise qu'il est possible d'opter pour l'autre régime.",
+    "Le montant des cotisations sur les courses est détaillé dans [« Quelles cotisations paie un chauffeur VTC en micro-entreprise ? »](2026-10-28-cotisations-vtc-micro-entreprise.html), et le choix du statut dans [Micro-entreprise, EURL ou SASU](../dossiers/statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html). Pour une autre forme de cumul, voir [« Retraité : peut-on devenir chauffeur VTC et cumuler avec sa pension ? »](2026-12-23-retraite-chauffeur-vtc-cumul-pension.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Les conditions de la carte VTC (permis, examen, honorabilité, visite médicale) ne portent pas sur la situation d'emploi : un salarié peut devenir chauffeur VTC sans démissionner.",
+  "L'employeur ne peut opposer aucune clause d'exclusivité pendant un an au salarié qui crée ou reprend une entreprise, sauf pour les VRP (article L1222-5 du Code du travail).",
+  "Le salarié reste tenu à la loyauté : pas de concurrence avec son employeur, et l'activité VTC se fait en dehors du temps de travail salarié, sous peine de licenciement pour faute grave ou lourde."
+ ],
+ "wiki": ["r3120-6", "d3120-5", "l3120-2-1"],
+ "fiches": [["A2.1", "Les conditions d'accès à la profession"], ["B1.6", "Déclarer son entreprise ; le rôle de la CMA"], ["B5.1", "Les cotisations du micro-entrepreneur"]],
+ "sources": [
+  {"nom": "Code du travail, article L1222-5 (code du travail numérique du ministère du Travail, texte de Légifrance mis à jour le 10 août 2016)", "url": "https://code.travail.gouv.fr/code-du-travail/l1222-5", "date": "24 décembre 2026"},
+  {"nom": "Entreprendre.Service-Public.fr, « Comment cumuler les statuts de salarié et de micro-entrepreneur ? », fiche F23264, vérifiée le 10 avril 2026", "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F23264", "date": "24 décembre 2026"},
+  {"nom": "Justice.fr, « Comment cumuler les statuts de salarié et de micro-entrepreneur ? », mise à jour le 10 avril 2026", "url": "https://www.justice.fr/fiche/cumuler-statuts-salarie-micro-entrepreneur", "date": "24 décembre 2026"},
+  {"nom": "Bpifrance Création, « Le salarié créateur » (septembre 2026)", "url": "https://bpifrance-creation.fr/encyclopedie/porteur-projet-preparation-droits-obligations/situation-droits-obligations/salarie", "date": "24 décembre 2026"},
+  {"nom": "Code des transports, article D3120-5 (texte de Légifrance recopié dans le wiki du site)", "url": "https://revision-vtc.fr/wiki/d3120-5.html", "date": "24 décembre 2026"},
+  {"nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC », fiche F31027, vérifiée le 12 août 2026", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr", "date": "24 décembre 2026"},
+  {"nom": "Code des transports, article R3120-6 (texte de Légifrance recopié dans le wiki du site, confirmé identique par la veille du 23 décembre 2026)", "url": "https://revision-vtc.fr/wiki/r3120-6.html", "date": "24 décembre 2026"}
+ ],
+ "verifie": "24 décembre 2026"
+}

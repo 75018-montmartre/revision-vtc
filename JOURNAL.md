@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 24 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Salarié : peut-on être chauffeur VTC en parallèle de son emploi ? »
+- Page : https://revision-vtc.fr/questions/2026-12-24-salarie-chauffeur-vtc-en-parallele.html
+- Réponse courte : oui. Les conditions de la carte VTC ne portent pas sur la situation d'emploi, et l'employeur ne peut opposer aucune clause d'exclusivité pendant un an au salarié qui crée ou reprend une entreprise (article L1222-5 du Code du travail). L'activité VTC se fait en dehors du temps de travail salarié et sans concurrence avec l'employeur.
+- Nouveau (premier contenu du site sur le cumul salarié et chauffeur VTC, fiches A2.1, B1.6, B5.1) : conditions de la carte sans condition d'emploi (R3120-6, D3120-5, F31027), clause d'exclusivité inopposable un an même en présence de stipulation contraire, exception des VRP, prolongation du congé pour création, tableau de cinq situations (temps plein avec ou sans clause, temps partiel, congé prolongé, VRP), loyauté, concurrence et temps de travail, faut-il prévenir l'employeur, deux statuts sociaux.
+- Infographie : non (un seul chiffre, la durée d'un an ; un tableau à la place). Script du réel : `reseaux/reels/2026-12-24-salarie-chauffeur-vtc-en-parallele.txt`.
+- Relecture indépendante : 46 affirmations de la page et 10 du script examinées ; 4 corrections faites à sa demande (citation attribuée au « dernier alinéa » de L1222-5 et non au second, prolongation limitée au congé pour création comme dans le texte, réponse de Bpifrance complétée, « médecin agréé » attribué à service-public.fr et non à D3120-5) ; précisés : stipulation contraire ajoutée, périmètre (salarié du privé qui crée son entreprise), « droits aux prestations » au lieu d'« indemnités », chute du script ; contre-relecture : tout confirmé.
+- Sources lues ce jour : Code du travail L1222-5 (code du travail numérique, version mise à jour le 10 août 2016) ; Entreprendre.Service-Public.fr F23264 (vérifiée le 10 avril 2026) et F31027 (vérifiée le 12 août 2026) ; justice.fr (mise à jour le 10 avril 2026) ; Bpifrance Création, « Le salarié créateur » (septembre 2026) ; Code des transports R3120-6 et D3120-5 (copies du wiki, confirmées identiques à Légifrance par la veille du 23 décembre 2026). Non lus : Code pénal 313-5 sur Légifrance (« client_error »).
+- Écartés faute de certitude : client qui part sans payer (filouterie, article 313-5 du Code pénal : texte non lu, et les fiches officielles ne citent que le taxi, sans dire si un VTC est une « voiture de place ») ; arrêt bref en double file pour déposer un client (absence de sanction propre à l'arrêt non vérifiable) ; durée maximale de travail en cumul (aucune source lue). Sujets écartés pour doublon : libertés face aux plateformes (questions du 14 novembre et du 18 décembre 2026), ceinture du client (question du siège auto), conditions du véhicule (question des hybrides et guides).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 23 décembre 2026, 10 h 40 · Article n° 28 (tâche tous les deux jours)
 
 - Titre : « Contrôle d'un chauffeur VTC : documents à présenter, amendes et sanctions (tableau complet) »
