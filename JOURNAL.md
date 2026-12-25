@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 25 décembre 2026, 9 h 10 · Question VTC du jour
+
+- Question : « Pneus usés en VTC : quelle profondeur minimale, et quelle amende ? »
+- Page : https://revision-vtc.fr/questions/2026-12-25-pneus-uses-vtc-profondeur-minimale-amende.html
+- Réponse courte : 1,6 mm : les pneus d'une voiture VTC doivent garder au moins 1,6 mm de profondeur dans leurs rainures principales (article 5 de l'arrêté du 18 juillet 2019), seuil signalé par les témoins d'usure. En dessous, c'est une contravention de 4e classe, soit 135 € d'amende forfaitaire, et la voiture peut être immobilisée (article R314-1 du Code de la route).
+- Nouveau (premier contenu du site sur l'usure des pneus, fiches C5.4, C5.1, C5.2) : texte en vigueur (arrêté du 18 juillet 2019, qui a abrogé ceux de 1994 et 1970), voiture VTC en catégorie M1, indicateurs d'usure (1,6 mm, tolérance + 0,6 mm), écart de 5 mm au plus entre deux pneus d'un même essieu avec exemple chiffré (7,5 et 2 mm : non conforme), même type par essieu, même structure, recreusage interdit, roue de secours temporaire, tableau de six situations, sanction de 4e classe (135 €, 90 €, 375 €) et immobilisation possible.
+- Infographie : chiffres clés (1,6 mm, 5 mm, 135 €). Script du réel : `reseaux/reels/2026-12-25-pneus-uses-vtc-profondeur-minimale-amende.txt`.
+- Relecture indépendante : 33 affirmations de la page et du script examinées, aucune contredite ; corrigés à sa demande : « témoins » sorti des guillemets (l'arrêté dit « indicateurs d'usure »), délais de télépaiement ajoutés (30 et 60 jours), « crevaison ou dégonflage » et « spécifications du constructeur » (article 6), conditions du recreusage (poids total autorisé en charge supérieur à 3,5 tonnes, mention « regroovable »), abrogation de l'arrêté de 1970 ajoutée.
+- Sources lues ce jour : arrêté du 18 juillet 2019 (texte du JO du 30 août 2019 reproduit par le TNPF) ; Code de la route R314-1 (reproduction Doctrine, version du décret n° 2020-1088, en vigueur depuis le 27 août 2020 ; copie OPPBTP du 13 septembre 2022 concordante) ; service-public.fr F18509 (vérifiée le 20 novembre 2026) ; préfecture des Alpes-de-Haute-Provence (« État des pneus ») ; fiche TNPF « Usure des pneus » ; R311-1 (reproduction OPPBTP mise à jour le 25 juin 2025, lue par le relecteur). Non lus : pages Légifrance de R314-1, R311-1 et de l'arrêté (« client_error ») ; R3122-6 cité d'après le wiki (comparé par la veille du 23 décembre 2026).
+- Écartés faute de certitude : voiture de collection en VTC (carte grise de collection et usage professionnel : aucune source officielle lisible ce matin) ; retrait de points et montant par pneu pour des pneus lisses (aucune source officielle lue) ; plafond de 750 € devant le tribunal (Code pénal non lu ce jour) ; seuil de 4 mm des pneus hiver (marquage, pas une règle de l'arrêté). Sujets écartés pour doublon : âge et dimensions du véhicule (question des hybrides, wiki), ceinture du chauffeur (question du siège auto). Reporté pour alterner les familles : compte bancaire dédié du micro-entrepreneur (« argent et statut » traité les 23 et 24 décembre).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 24 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Salarié : peut-on être chauffeur VTC en parallèle de son emploi ? »
