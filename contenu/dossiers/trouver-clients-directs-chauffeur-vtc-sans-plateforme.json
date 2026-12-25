@@ -1,0 +1,393 @@
+{
+  "numero": 29,
+  "slug": "trouver-clients-directs-chauffeur-vtc-sans-plateforme",
+  "date": "2026-12-25",
+  "domaine": "F",
+  "titre": "Chauffeur VTC : trouver des clients directs sans plateforme, ce qui est permis, interdit et ce que ça rapporte",
+  "titre_page": "Clients directs VTC sans plateforme : règles, prospection, calcul",
+  "description": "Clients directs VTC : un droit (L1326-4). Démarcher pour une prise en charge sans réservation : 3 ans et 45 000 €. Prospection, contrat, calcul.",
+  "mots_cles": [
+    "clients directs VTC",
+    "chauffeur VTC sans plateforme",
+    "trouver des clients VTC",
+    "démarchage VTC interdit",
+    "prospection chauffeur VTC",
+    "contrat client final VTC",
+    "VTC indépendant clientèle propre",
+    "site internet chauffeur VTC mentions légales"
+  ],
+  "chapeau": "Sur une course réservée par une application, la plateforme garde sa commission. Avec un client qui vous appelle directement, vous gardez tout le prix. Mais la loi encadre la façon de trouver ce client : certaines méthodes sont un délit. Voici ce qui est permis, ce qui est interdit, et ce qu'un client direct rapporte vraiment.",
+  "en_bref": [
+    "Avoir vos propres clients est un **droit** : l'article L1326-4 du Code des transports permet au chauffeur de travailler avec plusieurs plateformes ou de « commercialiser, sans intermédiaire » ses courses, et l'exercice de ce droit ne peut pas, « sauf abus », justifier une sanction de la plateforme. La règle qui ne change pas, avec ou sans application : **chaque client doit avoir réservé avant la prise en charge** (article L3120-2).",
+    "Ce qui est interdit, c'est de chercher le client **dans la rue** : le démarcher en vue de le prendre sur la voie publique sans réservation, ou promouvoir une telle prise en charge, est un **délit puni de 3 ans de prison et 45 000 € d'amende** depuis la loi du 25 juin 2026 (article L3124-12). Démarcher des entreprises par e-mail reste possible, en respectant les règles de la CNIL ; appeler un particulier exige son accord préalable depuis le 11 août 2026."
+  ],
+  "sections": [
+    {
+      "id": "exemple",
+      "titre": "Un exemple pour commencer : la course de 60 € de Yanis",
+      "blocs": [
+        "Yanis (exemple inventé) est chauffeur VTC à son compte. Lundi, il conduit une cliente vers l'aéroport. Le prix de la course est de **60 €**.",
+        "Première possibilité : la course vient d'une application. Avec une commission de 25 % (taux pris pour l'exemple), la plateforme garde 15 € et Yanis reçoit **45 €**.",
+        "Seconde possibilité : la cliente est l'assistante d'une petite entreprise du quartier. Elle a gardé le numéro de Yanis et l'a appelé vendredi pour réserver. Yanis reçoit les **60 €**, sans commission.",
+        "La différence est réelle. Mais pour l'obtenir, Yanis doit trouver ce client lui-même, prouver la réservation en cas de contrôle, établir la note ou la facture, et encaisser. Surtout, il doit trouver ses clients **avec des méthodes autorisées**. Les sections suivantes reprennent chaque point."
+      ]
+    },
+    {
+      "id": "droit",
+      "titre": "Avoir vos propres clients : un droit écrit dans la loi",
+      "blocs": [
+        "L'article [L1326-4 du Code des transports](../wiki/l1326-4.html) liste les droits que les plateformes doivent garantir aux chauffeurs VTC indépendants. L'un d'eux est clair : les chauffeurs « peuvent recourir, simultanément, à plusieurs intermédiaires ou acteurs de mise en relation avec des clients […] ou commercialiser, sans intermédiaire, les services de transport qu'ils exécutent ».",
+        "Le même article ajoute que l'exercice de ces droits ne peut pas, « sauf abus », engager la responsabilité du chauffeur, ni être un motif de suspension ou de rupture de la relation avec la plateforme, ni justifier des mesures qui le pénalisent. Un rapport du Sénat d'octobre 2022 résume ce droit ainsi : les chauffeurs « peuvent recourir, simultanément, à plusieurs plateformes et se constituer leur propre clientèle ».",
+        "La fiche officielle « Devenir chauffeur de VTC » d'Entreprendre.Service-Public.fr présente d'ailleurs les deux voies côte à côte : s'inscrire sur une ou plusieurs plateformes, ou « développer votre propre portefeuille clients en totale indépendance ».",
+        {
+          "idee_recue": {
+            "idee": "La plateforme peut m'interdire d'avoir mes propres clients",
+            "realite": "Non. La loi garantit au chauffeur le droit de **commercialiser ses courses sans intermédiaire** et de travailler avec plusieurs plateformes à la fois ; l'exercice de ce droit ne peut pas, sauf **abus**, justifier une suspension ou une rupture de la relation avec la plateforme ([L1326-4](../wiki/l1326-4.html))."
+          }
+        },
+        "Ce droit ne dispense d'aucune règle du métier. Avec un client direct comme avec une application, vous devez avoir votre carte professionnelle, être inscrit au registre des VTC et, surtout, **ne prendre que des clients qui ont réservé**."
+      ]
+    },
+    {
+      "id": "interdit",
+      "titre": "Ce qui est interdit pour trouver un client, et ce que vous risquez",
+      "blocs": [
+        {
+          "chiffres": {
+            "items": [
+              {
+                "valeur": "3 ans",
+                "texte": "de prison au plus pour un démarchage en vue d'une prise en charge sans réservation"
+              },
+              {
+                "valeur": "45 000 €",
+                "texte": "d'amende au plus pour le même délit"
+              }
+            ],
+            "source": "Code des transports, article L3124-12, modifié par la loi n° 2026-534 du 25 juin 2026 (article 28)"
+          }
+        },
+        "La règle de base est dans l'article [L3120-2 du Code des transports](../wiki/l3120-2.html). Sans autorisation de stationnement de taxi, un chauffeur VTC ne peut pas **prendre en charge un client sur la voie publique, sauf s'il justifie d'une réservation préalable**. Il ne peut pas non plus s'arrêter, stationner ou circuler sur la voie publique « en quête de clients ». C'est l'interdiction de la maraude, réservée aux taxis.",
+        "Le même article interdit aussi, au chauffeur comme aux intermédiaires, trois façons de chercher des clients :",
+        {
+          "liste": [
+            "**informer un client, avant sa réservation**, « quel que soit le moyen utilisé », à la fois de la localisation et de la disponibilité d'un VTC qui se trouve sur la voie publique ;",
+            "**démarcher un client** en vue de le prendre en charge sur la voie publique sans réservation ;",
+            "**proposer à la vente ou promouvoir** une offre de prise en charge faite dans ces conditions."
+          ]
+        },
+        "Les sanctions ne sont pas les mêmes. Prendre un client sans réservation, le démarcher dans ce but ou promouvoir ce type de course est un **délit** : jusqu'à 3 ans de prison et 45 000 € d'amende ([L3124-12](../wiki/l3124-12.html)). La loi n° 2026-534 du 25 juin 2026 a triplé ces peines (avant : un an et 15 000 €) et ajouté le démarchage et la promotion à la liste. Le juge peut aussi prononcer des peines complémentaires : suspension du permis jusqu'à cinq ans, immobilisation ou confiscation du véhicule, interdiction de paraître dans certains lieux.",
+        "Circuler ou stationner en quête de clients, ou attendre trop tôt devant une gare, relève d'une **contravention de 5e classe**, la plus lourde des contraventions ([R3124-11](../wiki/r3124-11.html)). Le détail des montants est dans notre guide sur [le contrôle du chauffeur VTC](../dossiers/controle-chauffeur-vtc-documents-amendes-sanctions.html).",
+        "Trois situations concrètes :",
+        {
+          "liste": [
+            "**À la sortie d'une gare**, vous proposez aux voyageurs « Un VTC ? Je vous emmène » : c'est un démarchage en vue d'une prise en charge sans réservation, donc le délit.",
+            "**Sur un réseau social**, vous publiez « Disponible maintenant devant la gare, appelez-moi » : le message donne à la fois votre position et votre disponibilité, alors que la voiture est sur la voie publique et qu'aucune réservation n'existe. C'est ce que le 1° du III de L3120-2 interdit. Ce cas n'entre ni dans le délit de L3124-12 ni dans la contravention de R3124-11 : nous ne lui attribuons donc aucune des peines ci-dessus.",
+            "**Une entreprise vous appelle** pour réserver une course demain à 8 h : c'est une réservation préalable, la course est permise."
+          ]
+        },
+        "Pour la maraude elle-même, voir aussi notre réponse : [maraude VTC, quelle sanction ?](../questions/2026-11-19-maraude-vtc-sanction.html)."
+      ]
+    },
+    {
+      "id": "preuve",
+      "titre": "Prouver chaque course : justificatif de réservation ou contrat écrit",
+      "blocs": [
+        "Sans application, c'est à vous de produire la preuve de la réservation. Elle peut être apportée par **un document écrit, sur papier ou sur support électronique**, que le conducteur doit présenter à toute demande des agents de contrôle ([R3120-2](../wiki/r3120-2.html)). Ses mentions sont fixées par arrêté : voir [les mentions obligatoires du justificatif de réservation](../questions/2026-11-11-justificatif-reservation-vtc-mentions.html). Un modèle de bon de réservation tenu à jour, rempli à chaque appel, évite les oublis.",
+        "Avec un client régulier, un hôtel ou une entreprise, un autre document existe : **le contrat avec le client final** ([R3122-12](../wiki/r3122-12.html)). Le client peut être une personne morale. Le contrat est écrit, sur papier ou sur support électronique, et précise :",
+        {
+          "liste": [
+            "**sa durée** et **sa date d'effet** ;",
+            "**la nature des prestations** couvertes ;",
+            "**le ou les lieux de prise en charge** ;",
+            "**la qualité des bénéficiaires** (par exemple : les clients de l'hôtel, les salariés de l'entreprise)."
+          ]
+        },
+        "Attention : le même article précise que **des conditions générales de vente ne constituent pas un contrat avec le client final**. Le conducteur présente ce contrat à toute demande des agents de contrôle.",
+        "Ce contrat a un effet pratique. Après une course réservée, le conducteur doit retourner au lieu d'établissement de l'exploitant ou stationner hors de la chaussée, là où c'est autorisé, **« sauf s'il justifie d'une réservation préalable ou d'un contrat avec le client final »** ([L3122-9](../wiki/l3122-9.html)). Voir notre réponse sur [le retour à la base entre deux courses](../questions/2026-11-26-retour-a-la-base-vtc-entre-deux-courses.html)."
+      ]
+    },
+    {
+      "id": "prospecter",
+      "titre": "Prospecter par e-mail, SMS ou téléphone : les règles de la CNIL",
+      "blocs": [
+        {
+          "chiffres": {
+            "items": [
+              {
+                "valeur": "11 août 2026",
+                "texte": "depuis cette date, appeler un particulier pour lui vendre un service exige son accord préalable, sauf contrat en cours"
+              },
+              {
+                "valeur": "1 an",
+                "texte": "durée de validité maximale de cet accord"
+              },
+              {
+                "valeur": "3 ans",
+                "texte": "durée minimale de conservation de la preuve de l'accord"
+              }
+            ],
+            "source": "CNIL, « Prospection commerciale par téléphone (hors automate d'appel) », page du 10 juin 2026 ; Code de la consommation, article L223-1"
+          }
+        },
+        "Le démarchage interdit par le Code des transports vise une prise en charge **sur la voie publique sans réservation**. Proposer à une entreprise de **réserver** vos courses est une autre démarche : elle obéit aux règles de la prospection commerciale, rappelées par la CNIL.",
+        "**Par e-mail ou SMS, vers un particulier** : il faut son **consentement avant de le démarcher**. Ce consentement suppose une action positive (pas de case pré-cochée) ; accepter des conditions générales ne suffit pas. Exception : la personne est déjà votre cliente et le message porte sur des services analogues que vous fournissez.",
+        "**Par e-mail ou SMS, vers un professionnel** (hôtel, agence, assistante de direction) : le démarchage est possible sans accord préalable **si l'objet du message est en rapport avec sa profession**. La personne doit être informée et pouvoir s'opposer simplement et gratuitement. Les adresses génériques du type contact@ ne sont pas soumises à ces principes, précise la CNIL. Chaque message doit indiquer qui l'envoie et permettre de refuser les suivants.",
+        "**Par téléphone, vers un particulier** : depuis le 11 août 2026, un consommateur ne peut plus être démarché par téléphone, **sauf s'il a donné son consentement préalable** ou si l'appel concerne un contrat en cours (article L223-1 du Code de la consommation, issu de la loi du 30 juin 2025). Même avec cet accord, les appels ne sont permis que du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, sauf si la personne a accepté d'être appelée en dehors de ces plages. L'accord est valable 1 an au plus et sa preuve se garde au moins 3 ans (décret n° 2026-662 du 23 juillet 2026, cité par la CNIL).",
+        "**Par téléphone, vers un professionnel** : comme pour l'e-mail, l'appel est possible si son objet est en rapport avec la profession de la personne, qui doit pouvoir s'y opposer.",
+        "En pratique, pour un chauffeur VTC, la prospection la plus simple à mener dans les règles vise donc **les professionnels** : hôtels, agences de voyages, organisateurs d'événements, entreprises qui envoient des salariés à l'aéroport. Avec eux, le contrat écrit de la section précédente prend tout son sens."
+      ]
+    },
+    {
+      "id": "site",
+      "titre": "Site internet, réseaux, carte de visite : ce qu'il faut afficher",
+      "blocs": [
+        "Un site, même d'une page, aide un client à vous retrouver et à réserver. S'il présente votre activité, il doit porter des **mentions obligatoires**. Pour un entrepreneur individuel, la fiche officielle d'Entreprendre.Service-Public.fr cite :",
+        {
+          "liste": [
+            "**vos nom et prénom**, avec la mention « entrepreneur individuel » ou les initiales « EI » ;",
+            "**l'adresse de domiciliation**, une **adresse e-mail** et un **numéro de téléphone** ;",
+            "**le numéro d'immatriculation** (RCS ou registre national des entreprises, selon l'activité) ;",
+            "**le numéro individuel de TVA**, lorsqu'il est applicable ;",
+            "**l'hébergeur du site** : nom ou dénomination, adresse et téléphone."
+          ]
+        },
+        "Ne pas les publier est puni, selon la même fiche, de **75 000 € d'amende pour une entreprise individuelle** (375 000 € pour une société). Ces mentions peuvent figurer sur une page dédiée.",
+        "Sur le site comme sur une carte de visite ou un réseau social, une règle du Code des transports s'ajoute : ne jamais **promouvoir une prise en charge sans réservation** (par exemple « Faites-moi signe dans la rue »), ni annoncer en direct votre position et votre disponibilité sur la voie publique. Proposez plutôt de **réserver** : un numéro, un formulaire, une adresse e-mail."
+      ]
+    },
+    {
+      "id": "calcul",
+      "titre": "Ce que rapporte un client direct : le calcul",
+      "blocs": [
+        "Reprenons la course de 60 € de Yanis, en comparant ce qu'il reçoit selon le canal. Hypothèses : prix hors TVA, sans frais de paiement, commissions de 20 % et de 25 % prises pour l'exemple (les taux réels de chaque plateforme sont dans notre guide sur [les commissions des plateformes](../dossiers/commission-plateformes-vtc-uber-bolt-heetch.html)).",
+        {
+          "graphique": {
+            "type": "barres",
+            "titre": "Course de 60 € : ce que reçoit le chauffeur selon le canal",
+            "lecture": "Sur une course de 60 €, un client direct rapporte 12 € à 15 € de plus qu'une course d'application à 20 % ou 25 % de commission, avant les frais du chauffeur.",
+            "series": [
+              "Reçu par le chauffeur"
+            ],
+            "max": 60,
+            "groupes": [
+              {
+                "libelle": "Client direct, sans commission",
+                "valeurs": [
+                  60
+                ],
+                "affiche": [
+                  "60 €"
+                ]
+              },
+              {
+                "libelle": "Application, commission de 20 %",
+                "valeurs": [
+                  48
+                ],
+                "affiche": [
+                  "48 €"
+                ]
+              },
+              {
+                "libelle": "Application, commission de 25 %",
+                "valeurs": [
+                  45
+                ],
+                "affiche": [
+                  "45 €"
+                ]
+              }
+            ],
+            "source": "Calcul revision-vtc.fr, taux de commission pris pour l'exemple, hors TVA et frais de paiement",
+            "tableau": {
+              "legende": "Course de 60 € selon le canal (exemple)",
+              "colonnes": [
+                "Canal",
+                "Commission",
+                "Reçu par le chauffeur"
+              ],
+              "nombres": [
+                1,
+                2
+              ],
+              "lignes": [
+                [
+                  "Client direct",
+                  "0 €",
+                  "60 €"
+                ],
+                [
+                  "Application à 20 %",
+                  "12 €",
+                  "48 €"
+                ],
+                [
+                  "Application à 25 %",
+                  "15 €",
+                  "45 €"
+                ]
+              ]
+            }
+          }
+        },
+        "Sur une année, l'écart grandit. Avec **5 courses directes de 60 € par semaine pendant 47 semaines**, soit 235 courses, Yanis réalise **14 100 €** de chiffre d'affaires sans intermédiaire. Faites par une application, ces mêmes courses lui auraient coûté **2 820 €** de commission à 20 %, ou **3 525 €** à 25 %.",
+        "Ce calcul ne dit pas tout. Un client direct demande du temps pour être trouvé, une réservation à noter, une note ou une facture à établir, un paiement à encaisser, parfois à relancer. L'application, elle, apporte les clients (ses règles de rémunération sont dans notre guide sur les commissions). Les deux se combinent : c'est justement ce que la loi permet."
+      ]
+    },
+    {
+      "id": "encaisser",
+      "titre": "Facturer, encaisser, déclarer : ce qui change sans plateforme",
+      "blocs": [
+        "Avec une application, la plateforme encaisse le client et vous verse votre part. Avec un client direct, **tout passe par vous**. Et à partir du 1er janvier 2027, la différence s'accentue pour les micro-entrepreneurs : les plateformes concernées par le précompte retiendront les cotisations sociales et déclareront à l'Urssaf le chiffre d'affaires réalisé par leur intermédiaire. Selon Bpifrance Création, les micro-entrepreneurs concernés n'auront plus à déclarer ce chiffre d'affaires-là. Celui de vos clients directs ne passe par aucune plateforme : c'est vous qui le déclarez, comme aujourd'hui.",
+        {
+          "flux": {
+            "titre": "Qui paie qui : course d'application ou client direct, à partir de 2027",
+            "lecture": "Pour une course d'application, la plateforme encaisse et, si elle est soumise au précompte, paie l'Urssaf à votre place ; pour un client direct, vous encaissez les 60 € et vous déclarez vous-même.",
+            "etats": [
+              {
+                "quand": "Course réservée par une application (précompte à partir du 1er janvier 2027)",
+                "liens": [
+                  [
+                    "Le client",
+                    "L'application",
+                    "paie la course"
+                  ],
+                  [
+                    "L'application",
+                    "Vous",
+                    "verse le prix moins sa commission et les cotisations retenues"
+                  ],
+                  [
+                    "L'application",
+                    "Urssaf",
+                    "déclare le chiffre d'affaires et reverse les cotisations"
+                  ]
+                ],
+                "nouveau": true
+              },
+              {
+                "quand": "Course avec un client direct",
+                "liens": [
+                  [
+                    "Le client",
+                    "Vous",
+                    "paie 60 €, sans commission"
+                  ],
+                  [
+                    "Vous",
+                    "Urssaf",
+                    "déclarez ce chiffre d'affaires et payez vos cotisations"
+                  ]
+                ]
+              }
+            ],
+            "source": "Bpifrance Création, actualité du 1er décembre 2026 ; guide revision-vtc.fr sur le précompte"
+          }
+        },
+        "Le détail du précompte est dans notre guide [précompte des cotisations au 1er janvier 2027](../dossiers/precompte-cotisations-vtc-plateformes-2027.html). Avant de prendre vos premiers clients directs, vérifiez aussi ces points, chacun traité dans une réponse du site :",
+        {
+          "liste": [
+            "[la note ou la facture à remettre au client](../questions/2026-12-07-note-facture-course-vtc-obligatoire.html) ;",
+            "[le paiement en espèces et son plafond](../questions/2026-12-02-paiement-especes-vtc-plafond.html) ;",
+            "[le médiateur de la consommation](../questions/2026-12-21-mediateur-consommation-vtc-obligatoire.html), si vous travaillez avec des particuliers ;",
+            "[la facture électronique](../questions/2026-11-29-facture-electronique-vtc-obligatoire.html) et [les pénalités de retard](../questions/2026-12-12-facture-vtc-retard-paiement-penalites.html), si vous travaillez avec des entreprises ;",
+            "[la TVA du chauffeur VTC](../dossiers/tva-chauffeur-vtc-franchise-2027.html), selon votre chiffre d'affaires."
+          ]
+        }
+      ]
+    }
+  ],
+  "a_retenir": [
+    "Un chauffeur VTC indépendant a le droit de commercialiser ses courses sans intermédiaire et de travailler avec plusieurs plateformes ; l'exercice de ce droit ne peut pas, sauf abus, justifier une sanction de la plateforme (article L1326-4 du Code des transports).",
+    "Démarcher un client pour le prendre sur la voie publique sans réservation, ou promouvoir ce type de course, est un délit puni de 3 ans de prison et 45 000 € d'amende depuis la loi du 25 juin 2026 (article L3124-12).",
+    "Prospecter des professionnels par e-mail ou par téléphone est possible si l'objet est lié à leur métier ; un particulier ne peut être appelé qu'avec son accord préalable depuis le 11 août 2026, et démarché par e-mail ou SMS qu'avec son consentement, sauf s'il est déjà client pour des services analogues (CNIL)."
+  ],
+  "wiki": [
+    "l1326-4",
+    "l3120-2",
+    "l3124-12",
+    "r3124-11",
+    "r3120-2",
+    "r3122-12",
+    "l3122-9"
+  ],
+  "fiches": [
+    [
+      "F2.1",
+      "Prospecter : méthodes et règles"
+    ],
+    [
+      "F2.2",
+      "Travailler avec les hôtels, les agences et les entreprises"
+    ],
+    [
+      "F2.3",
+      "Communication numérique : site, réseaux, mentions légales"
+    ],
+    [
+      "F1.6",
+      "Les plateformes : complément ou dépendance ?"
+    ],
+    [
+      "A3.1",
+      "La réservation préalable et sa preuve"
+    ],
+    [
+      "A3.5",
+      "Le retour après la course"
+    ],
+    [
+      "A8.1",
+      "Les droits du chauffeur face à la plateforme"
+    ]
+  ],
+  "sources": [
+    {
+      "nom": "Code des transports, articles L1326-4, L3120-2, L3122-9, L3124-12, R3120-2, R3122-12 et R3124-11 : textes recopiés de Légifrance dans le wiki du site, comparés à Légifrance par la veille du 23 décembre 2026",
+      "url": "https://revision-vtc.fr/wiki/l3120-2.html",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Ministère chargé des transports (DGITM), « Recueil des textes applicables au transport public particulier de personnes », mis à jour le 7 janvier 2020 (L3120-2, L3122-9, R3120-2, R3122-12, R3124-11)",
+      "url": "https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, article 28 (modification de L3124-12), texte du Journal officiel reproduit par l'AFG",
+      "url": "https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) : réservation préalable, maraude, plateformes ou portefeuille clients propre",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Sénat, rapport d'information n° 27 (2022-2023) de P. Gruny et L. Harribey, commission des affaires européennes, 5 octobre 2022 : droits des chauffeurs issus de l'ordonnance n° 2022-492 (plusieurs plateformes, clientèle propre)",
+      "url": "https://www.senat.fr/rap/r22-027/r22-0272.html",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "CNIL, « La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel » (10 juin 2026)",
+      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "CNIL, « Prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? » (10 juin 2026) : article L223-1 du Code de la consommation, loi du 30 juin 2025, décret n° 2026-662 du 23 juillet 2026",
+      "url": "https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Mentions obligatoires sur le site internet d'une entreprise » (fiche F37351, vérifiée le 13 octobre 2026)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351?lang=fr",
+      "date": "consulté le 25 décembre 2026"
+    },
+    {
+      "nom": "Bpifrance Création, « Micro-entrepreneurs et cotisations sociales : prélèvement à la source en 2027 ? » (1er décembre 2026)",
+      "url": "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-cotisations-sociales-prelevement-a-source-2027",
+      "date": "consulté le 25 décembre 2026"
+    }
+  ],
+  "verifie": "25 décembre 2026"
+}

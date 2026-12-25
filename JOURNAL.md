@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 25 décembre 2026, 10 h 45 · Article n° 29 (tâche tous les deux jours)
+
+- Titre : « Chauffeur VTC : trouver des clients directs sans plateforme, ce qui est permis, interdit et ce que ça rapporte »
+- Page : https://revision-vtc.fr/dossiers/trouver-clients-directs-chauffeur-vtc-sans-plateforme.html
+- En bref : avoir ses propres clients est un droit (article L1326-4 : travailler avec plusieurs plateformes ou « commercialiser, sans intermédiaire » ses courses ; son exercice ne peut, « sauf abus », justifier une sanction de la plateforme) ; la règle qui ne change pas : chaque client doit avoir réservé (L3120-2). Démarcher un client pour le prendre sur la voie publique sans réservation, ou promouvoir ce type de course, est un délit puni de 3 ans et 45 000 € depuis la loi du 25 juin 2026 (L3124-12). Prospecter des entreprises par e-mail reste possible (règles CNIL) ; appeler un particulier exige son accord préalable depuis le 11 août 2026.
+- Nouveau (premier contenu du site sur la clientèle directe, épreuve F) : interdictions de L3120-2 et leurs sanctions distinguées (délit, 5e classe, ou interdiction sans peine citée pour le 1° du III), trois situations concrètes, contrat avec le client final (R3122-12) et retour à la base (L3122-9), règles CNIL de prospection (e-mail, SMS, téléphone, particuliers et professionnels), mentions obligatoires d'un site d'entrepreneur individuel (F37351), calcul d'une course de 60 € et d'une année de 235 courses directes, schéma « qui paie qui » avec le précompte.
+- Infographies : 4 (chiffres clés du délit, chiffres clés de la prospection téléphonique, barres « course de 60 € selon le canal », schéma de flux) et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : calculs confirmés ; corrigés à sa demande : « la seule condition » remplacé par « la règle qui ne change pas », exemple du réseau social rattaché au 1° du III sans lui attribuer de peine (ni délit ni contravention de R3124-11), exception du contrat en cours ajoutée à l'infographie, appels hors plages possibles avec accord, « soumise au précompte », phrase sur les minimums de rémunération et encadré « impôt » retirés (non sourcés dans les sources lues). Retiré faute de seconde source officielle lue ce jour : « Toute stipulation contraire est réputée non écrite » (L1326-4, texte du wiki).
+- Sources lues ce jour : recueil DGITM du T3P (7 janvier 2020 : L3120-2, L3122-9, R3120-2, R3122-12, R3124-11) ; loi n° 2026-534, article 28 (copie AFG du JO) ; Entreprendre.Service-Public.fr F31027 et F37351 ; CNIL (prospection par courriel et SMS ; par téléphone, pages du 10 juin 2026) ; Sénat, rapport n° 27 (2022-2023) ; Bpifrance Création (1er décembre 2026) ; textes du wiki (comparés par la veille du 23 décembre 2026). Non lus : pages Légifrance (« client_error »), communiqué du ministère des transports et préfecture de Normandie (inaccessibles), copies préfectorales du Finistère, des Pyrénées-Atlantiques et du Bas-Rhin (erreur ou maintenance).
+- Écartés faute de certitude : montant maximal de la contravention de 5e classe (seule la version 2003 de l'article 131-13 du Code pénal a été lue) ; liberté des prix (passage de F31027 lu seulement en résumé) ; sanctions de la prospection sans consentement.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 25 décembre 2026, 9 h 10 · Question VTC du jour
 
 - Question : « Pneus usés en VTC : quelle profondeur minimale, et quelle amende ? »
