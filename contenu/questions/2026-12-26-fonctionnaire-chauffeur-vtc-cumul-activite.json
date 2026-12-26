@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-26",
+ "slug": "fonctionnaire-chauffeur-vtc-cumul-activite",
+ "question": "Fonctionnaire : peut-on être chauffeur VTC en plus de son poste ?",
+ "reponse_courte": "Pas en restant à temps plein : le VTC ne figure pas dans la liste des activités accessoires qu'un agent public à temps complet peut faire autoriser. Pour créer son entreprise en restant en poste, il doit obtenir un temps partiel (au moins un mi-temps, 3 ans au plus, renouvelable 1 an) ; sur un emploi permanent à temps non complet de 24 h 30 par semaine au plus, une déclaration écrite suffit.",
+ "sections": [
+  {
+   "titre": "Le principe : tout son temps de travail à son emploi public",
+   "texte": [
+    "Un agent public (fonctionnaire ou contractuel) « consacre l'intégralité de son temps de travail à son emploi », rappelle le Gouvernement dans une réponse publiée au Journal officiel le 12 mai 2026 (article L121-3 du Code général de la fonction publique). Les exceptions sont prévues par les articles L123-1 à L123-10 du même code, que cite la fiche F1648 de service-public.fr (vérifiée le 31 octobre 2026).",
+    "Le Conseil d'État le redit dans une décision du 29 septembre 2026 : un fonctionnaire ne peut pas créer ou reprendre une entreprise, sauf lorsque son objet est exclusif de toute activité professionnelle, et sous réserve des dérogations prévues par les articles L123-2 à L123-8, dont le temps partiel pour création d'entreprise décrit plus bas. Une entreprise de VTC, dont l'objet est de transporter des clients contre paiement, n'entre pas dans cette exception.",
+    "Pour un agent public, la limite vient donc du droit de la fonction publique. Les conditions d'accès à la carte VTC elles-mêmes, et le cas du salarié du privé, sont expliqués dans [« Salarié : peut-on être chauffeur VTC en parallèle de son emploi ? »](2026-12-24-salarie-chauffeur-vtc-en-parallele.html)."
+   ]
+  },
+  {
+   "titre": "Activité accessoire : le VTC n'est pas sur la liste",
+   "texte": [
+    "Un agent à temps complet peut être autorisé à exercer une activité accessoire, mais selon service-public.fr « les activités autorisées sont limitées ». La liste reprise par service-public.fr comprend notamment l'expertise et la consultation, l'enseignement et la formation, les activités sportives ou culturelles, l'activité agricole, les travaux de faible importance chez des particuliers, les services à la personne et la vente de biens produits personnellement.",
+    "Le transport de clients en VTC n'y figure pas. La seule activité de conduite de la liste est la « conduite d'un véhicule de transport scolaire ou de transport à la demande d'élèves et d'étudiants en situation de handicap ». Selon la réponse ministérielle publiée au Journal officiel le 21 juillet 2026, la liste a été complétée en mai 2026 pour cette conduite, d'abord ouverte à titre expérimental fin 2022 (DGAFP). Cette conduite n'est pas du VTC.",
+    "**Erreur fréquente** : penser que le statut de micro-entrepreneur ouvre toutes les portes. Selon service-public.fr, ce statut est possible pour la plupart des activités de la liste et obligatoire pour deux d'entre elles (services à la personne, vente de biens produits personnellement) ; il ne permet pas d'ajouter une activité qui n'y est pas."
+   ]
+  },
+  {
+   "titre": "La voie prévue : le temps partiel pour créer son entreprise",
+   "texte": [
+    {"chiffres": {
+     "items": [
+      {"valeur": "mi-temps", "texte": "au moins : durée minimale du temps partiel accordé pour créer ou reprendre une entreprise"},
+      {"valeur": "3 ans", "texte": "au plus d'autorisation, à partir de la création ou de la reprise"},
+      {"valeur": "1 an", "texte": "de renouvellement au plus, à demander au moins 1 mois avant la fin des 3 ans"},
+      {"valeur": "24 h 30", "texte": "par semaine au plus : emploi à temps non complet où une déclaration écrite suffit"}
+     ],
+     "source": "service-public.fr, fiche F1648 (vérifiée le 31 octobre 2026) ; réponse ministérielle publiée au JO le 12 mai 2026 ; DGAFP"
+    }},
+    "Pour un agent sur un emploi à temps complet, service-public.fr est net : « Le passage à temps partiel est obligatoire pour créer ou reprendre une entreprise. » Ce temps partiel « ne peut pas être inférieur au mi-temps ». La demande se fait par écrit avant le début de l'activité, avec la description du projet (et la copie du contrat pour un contractuel).",
+    "L'administration répond dans les 2 mois suivant la réception de la demande ; sans réponse écrite dans ce délai, la demande est refusée. En cas de doute sérieux sur la compatibilité avec les fonctions exercées dans les 3 ans précédents, elle saisit le référent déontologue, puis, si le doute demeure, la Haute Autorité pour la transparence de la vie publique (HATVP).",
+    "L'autorisation vaut 3 ans au plus, à partir de la création ou de la reprise, renouvelable une fois pour 1 an au plus, soit 4 ans au total selon la réponse ministérielle n° 12180 du 12 mai 2026. Une nouvelle autorisation n'est possible qu'après 3 ans au moins depuis la fin de la précédente.",
+    "Exemple (notre calcul) : un agent à 35 heures qui crée sa micro-entreprise VTC en mars 2027 peut réduire son temps de travail dans son poste jusqu'à 17 h 30 par semaine (un mi-temps), pas en dessous. Son temps partiel dure jusqu'en mars 2030 au plus, puis jusqu'en mars 2031 au plus s'il est renouvelé. Ensuite, selon la réponse ministérielle n° 12180, il doit choisir : quitter la fonction publique, même temporairement, ou cesser son activité privée."
+   ]
+  },
+  {
+   "titre": "Les cas où c'est plus simple, ou différent",
+   "texte": [
+    {"tableau": {"legende": "Agent public qui veut devenir chauffeur VTC : ce que prévoient les textes (service-public.fr, fiche F1648 ; DGAFP ; réponses ministérielles des 12 mai et 21 juillet 2026)", "colonnes": ["Votre situation", "Chauffeur VTC en plus ?"], "lignes": [
+     ["Emploi à temps complet, exercé à temps plein", "Non : le VTC n'est pas une activité accessoire autorisable."],
+     ["Emploi à temps complet, temps partiel pour créer ou reprendre une entreprise", "Oui, sur autorisation : au moins un mi-temps, 3 ans au plus, renouvelable 1 an."],
+     ["Emploi permanent à temps non complet de 24 h 30 par semaine au plus", "Oui, après une déclaration écrite à l'autorité hiérarchique, avant de commencer."],
+     ["Fonctionnaire en disponibilité, contractuel en congé non rémunéré pour créer une entreprise", "Possible : service-public.fr prévoit ces deux positions pour ce motif."]
+    ]}},
+    "**Temps non complet.** Service-public.fr autorise l'agent sur un « emploi permanent à temps non complet ou incomplet dont la durée de travail est inférieure ou égale à 24 heures 30 par semaine » à exercer une activité privée rémunérée. Il la déclare par écrit avant de commencer, en précisant sa nature. Le seuil correspond à 70 % de la durée légale (DGAFP), soit 70 % de 35 heures (notre calcul).",
+    "**Attention à la confusion.** Ce cas vise un emploi créé à temps non complet, que l'agent ne choisit pas. Il est distinct du temps partiel, précise la réponse ministérielle du 21 juillet 2026. Par exemple, un agent à temps complet qui a obtenu un 80 % ne bascule pas dans le régime de la simple déclaration. Pour faire du VTC, il passe par le temps partiel pour création d'entreprise.",
+    "Dans tous les cas, l'activité ne doit pas être incompatible avec les obligations de service, et l'administration peut s'opposer au cumul à tout moment si l'intérêt du service le justifie (DGAFP). Le choix du statut de l'entreprise est détaillé dans [Micro-entreprise, EURL ou SASU](../dossiers/statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un agent public à temps complet et à temps plein ne peut pas être chauffeur VTC en plus de son poste : le transport de clients n'est pas dans la liste des activités accessoires.",
+  "Pour créer son entreprise de VTC en restant en poste, l'agent à temps complet demande un temps partiel d'au moins un mi-temps, pour 3 ans au plus, renouvelable 1 an ; sans réponse sous 2 mois, la demande est refusée.",
+  "Sur un emploi permanent à temps non complet de 24 h 30 par semaine au plus, une déclaration écrite à l'autorité hiérarchique, avant de commencer, suffit."
+ ],
+ "wiki": ["r3120-6", "l3120-2-1"],
+ "fiches": [["A2.1", "Les conditions d'accès à la profession"], ["B1.6", "Déclarer son entreprise ; le rôle de la CMA"], ["B1.2", "La micro-entreprise : un régime, pas une société"]],
+ "sources": [
+  {"nom": "Service-public.fr, « Un agent public peut-il cumuler son emploi avec une activité privée ? », fiche F1648, vérifiée le 31 octobre 2026", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1648?quest0=1&quest1=1", "date": "26 décembre 2026"},
+  {"nom": "Direction générale de l'administration et de la fonction publique (DGAFP), « Le cumul d'activités et les passages entre les secteurs public et privé », mis à jour le 31 janvier 2023 (page antérieure aux changements de 2026)", "url": "https://www.fonction-publique.gouv.fr/index%2Ephp/etre-agent-public/mes-droits-et-obligations/le-cumul-dactivites-et-les-passages-entre-les-secteurs-public-et-prive", "date": "26 décembre 2026"},
+  {"nom": "Assemblée nationale, question écrite n° 12180, réponse publiée au Journal officiel le 12 mai 2026 (article L123-8 du Code général de la fonction publique)", "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12180", "date": "26 décembre 2026"},
+  {"nom": "Assemblée nationale, question écrite n° 11499, « Cumul d'activités des fonctionnaires », réponse publiée au Journal officiel le 12 mai 2026", "url": "https://questions.assemblee-nationale.fr/q17/17-11499QE.htm", "date": "26 décembre 2026"},
+  {"nom": "Assemblée nationale, question écrite n° 11965, réponse publiée au Journal officiel le 21 juillet 2026 (liste des activités accessoires, temps non complet)", "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11965", "date": "26 décembre 2026"},
+  {"nom": "Conseil d'État, décision n° 495977 du 29 septembre 2026 (analyse)", "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2026-09-29/495977", "date": "26 décembre 2026"},
+  {"nom": "Bpifrance Création, « Le fonctionnaire » (mai 2026)", "url": "https://bpifrance-creation.fr/encyclopedie/etapes-creation-dune-entreprise/definir-son-projet-personnel-createur/fonctionnaire", "date": "26 décembre 2026"}
+ ],
+ "verifie": "26 décembre 2026"
+}

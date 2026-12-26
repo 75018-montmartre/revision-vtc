@@ -1,0 +1,41 @@
+RÉEL · Fonctionnaire : peut-on être chauffeur VTC en plus de son poste ?
+Page : https://revision-vtc.fr/questions/2026-12-26-fonctionnaire-chauffeur-vtc-cumul-activite.html
+
+ACCROCHE (0 à 3 s)
+  Écran : Fonctionnaire et chauffeur VTC le soir ?
+  Voix : Tu es fonctionnaire : tu peux faire du VTC le soir ?
+
+DÉROULÉ (30 à 45 s)
+  Plan 1
+    Écran : À temps plein : non
+    Voix : Si tu es à temps complet et à temps plein, non. Le VTC ne fait pas partie des activités accessoires qu'un agent public peut faire autoriser.
+  Plan 2
+    Écran : Micro-entreprise : ça ne suffit pas
+    Voix : Le statut de micro-entrepreneur n'y change rien : il ne permet pas d'ajouter une activité qui n'est pas sur la liste.
+  Plan 3
+    Écran : Temps partiel : au moins un mi-temps
+    Voix : La voie prévue : demander un temps partiel pour créer ton entreprise. Au moins un mi-temps, et il faut l'accord de ton administration.
+  Plan 4
+    Écran : 3 ans, plus 1 an au maximum
+    Voix : Cette autorisation dure trois ans au plus, renouvelable un an. Sans réponse écrite sous deux mois, c'est un refus.
+  Plan 5
+    Écran : Temps non complet : 24 h 30 maximum
+    Voix : Exception : sur un emploi permanent à temps non complet de 24 heures 30 par semaine au plus, une déclaration écrite suffit, avant de commencer.
+
+CHUTE
+  Écran : Temps plein : pas de VTC en plus
+  Voix : Retiens : à temps plein, pas de VTC en plus ; il faut d'abord un temps partiel autorisé, ou une disponibilité. Réponse complète et sources sur revision-vtc.fr
+
+LÉGENDE
+  Un agent public à temps complet et à temps plein ne peut pas faire du VTC en plus de son poste : le transport de clients n'est pas dans la liste des activités accessoires. Pour créer son entreprise en restant en poste, il doit obtenir un temps partiel (au moins un mi-temps, 3 ans au plus, renouvelable 1 an) ; sur un emploi permanent à temps non complet de 24 h 30 par semaine au plus, une déclaration écrite suffit.
+  https://revision-vtc.fr/questions/2026-12-26-fonctionnaire-chauffeur-vtc-cumul-activite.html
+  #examenvtc #chauffeurvtc #vtc #fonctionnaire #fonctionpublique #cumuldactivites #microentreprise
+
+SOURCES
+  - Service-public.fr, fiche F1648, vérifiée le 31 octobre 2026 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1648?quest0=1&quest1=1
+  - DGAFP, « Le cumul d'activités et les passages entre les secteurs public et privé » (mis à jour le 31 janvier 2023) : https://www.fonction-publique.gouv.fr/index%2Ephp/etre-agent-public/mes-droits-et-obligations/le-cumul-dactivites-et-les-passages-entre-les-secteurs-public-et-prive
+  - Assemblée nationale, question écrite n° 12180, réponse au JO du 12 mai 2026 : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12180
+  - Assemblée nationale, question écrite n° 11499, réponse au JO du 12 mai 2026 : https://questions.assemblee-nationale.fr/q17/17-11499QE.htm
+  - Assemblée nationale, question écrite n° 11965, réponse au JO du 21 juillet 2026 : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11965
+  - Conseil d'État, décision n° 495977 du 29 septembre 2026 (analyse) : https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2026-09-29/495977
+  - Bpifrance Création, « Le fonctionnaire » (mai 2026) : https://bpifrance-creation.fr/encyclopedie/etapes-creation-dune-entreprise/definir-son-projet-personnel-createur/fonctionnaire
