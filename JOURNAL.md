@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 27 décembre 2026, 10 h 39 · Article n° 30 (tâche tous les deux jours)
+
+- Titre : « Programme de l'examen VTC : ce qu'il faut réviser pour chacune des 7 épreuves écrites (A à G) »
+- Page : https://revision-vtc.fr/dossiers/programme-examen-vtc-epreuves.html
+- En bref : le programme est l'annexe I de l'arrêté du 6 avril 2017 (référentiel de connaissances) : sept épreuves écrites A à G, A à E communes avec le taxi. Depuis le 1er avril 2024 (arrêté du 20 mars 2024), l'épreuve A porte aussi sur les infractions sexuelles ou sexistes, les discriminations de l'article 225-1 du Code pénal et les acteurs de la prévention. Les réponses courtes font 98 points pondérés sur 340 (28,8 %), aucune en C ni en E.
+- Nouveau (premier contenu du site sur le contenu du programme, épreuve par épreuve) : thèmes officiels de A à G d'après le référentiel de la certification VTC (France compétences) et l'annexe 1 de l'arrêté du 20 mars 2024, liens vers le wiki, les guides, les questions et les fiches d'entraînement pour chaque épreuve, calcul de la part des réponses courtes par épreuve, méthode de révision.
+- Infographies : 3 (chiffres clés de l'écrit, chiffres clés de l'épreuve G, barres « part des points en réponses courtes »). Pas de photo.
+- Relecture indépendante : 39 points examinés, calculs refaits et exacts ; corrigés à sa demande : « l'épreuve qui compte le plus de QCM » (faux : C et E en ont 20), passerelle taxi-VTC de l'article 5 retirée (aucune source officielle lue ce jour), mise en garde sur le référentiel RS5637 (sans les ajouts de 2024, échéance au 31 décembre 2026), capacité financière complétée (propriété), 4 portes et véhicule de collection ajoutés, paraphrases du français et de l'anglais rapprochées du référentiel, mention de l'annexe II de l'épreuve pratique retirée.
+- Sources lues ce jour : Légifrance, article 2 de l'arrêté du 6 avril 2017 et arrêté du 20 mars 2024 ; JO du 28 mars 2024 (copie CMA Normandie) ; France compétences (référentiel VTC et fiche RS5637) ; Entreprendre.Service-Public.fr F31027 ; Bpifrance Création ; textes du wiki (R3122-6, R3122-9, arrêté du 26 mars 2015, concordants avec F31027 et Bpifrance). Non lus : annexe I consolidée sur Légifrance (« client_error »), PDF de l'arrêté de la préfecture de Loire-Atlantique et document de la préfecture de Guadeloupe (sites en maintenance).
+- À surveiller : la fiche RS5637 de France compétences arrive à échéance le 31 décembre 2026 (remplacée par la fiche RS7924 selon la fiche) ; mettre à jour le lien de source si la page change.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page et l'index des guides, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 27 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Absent à l'examen VTC : peut-on reporter sa session ou être remboursé ? »

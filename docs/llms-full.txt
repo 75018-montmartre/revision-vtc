@@ -1620,6 +1620,111 @@ Dans le livre Machine à Réussite · Examen VTC 2027 : fiche A5.4 (Avertissemen
 
 ## Guides VTC
 
+### Programme de l'examen VTC : ce qu'il faut réviser pour chacune des 7 épreuves écrites (A à G)
+
+Page : https://revision-vtc.fr/dossiers/programme-examen-vtc-epreuves.html
+Publié le 27 décembre 2026, chiffres vérifiés le 27 décembre 2026.
+
+Avant de réviser, il faut savoir sur quoi on sera interrogé. Le programme de l'examen VTC est fixé par un arrêté : voici, épreuve par épreuve, les thèmes officiels, ce qui a changé en 2024, et où les réviser.
+Le programme de l'examen VTC est fixé par l'annexe I de l'arrêté du 6 avril 2017 (le « référentiel de connaissances »). Il couvre sept épreuves écrites : A réglementation du transport public particulier de personnes et prévention des discriminations et des violences sexuelles et sexistes, B gestion, C sécurité routière, D français, E anglais (niveau A2), F développement commercial et gestion propre au VTC, G réglementation nationale spécifique au VTC. Les épreuves A à E sont communes avec l'examen de taxi.
+Depuis le 1er avril 2024 (arrêté du 20 mars 2024), l'épreuve A comprend aussi les infractions à caractère sexuel ou sexiste, les discriminations de l'article 225-1 du Code pénal et les acteurs de la prévention. Les réponses courtes pèsent 28,8 % de la note écrite : elles sont dans les épreuves A, B, D, F et G, jamais en C ni en E.
+Que réviser ? L'exemple de Karim
+7 épreuves écrites, de A à G
+3 h 50 d'épreuves écrites au total
+91 questions à choix multiples (QCM)
+16 questions à réponses courtes (QRC)
+Karim s'inscrit à l'examen VTC. Après deux semaines de fiches et de QCM, il ne sait toujours pas si le covoiturage, l'amortissement ou les chiens guides « tombent » vraiment. La réponse est écrite noir sur blanc.
+L'examen est organisé par la chambre de métiers et de l'artisanat, mais son programme est fixé par l'État. L'article 2 de l'arrêté du 6 avril 2017 dit que les épreuves écrites « portent sur les matières et les connaissances » du référentiel de connaissances placé en annexe I de cet arrêté. C'est la liste officielle de ce qu'on peut vous demander.
+Ces épreuves écrites, dites d'admissibilité, sont au nombre de sept. Elles durent au total 3 h 50 (230 minutes) et comptent 91 QCM et 16 questions à réponses courtes (QRC), d'après le détail de l'article 2. Le barème, les coefficients et les notes éliminatoires sont expliqués dans notre guide « Réussir l'examen VTC du premier coup » : ici, on regarde le contenu.
+D'où vient le programme : un arrêté, une annexe, un référentiel
+Trois textes suffisent pour savoir ce qui est au programme :
+L'arrêté du 6 avril 2017 « relatif aux programmes et à l'évaluation des épreuves » : son article 2 fixe les sept épreuves, leur durée et leur nombre de questions ; son annexe I liste les connaissances.
+L'arrêté du 20 mars 2024, publié au Journal officiel du 28 mars 2024 et en vigueur depuis le 1er avril 2024 : il a ajouté la prévention des discriminations et des violences sexuelles et sexistes à l'épreuve A, dans son intitulé et dans l'annexe I.
+Le référentiel de la certification VTC enregistré par le ministère chargé des transports au Répertoire spécifique de France compétences (fiche RS5637) : il présente, épreuve par épreuve, les connaissances attendues, de façon plus lisible. Attention : sa version en ligne ne contient pas encore les ajouts de 2024, et l'enregistrement de cette fiche arrive à échéance le 31 décembre 2026. Seule l'annexe I de l'arrêté fait foi.
+Les épreuves A à E sont communes aux examens de taxi et de VTC (article 2, I). Seules F et G sont propres au VTC. Ce que cela change pour un chauffeur de taxi qui veut devenir VTC est expliqué dans notre guide « Taxi ou VTC ».
+Les thèmes ci-dessous résument le référentiel, dans son ordre. Ils ne remplacent pas le texte officiel : en cas de doute sur un mot, c'est l'annexe I de l'arrêté qui fait foi.
+Épreuve A : réglementation du T3P, discriminations et violences sexuelles et sexistes
+45 minutes, coefficient 3, 5 QRC et 10 QCM. C'est l'épreuve la plus large du programme. Elle ne porte pas que sur le VTC : elle couvre tout le transport public particulier de personnes (T3P), taxis et deux-roues compris. Le référentiel y range :
+la réglementation des différents modes de T3P (taxis, VTC, véhicules motorisés à deux ou trois roues) et l'usage de la voie publique pour prendre en charge un client, selon le mode ;
+les obligations générales relatives aux véhicules ;
+les conditions d'accès et d'exercice de la profession de conducteur, et la formation continue ;
+les organismes administratifs, consultatifs et professionnels, et les autorités et juridictions compétentes ;
+les assurances obligatoires et les conséquences d'un défaut d'assurance ;
+les agents qui contrôlent, sur route ou en entreprise, et les documents à leur présenter ;
+les sanctions administratives et pénales, et les voies et délais de recours ;
+la prise en charge des personnes à mobilité réduite ;
+des notions sur le transport collectif occasionnel, le transport à la demande, le covoiturage et les offres de transport privé ;
+les règles applicables aux intermédiaires (plateformes) dans leur relation avec le conducteur.
+Depuis le 1er avril 2024, l'arrêté du 20 mars 2024 ajoute trois connaissances : les comportements qui constituent des infractions à caractère sexuel ou sexiste (le texte cite l'outrage sexiste, l'agression sexuelle, le harcèlement sexuel et le viol) ; les discriminations listées à l'article 225-1 du Code pénal et les peines encourues ; les acteurs de la prévention des violences sexuelles et sexistes et de la lutte contre les discriminations, avec les « bons réflexes » selon les situations.
+Où réviser : la réservation préalable (L3120-2), les conditions de la carte (R3120-6), la formation continue (R3120-8-2), les sanctions (L3124-11, L3124-12) et les droits face aux plateformes (L1326-2) sont recopiés et expliqués dans notre rubrique Réglementation VTC. Pour les contrôles, voyez le guide « Contrôle d'un chauffeur VTC » ; pour les discriminations, la question « Refuser un client en VTC : quand est-ce une discrimination ? » ; pour les personnes à mobilité réduite, celle sur le chien guide.
+Épreuve B : gestion
+45 minutes, coefficient 2, 2 QRC et 16 QCM. Le référentiel y place :
+les bases de la gestion et de la comptabilité : obligations et documents comptables ;
+les charges du coût de revient, classées en charges fixes et charges variables ;
+le produit d'exploitation, le bénéfice, le résultat et le seuil de rentabilité ;
+l'amortissement ;
+les formes juridiques d'exploitation (entreprise individuelle, EURL, SARL, SASU, SCOP…) et les modes d'exploitation (exploitation directe, location-gérance) ;
+les régimes d'imposition et les déclarations fiscales, les formalités déclaratives ;
+le rôle des chambres de métiers et de l'artisanat ;
+les régimes sociaux (salariés et indépendants), les cotisations et les prestations par branche (maladie, vieillesse, chômage…).
+Où réviser : notre guide « Micro-entreprise, EURL ou SASU », celui sur l'impôt sur le revenu, la question sur le livre des recettes, et le simulateur de coût de revient pour voir charges fixes, charges variables et seuil de rentabilité sur un exemple.
+Épreuve C : sécurité routière
+30 minutes, coefficient 3, 20 QCM, aucune réponse courte. Elle va plus loin que le Code de la route du permis B, parce qu'elle vise le conducteur professionnel. Au programme :
+les règles du Code de la route : signalisation, circulation, comportement, ceinture, voies réservées ;
+les risques de l'alcool, des stupéfiants, des médicaments, du stress et de la fatigue, et comment les éviter ;
+la conduite rationnelle : économie de carburant, bruit, entretien du véhicule, environnement ;
+le téléphone au volant ;
+l'entretien et le contrôle technique du véhicule ;
+la conduite à tenir en cas d'accident (protéger, alerter, secourir) et la rédaction d'un constat amiable ;
+les sanctions des infractions, le permis à points, le permis probatoire, la suspension, l'invalidation et l'annulation ;
+la prise en charge du passager et de ses bagages en sécurité.
+Où réviser : nos questions sur l'alcool au volant, le téléphone et le permis probatoire, le guide « Permis à points du chauffeur VTC », et la fiche d'entraînement « Protéger, alerter, secourir ».
+Épreuves D et E : le français et l'anglais du métier
+Ces deux épreuves ne testent pas la littérature : elles testent la langue d'un chauffeur avec son client.
+D, français (30 minutes, coefficient 2, 3 QRC et 7 QCM, toutes sur 2 points) : comprendre un texte de 15 à 20 lignes lié notamment aux transports, puis savoir accueillir le client, comprendre sa demande, l'interroger sur son confort, tenir une conversation neutre et courtoise et prendre congé. Plus de cinq fautes d'orthographe dans l'ensemble des réponses courtes coûtent un point.
+E, anglais (30 minutes, coefficient 1, 20 QCM, niveau A2 du cadre européen commun de référence pour les langues) : accueillir le client, comprendre une demande simple, s'informer de son confort, tenir une conversation très simple pendant le trajet, prendre congé.
+Le niveau A2 est un niveau de base : des phrases courtes sur des sujets familiers. Le référentiel vise des situations de course (accueil, demande simple, confort, conversation, prise de congé), pas la grammaire savante. Pour vous tester : nos fiches d'entraînement « Lire un texte en quatre étapes » et « Nombres, prix, heures ».
+Épreuve F : développement commercial et gestion propre au VTC
+30 minutes, coefficient 3, 4 QRC et 12 QCM. Le référentiel la coupe en deux parties.
+Développement commercial : les principes du marketing (analyse du marché, ciblage de l'offre, compétitivité, prix) ; la mise en valeur de la prestation VTC ; la fidélisation et la prospection de clients ; la communication, notamment sur internet et les outils numériques ; le réseau de partenaires qui apportent des clients (hôtels, entreprises…).
+Gestion propre au VTC : établir un devis et une facture ; calculer un coût de revient en formule simple (le référentiel cite les formules monôme et binôme) ; définir la marge et s'en servir pour fixer un prix de vente.
+C'est l'épreuve où l'on calcule. Une réponse courte de F peut demander un prix de vente à partir d'un coût et d'un taux de marge : il faut savoir poser le calcul. Entraînez-vous avec nos fiches « La formule monôme du coût de revient » et « Marge, taux de marge, taux de marque ». Pour la prospection et les partenaires, voyez le guide « Trouver des clients directs sans plateforme » ; pour la facture, la question « Note de course VTC ».
+Épreuve G : trois thèmes seulement, mais un gros coefficient
+20 minutes durée de l'épreuve G, la plus courte
+8 questions 2 QRC sur 4 points et 6 QCM sur 2 points
+17,6 % de la moyenne écrite (coefficient 3 sur 17)
+L'épreuve G dure 20 minutes et compte 8 questions : 2 QRC sur 4 points et 6 QCM sur 2 points. Avec son coefficient 3, elle fait 17,6 % de la moyenne écrite (3 sur un total de 17). Son programme tient en trois thèmes :
+l'exploitant : l'inscription au registre des VTC et la capacité financière ;
+le véhicule : les conditions de dimensions, de puissance et d'âge, et la signalétique (la vignette) ;
+les documents de la course à établir et à présenter en cas de contrôle.
+Peu de thèmes, mais chaque question vaut cher : une QRC juste rapporte 4 points sur 20. Ici, il faut connaître les chiffres au mot près : les 4 à 9 places conducteur compris (R3122-6), au moins 4 portes, 4,50 m de long, 1,70 m de large et 84 kW, et moins de sept ans sauf véhicule de collection, pour une voiture qui n'est ni hybride ni électrique (arrêté du 26 mars 2015), la capacité financière : être propriétaire du véhicule, le louer pour au moins six mois ou présenter une garantie de 1 500 € par véhicule (R3122-9), l'inscription au registre, la vignette et le justificatif de réservation. Testez-vous avec la fiche « Le justificatif de réservation : sept mentions ».
+Réponses courtes : dans quelles épreuves elles pèsent le plus
+Une QCM se joue sur la reconnaissance : la bonne réponse est sous vos yeux. Une réponse courte demande de retrouver seul une règle, un chiffre ou un calcul. Savoir où sont les réponses courtes dit donc quelles épreuves réviser « par cœur ».
+Part des points de chaque épreuve en réponses courtes
+La moitié des points de l'épreuve A se gagne en réponses courtes ; les épreuves C (sécurité routière) et E (anglais) n'en ont aucune.
+A · Réglementation T3P 5 sur 2 points 10 50 % 30 (coef. 3)
+B · Gestion 2 sur 2 points 4 20 % 8 (coef. 2)
+C · Sécurité routière aucune 0 0 % 0
+D · Français 3 sur 2 points 6 30 % 12 (coef. 2)
+E · Anglais aucune 0 0 % 0
+F · Développement commercial 4 sur 2 points 8 40 % 24 (coef. 3)
+G · Réglementation VTC 2 sur 4 points 8 40 % 24 (coef. 3)
+Total 16   98 sur 340
+Additionnés avec les coefficients, les points des réponses courtes font 98 points pondérés sur 340, soit 28,8 % de la note écrite. Plus de la moitié de ces 98 points (54 points) se trouve dans les seules épreuves A et G : la réglementation, avec ses chiffres, ses délais et ses sanctions.
+Se servir du programme pour réviser
+Le programme sert d'outil de contrôle :
+1. Cochez thème par thème. Reprenez les listes ci-dessus et cochez chaque thème que vous savez expliquer sans notes. Un thème non coché est un trou, même s'il « tombe rarement ».
+2. Ne négligez pas les thèmes larges de l'épreuve A. Les taxis, les deux-roues, le covoiturage et le transport à la demande sont au programme d'un candidat VTC, au moins sous forme de notions.
+3. Apprenez les nombres là où il y a des réponses courtes. En A et en G, une règle à moitié sue ne rapporte rien dans une réponse courte.
+4. Faites les calculs de F à la main. Coût de revient, marge, prix de vente : refaites-les jusqu'à les poser sans hésiter.
+5. Gardez le format en tête. C et E ne sont faites que de QCM, en 30 minutes pour 20 questions : entraînez-vous au rythme d'une question toutes les 1 minute 30.
+Avant de vous inscrire, vérifiez aussi les pièces à fournir et ce qui se passe en cas d'absence. Après l'écrit vient l'épreuve pratique. Et pour mesurer où vous en êtes, notre calcul de la note de l'examen applique le barème officiel à vos notes d'examen blanc.
+Le programme de l'examen VTC est l'annexe I de l'arrêté du 6 avril 2017 (référentiel de connaissances) : sept épreuves écrites, de A à G, dont A à E communes avec l'examen de taxi.
+Depuis le 1er avril 2024 (arrêté du 20 mars 2024), l'épreuve A porte aussi sur les infractions à caractère sexuel ou sexiste, les discriminations de l'article 225-1 du Code pénal et les acteurs de la prévention.
+Les réponses courtes font 98 points pondérés sur 340, soit 28,8 % de la note écrite ; il n'y en a ni en sécurité routière (C) ni en anglais (E).
+
+Sources : Légifrance, arrêté du 6 avril 2017 relatif aux programmes et à l'évaluation des épreuves des examens d'accès aux professions de conducteur de taxi et de conducteur de voiture de transport avec chauffeur, article 2 (en vigueur depuis le 1er avril 2024, modifié par l'arrêté du 20 mars 2024) (https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049335667) ; Légifrance, arrêté du 20 mars 2024 modifiant le programme des épreuves des examens d'accès aux professions de conducteur de taxi, de conducteur de voiture de transport avec chauffeur et de conducteur de véhicule motorisé à deux ou trois roues (NOR TRET2333476A, JO du 28 mars 2024) (https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049331579/2026-02-25) ; Journal officiel du 28 mars 2024, texte 69 : arrêté du 20 mars 2024, annexe 1 (modifications de l'annexe I de l'arrêté du 6 avril 2017), reproduit par la CMA Normandie (https://cma-normandie.fr/wp-content/uploads/2024/04/DECRET-DU-20-MARS-2024-joe_20240328_0074_0069.pdf) ; France compétences, référentiel de compétences et d'évaluation de l'habilitation pour l'accès à la profession de conducteur de VTC (certification du ministère chargé des transports) (https://certifpro.francecompetences.fr/api/fiches/refActivity/21884/310110) ; France compétences, fiche RS5637 « Habilitation pour l'accès à la profession de conducteur de voiture de transport avec chauffeur (VTC) » (https://www.francecompetences.fr/recherche/rs/5637/) ; Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) : places, portes, dimensions, puissance, âge du véhicule, garantie financière (https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr) ; Bpifrance Création, « Voiture de transport avec chauffeur (VTC) : réglementation » (mise à jour le 16 novembre 2026) (https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc) ; Arrêté du 6 avril 2017, articles 1 à 5 : texte recopié de Légifrance dans le wiki du site (vérifié le 25 octobre 2026) (https://revision-vtc.fr/wiki/arrete-6-avril-2017-examen.html).
+
 ### Chauffeur VTC : trouver des clients directs sans plateforme, ce qui est permis, interdit et ce que ça rapporte
 
 Page : https://revision-vtc.fr/dossiers/trouver-clients-directs-chauffeur-vtc-sans-plateforme.html
