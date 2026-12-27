@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Dimanche 27 décembre 2026, 9 h 05 · Question VTC du jour
+
+- Question : « Absent à l'examen VTC : peut-on reporter sa session ou être remboursé ? »
+- Page : https://revision-vtc.fr/questions/2026-12-27-absent-examen-vtc-report-remboursement.html
+- Réponse courte : seulement en cas de force majeure : le candidat demande par écrit le report à sa chambre de métiers, justificatifs à l'appui, au plus tard 7 jours après l'examen ; si elle l'accepte, il passe une session ultérieure sans frais supplémentaires. Une fois le dossier validé, aucun remboursement n'est accordé, sauf force majeure : pour l'absent, le règlement prévoit un report.
+- Nouveau (premier contenu du site sur l'absence à l'examen, fiches A2.4, A2.1) : frais « définitifs » et remboursement seulement avant la validation du dossier (article III.2 du règlement des CMA, version de décembre 2024), procédure de force majeure (7 jours, écrit motivé et justifié, décision de la CMA), trois critères de la force majeure, report demandé 15 jours ouvrés avant la première session et perte de la garantie de 4 mois (articles III.3 et IV.2), fermeture des portes à l'écrit, tableau de six situations, deux exemples datés, précision de la CMA Grand Est (10 € de frais de gestion et 2,50 € d'option SMS non remboursables). Liens vers la question des pièces d'inscription et le guide « Réussir l'examen ».
+- Infographie : chiffres clés (7 jours, 15 jours ouvrés, 4 mois). Script du réel : `reseaux/reels/2026-12-27-absent-examen-vtc-report-remboursement.txt`.
+- Relecture indépendante : 22 affirmations de la page et les dates d'exemple examinées, aucune contredite, une non trouvée (« le règlement est commun aux CMA », remplacée par « le règlement que publie la plateforme d'inscription EXAMENT3P ») ; corrigés à sa demande : réponse courte et « À retenir » précisant que, pour l'absent, le règlement organise un report et non un remboursement ; cas de la CMA Grand Est rattaché au report pour force majeure, « peut demander le remboursement » ; « les résultats de l'épreuve d'admission » et délai de 4 mois qui repart si une pièce est rejetée ; script : accroche « absent » au lieu de « rater » (confusion avec l'échec), perte de la garantie de 4 mois ajoutée au plan 4.
+- Sources lues ce jour : règlement de l'examen des CMA, version de décembre 2024 (exament3p.fr) ; page « Examens Taxi & VTC » de la CMA Grand Est ; guide « Inscription candidats » EXAMENT3P de la CMA Grand Est (mars 2026) ; pour comparaison, règlements de novembre 2021 (artisanat.fr) et du 30 octobre 2019 (CMA PACA), plus anciens et non cités. Non lus : règlement intérieur de la CMA Auvergne-Rhône-Alpes (refusé par l'outil), règlement de la CMA Hauts-de-France (fichier Word illisible).
+- Écartés faute de certitude : règle de retard en minutes (aucune dans le règlement, seule la fermeture des portes est écrite) ; liste d'événements reconnus comme force majeure (aucune) ; objets autorisés en salle (renvoyés aux consignes de la convocation, non lues). Sujets écartés pour doublon : stupéfiants au volant (guide du permis à points, question du casier), âge minimum (question du permis probatoire), coût d'un échec (guide « Réussir l'examen », guide de l'épreuve pratique).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Samedi 26 décembre 2026, 9 h 05 · Question VTC du jour
 
 - Question : « Fonctionnaire : peut-on être chauffeur VTC en plus de son poste ? »

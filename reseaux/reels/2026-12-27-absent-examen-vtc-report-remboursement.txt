@@ -1,0 +1,38 @@
+RÉEL · Absent à l'examen VTC : peut-on reporter sa session ou être remboursé ?
+Page : https://revision-vtc.fr/questions/2026-12-27-absent-examen-vtc-report-remboursement.html
+Durée visée : 35 à 40 secondes
+
+ACCROCHE (0 à 3 s)
+  Texte à l'écran : Absent à l'examen VTC ? Vos frais sont perdus ?
+  Voix : Absent le jour de l'examen VTC : vos frais sont-ils perdus ?
+
+DÉROULÉ
+  Plan 1 (3 à 10 s)
+    Texte à l'écran : Dossier validé = pas de remboursement
+    Voix : Le règlement des chambres de métiers est clair : une fois le dossier validé, aucun remboursement, sauf cas de force majeure.
+  Plan 2 (10 à 18 s)
+    Texte à l'écran : Force majeure : 7 jours pour écrire
+    Voix : Absent pour force majeure ? Écrivez à votre chambre de métiers au plus tard sept jours après l'examen, avec vos justificatifs.
+  Plan 3 (18 à 25 s)
+    Texte à l'écran : Report sans frais, si la CMA accepte
+    Voix : Elle accepte ou refuse le report à une session ultérieure, sans frais supplémentaires. Un simple empêchement ne suffit pas.
+  Plan 4 (25 à 32 s)
+    Texte à l'écran : Prévenez 15 jours ouvrés avant
+    Voix : Vous savez déjà que vous ne viendrez pas à la première session ? Prévenez par écrit au plus tard quinze jours ouvrés avant : une nouvelle date vous sera proposée, mais vous perdez la garantie de 4 mois.
+  Plan 5 (32 à 36 s)
+    Texte à l'écran : Portes fermées = pas d'entrée
+    Voix : Et le jour de l'écrit, personne n'entre après la fermeture des portes.
+
+CHUTE (36 à 40 s)
+  Texte à l'écran : Force majeure : 7 jours, par écrit
+  Voix : À retenir : hors force majeure, rien n'est prévu pour un absent. Réponse complète et sources sur revision-vtc.fr.
+
+LÉGENDE
+  Absent le jour de l'examen VTC : report ou remboursement ? Le règlement des CMA ne prévoit le report qu'en cas de force majeure, sur demande écrite au plus tard 7 jours après l'examen. Les délais et le tableau complet sont sur le site.
+  #examenvtc #chauffeurvtc #vtc #devenirchauffeurvtc #cma #examentaxivtc #permisvtc
+  https://revision-vtc.fr/questions/2026-12-27-absent-examen-vtc-report-remboursement.html
+
+SOURCES
+  - CMA, Règlement de l'examen d'accès aux professions de chauffeur de taxi/VTC/VMDTR (version de décembre 2024), articles III.2, III.3 et IV.2 : https://www.exament3p.fr/media/pdf/cma_reglement_examen_taxi.pdf (consulté le 27 décembre 2026)
+  - CMA Grand Est, Examens Taxi & VTC : https://www.cma-alsace-moselle-grandest.fr/grand-est/examens-taxi-vtc (consultée le 27 décembre 2026)
+  - CMA Grand Est, guide Inscription candidats EXAMENT3P (mars 2026) : https://www.cma-alsace-moselle-grandest.fr/sites/default/files/2026-03/Guide_Inscription_candidats_EXAMENT3P_CMA_GE_0326_V2.pptx.pdf (consulté le 27 décembre 2026)
