@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-28",
+ "slug": "lumineux-taximetre-vtc-interdit",
+ "question": "Lumineux ou taximètre sur une voiture VTC : est-ce autorisé ?",
+ "reponse_courte": "Non. Il est interdit d'utiliser une voiture VTC munie de tout ou partie des équipements spéciaux des taxis de nature à créer une confusion avec un taxi : taximètre, lumineux « taxi », plaque de l'autorisation de stationnement, horodateur (article R3122-7 du Code des transports). Pour l'exploitant, c'est une contravention de 3e classe (article R3124-5).",
+ "sections": [
+  {
+   "titre": "La règle : aucun équipement de taxi qui crée une confusion",
+   "texte": [
+    "L'article R3122-7 du Code des transports tient en une phrase : « Il est interdit d'utiliser une voiture de transport avec chauffeur qui est munie de tout ou partie des équipements spéciaux définis au I de l'article R. 3121-1 de nature à créer une confusion avec un véhicule de taxi. »",
+    "Trois expressions comptent. « Tout ou partie » : il n'est pas nécessaire que la voiture porte tous ces équipements, une partie d'entre eux peut suffire. « Définis au I de l'article R. 3121-1 » : la liste est celle des équipements que le Code impose aux taxis. « De nature à créer une confusion » : le texte vise ce qui peut faire prendre la voiture pour un taxi ; cette condition vaut pour chaque équipement.",
+    "Cette règle complète la différence de fond entre les deux métiers. Seul un taxi, dont le conducteur justifie de l'autorisation de stationnement, peut prendre en charge un client sur la voie publique sans réservation ; le chauffeur VTC ne le peut que s'il justifie d'une réservation préalable (article L3120-2). Ce que risque un VTC qui prend un client sans réservation est expliqué dans la question [Maraude VTC : quelle sanction ?](maraude-vtc-sanction.html)."
+   ]
+  },
+  {
+   "titre": "Les équipements visés, un par un",
+   "texte": [
+    "L'article R3121-1 du Code des transports dresse la liste des équipements spéciaux d'un véhicule affecté à l'activité de taxi. Il les répartit en deux paragraphes, et l'interdiction faite aux VTC ne renvoie qu'au premier, le I.",
+    {
+     "tableau": {
+      "legende": "Équipements spéciaux des taxis (article R3121-1 du Code des transports) et interdiction faite aux VTC (article R3122-7)",
+      "colonnes": [
+       "Équipement du taxi",
+       "Place dans R3121-1",
+       "Sur une voiture VTC"
+      ],
+      "lignes": [
+       [
+        "Compteur horokilométrique homologué, dit « taximètre »",
+        "I, 1°",
+        "Interdit (R3122-7)"
+       ],
+       [
+        "Dispositif extérieur lumineux portant la mention « taxi »",
+        "I, 2°",
+        "Interdit (R3122-7)"
+       ],
+       [
+        "Plaque fixée au véhicule et visible de l'extérieur, avec le numéro de l'autorisation de stationnement et son ressort géographique",
+        "I, 3°",
+        "Interdit (R3122-7)"
+       ],
+       [
+        "Appareil horodateur homologué, sauf si le taximètre en remplit la fonction",
+        "I, 4°",
+        "Interdit (R3122-7)"
+       ],
+       [
+        "Imprimante connectée au taximètre, qui édite la note",
+        "II, 1°",
+        "Hors de la liste visée par R3122-7"
+       ],
+       [
+        "Terminal de paiement électronique, en état de fonctionnement et visible",
+        "II, 2°",
+        "Hors de la liste visée par R3122-7"
+       ]
+      ]
+     }
+    },
+    "**Piège de lecture** : la règle n'interdit pas « tout ce qu'a un taxi ». L'article R3122-7 renvoie seulement au I de l'article R3121-1, c'est-à-dire aux quatre équipements de la première partie du tableau. L'imprimante et le terminal de paiement, que le II impose aux taxis, ne figurent pas dans cette liste. L'imprimante, elle, est reliée au taximètre, qui est interdit.",
+    "Les deux dernières lignes ne valent pas autorisation générale : le tableau dit seulement ce que vise l'article R3122-7, pas les autres règles qui peuvent s'appliquer à un équipement. Pour les quatre premières, l'interdiction porte sur l'équipement « de nature à créer une confusion avec un véhicule de taxi »."
+   ]
+  },
+  {
+   "titre": "Le signe distinctif du VTC : la vignette",
+   "texte": [
+    "À la place des équipements du taxi, la voiture VTC porte son propre signe. L'article R3122-8 du Code des transports impose aux voitures de transport avec chauffeur une « signalétique distinctive », définie par arrêté du ministre chargé des transports et délivrée par l'Imprimerie nationale. L'arrêté du 6 avril 2017 la définit : la signalétique définitive comprend deux vignettes autocollantes (article 1).",
+    "La situation est donc inversée. Le taxi doit avoir son lumineux et son taximètre ; le VTC ne peut pas être utilisé avec, mais doit porter sa signalétique. Utiliser une VTC sans cette signalétique, ou avec une signalétique utilisée dans des conditions non conformes, est puni pour l'exploitant de l'amende des contraventions de la 4e classe (article R3124-6). L'endroit exact où coller les vignettes est détaillé dans la question [Vignette VTC : où la coller ?](vignette-vtc-ou-la-coller.html)."
+   ]
+  },
+  {
+   "titre": "La sanction : une contravention de 3e classe pour l'exploitant",
+   "texte": [
+    "L'article R3124-5 du Code des transports punit de l'amende prévue pour les contraventions de la troisième classe deux faits :",
+    "1. exercer l'activité d'exploitant de VTC avec des véhicules non conformes aux caractéristiques prévues à l'article R3122-6 (nombre de places, dimensions, puissance, ancienneté) ;",
+    "2. « l'utilisation, par l'exploitant de voitures de transport avec chauffeur, à bord de ses véhicules, de l'un des équipements propres aux taxis énumérés au I de l'article R. 3122-7 ».",
+    "Le renvoi de ce second point est écrit tel quel dans le texte, alors que l'article R3122-7 ne comporte pas de I : c'est l'article R3122-7 qui renvoie lui-même à la liste du I de l'article R3121-1. Le texte ne précise pas davantage ce renvoi.",
+    "La personne visée est l'exploitant, c'est-à-dire celui qui met à la disposition de ses clients une ou plusieurs voitures de transport avec chauffeur (article L3122-1).",
+    "Le montant maximal de l'amende de chaque classe de contravention et les autres sanctions d'un contrôle sont rassemblés dans le guide [Contrôle d'un chauffeur VTC : documents, amendes et sanctions](../dossiers/controle-chauffeur-vtc-documents-amendes-sanctions.html)."
+   ]
+  },
+  {
+   "titre": "Trois cas concrets",
+   "texte": [
+    "**Cas 1.** Un chauffeur VTC achète une berline d'occasion qui a servi de taxi. Le lumineux « taxi » est encore sur le toit, le taximètre dans l'habitacle. Tant que ces équipements restent sur la voiture, elle est munie d'équipements spéciaux définis au I de l'article R3121-1 qui peuvent la faire prendre pour un taxi : l'article R3122-7 interdit de l'utiliser en VTC.",
+    "**Cas 2.** Un chauffeur VTC installe un terminal de paiement par carte bancaire pour ses clients. Le terminal de paiement électronique figure au II de l'article R3121-1, pas au I : il ne fait pas partie de la liste à laquelle renvoie l'article R3122-7.",
+    "**Cas 3.** Une voiture VTC porte ses deux vignettes définitives et aucun équipement de taxi. Elle répond à la fois à l'article R3122-8 (signalétique) et à l'article R3122-7 (aucun équipement de taxi)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Il est interdit d'utiliser une voiture VTC munie de tout ou partie des équipements spéciaux des taxis listés au I de l'article R3121-1 de nature à créer une confusion avec un taxi : taximètre, lumineux « taxi », plaque de l'autorisation de stationnement, horodateur.",
+  "L'interdiction de l'article R3122-7 ne vise que le I de l'article R3121-1 : l'imprimante et le terminal de paiement électronique, imposés aux taxis par le II, ne sont pas dans cette liste.",
+  "L'article R3124-5 punit d'une contravention de 3e classe l'utilisation, par l'exploitant, d'équipements propres aux taxis à bord de ses VTC ; utiliser une VTC sans sa signalétique (les vignettes) est, pour lui, une contravention de 4e classe (article R3124-6)."
+ ],
+ "wiki": [
+  "r3122-7",
+  "r3124-5",
+  "r3122-8",
+  "r3124-6",
+  "l3120-2",
+  "l3122-1",
+  "arrete-6-avril-2017-signaletique"
+ ],
+ "fiches": [
+  [
+   "G3.2",
+   "Rien qui ressemble à un taxi"
+  ],
+  [
+   "G3.1",
+   "Les deux vignettes : où, quoi, comment"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, articles R3122-6, R3122-7, R3122-8, R3124-5, R3124-6, L3120-2 et L3122-1, et arrêté du 6 avril 2017 relatif à la signalétique des VTC (article 1) : textes recopiés de Légifrance dans le wiki du site, comparés à Légifrance par la veille du 23 décembre 2026",
+   "url": "https://revision-vtc.fr/wiki/r3122-7.html",
+   "date": "consulté le 28 décembre 2026"
+  },
+  {
+   "nom": "Ministère chargé des transports (DGITM), « Recueil des textes applicables au transport public particulier de personnes », mis à jour le 7 janvier 2020 : articles R3121-1 (I et II), R3122-7, R3122-8, R3124-5 et R3124-6",
+   "url": "https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf",
+   "date": "consulté le 28 décembre 2026"
+  },
+  {
+   "nom": "Bpifrance Création, « Taxi - Réglementation » (dernière mise à jour le 3 septembre 2026) : équipements obligatoires du taxi, d'après l'article R3121-1",
+   "url": "https://bpifrance-creation.fr/activites-reglementees/taxi",
+   "date": "consulté le 28 décembre 2026"
+  },
+  {
+   "nom": "DGCCRF, fiche pratique « Taxi : comprendre les tarifs réglementés » (8 juin 2026) : taximètre, lumineux « taxi », imprimante et terminal de paiement du taxi",
+   "url": "https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Taxi",
+   "date": "consulté le 28 décembre 2026"
+  }
+ ],
+ "verifie": "28 décembre 2026"
+}

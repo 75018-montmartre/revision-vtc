@@ -6,6 +6,20 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 28 décembre 2026, 9 h 09 · Question VTC du jour
+
+- Question : « Lumineux ou taximètre sur une voiture VTC : est-ce autorisé ? »
+- Page : https://revision-vtc.fr/questions/2026-12-28-lumineux-taximetre-vtc-interdit.html
+- Réponse courte : non. Il est interdit d'utiliser une voiture VTC munie de tout ou partie des équipements spéciaux des taxis de nature à créer une confusion avec un taxi : taximètre, lumineux « taxi », plaque de l'autorisation de stationnement, horodateur (article R3122-7 du Code des transports). Pour l'exploitant, c'est une contravention de 3e classe (article R3124-5).
+- Nouveau (premier contenu du site sur R3122-7, fiches G3.2, G3.1) : lecture des trois expressions de R3122-7, tableau des six équipements de l'article R3121-1 (I : taximètre, lumineux, plaque, horodateur, visés ; II : imprimante et terminal de paiement, hors de la liste visée), piège de lecture, signalétique du VTC en contrepoint (R3122-8, arrêté du 6 avril 2017, R3124-6), sanction de R3124-5 et son renvoi au « I de l'article R. 3122-7 » signalé tel qu'il est écrit, trois cas concrets. Liens vers les questions « Maraude VTC » et « Vignette VTC » et le guide du contrôle.
+- Infographie : non (un seul chiffre utile, la classe de contravention ; un tableau à la place). Script du réel : `reseaux/reels/2026-12-28-lumineux-taximetre-vtc-interdit.txt`.
+- Relecture indépendante : 31 affirmations de la page et du script examinées, aucune contredite, 2 non trouvées dans les sources citées (« vignettes », « deux vignettes » : arrêté du 6 avril 2017 ajouté aux sources) ; corrigés à sa demande : citation complète du second point de R3124-5 et renvoi signalé, « il est interdit d'utiliser une VTC munie de » au lieu de « ne doit être munie », « une partie peut suffire » au lieu de « un seul suffit » (réel), « un taxi, dont le conducteur justifie de l'autorisation de stationnement » au lieu de « le titulaire », condition de confusion rappelée sous le tableau, fiche DGCCRF limitée à ce qu'elle dit, « vignettes définitives » ; contre-relecture : rien à signaler.
+- Sources lues ce jour : recueil DGITM du T3P (7 janvier 2020 : R3121-1, R3122-7, R3122-8, R3124-5, R3124-6) ; Bpifrance Création, « Taxi - Réglementation » (3 septembre 2026) ; DGCCRF, fiche Taxi (8 juin 2026) ; service-public F22127 (vérifiée le 13 août 2026, lue par le relecteur) ; textes du wiki (comparés à Légifrance par la veille du 23 décembre 2026). Non lus : Légifrance (R3121-1, R3122-8, Code pénal 131-13 : « client_error »), page du ministère des transports (inaccessible), copies préfectorales (maintenance).
+- Écarté faute de certitude : montant maximal de l'amende de 3e classe (450 € lu seulement dans une copie de 2017 de la fiche F32803 et un dictionnaire juridique ; version en vigueur de l'article 131-13 non lue) : renvoi au guide du contrôle ; amende forfaitaire des contraventions du Code des transports. Sujets écartés pour doublon : carte VTC perdue ou volée (guide de la carte VTC), animaux (question du chien guide), ceinture du client (question du siège auto).
+- À vérifier quand Légifrance sera lisible : répartition I / II de l'article R3121-1 en vigueur (lue dans le recueil de 2020, liste concordante avec Bpifrance 2026).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 28 décembre 2026, 7 h 43 · Actualité VTC n° 13 (tâche du lundi)
 
 - Page : https://revision-vtc.fr/actualite/2026-12-28.html

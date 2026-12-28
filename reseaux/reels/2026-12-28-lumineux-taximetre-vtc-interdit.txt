@@ -1,0 +1,39 @@
+RÉEL · Lumineux ou taximètre sur une voiture VTC : est-ce autorisé ?
+Page : https://revision-vtc.fr/questions/2026-12-28-lumineux-taximetre-vtc-interdit.html
+Durée visée : 35 à 40 secondes
+
+ACCROCHE (0 à 3 s)
+  Texte à l'écran : Un lumineux taxi sur une VTC ?
+  Voix : Lumineux ou taximètre sur une voiture VTC : c'est permis ?
+
+DÉROULÉ
+  Plan 1 (3 à 10 s)
+    Texte à l'écran : Non : article R3122-7
+    Voix : Non. L'article R3122-7 du Code des transports interdit d'utiliser une VTC munie d'équipements spéciaux des taxis de nature à créer une confusion avec un taxi.
+  Plan 2 (10 à 18 s)
+    Texte à l'écran : Taximètre, lumineux, plaque, horodateur
+    Voix : Sont visés les quatre équipements du I de l'article R3121-1 : taximètre, lumineux « taxi », plaque de l'autorisation de stationnement et horodateur.
+  Plan 3 (18 à 25 s)
+    Texte à l'écran : Une partie peut suffire
+    Voix : Le texte dit « tout ou partie » : pas besoin de tous les avoir, s'ils peuvent faire croire à un taxi. Exemple : un ancien taxi racheté avec son lumineux encore sur le toit.
+  Plan 4 (25 à 32 s)
+    Texte à l'écran : Terminal de paiement : hors liste
+    Voix : Piège de lecture : le terminal de paiement et l'imprimante sont au II de l'article. Ils ne sont pas dans la liste visée par R3122-7.
+  Plan 5 (32 à 36 s)
+    Texte à l'écran : Le signe du VTC : la vignette
+    Voix : Le signe distinctif du VTC, c'est sa signalétique : les vignettes VTC.
+
+CHUTE (36 à 40 s)
+  Texte à l'écran : Équipement de taxi : 3e classe
+  Voix : À retenir : pour l'exploitant, utiliser à bord un équipement propre aux taxis, c'est une contravention de 3e classe. Réponse complète et sources sur revision-vtc.fr.
+
+LÉGENDE
+  Il est interdit d'utiliser une voiture VTC munie d'équipements de taxi qui pourraient la faire confondre avec un taxi : taximètre, lumineux, plaque de l'autorisation de stationnement, horodateur. Le tableau complet, avec ce que le texte ne vise pas, est sur le site.
+  #examenvtc #chauffeurvtc #vtc #devenirchauffeurvtc #taxi #codedestransports #examentaxivtc
+  https://revision-vtc.fr/questions/2026-12-28-lumineux-taximetre-vtc-interdit.html
+
+SOURCES
+  - Code des transports, articles R3122-7, R3122-8, R3124-5, R3124-6, L3120-2 et L3122-1, et arrêté du 6 avril 2017 (textes de Légifrance recopiés dans le wiki du site, comparés à Légifrance le 23 décembre 2026) : https://revision-vtc.fr/wiki/r3122-7.html (consulté le 28 décembre 2026)
+  - DGITM, Recueil des textes applicables au transport public particulier de personnes (mis à jour le 7 janvier 2020), articles R3121-1, R3122-7, R3122-8, R3124-5, R3124-6 : https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf (consulté le 28 décembre 2026)
+  - Bpifrance Création, Taxi - Réglementation (mise à jour le 3 septembre 2026) : https://bpifrance-creation.fr/activites-reglementees/taxi (consulté le 28 décembre 2026)
+  - DGCCRF, Taxi : comprendre les tarifs réglementés (8 juin 2026) : https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Taxi (consulté le 28 décembre 2026)
