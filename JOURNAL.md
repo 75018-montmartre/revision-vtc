@@ -6,6 +6,18 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Lundi 28 décembre 2026, 7 h 43 · Actualité VTC n° 13 (tâche du lundi)
+
+- Page : https://revision-vtc.fr/actualite/2026-12-28.html
+- Titre : « Précompte des cotisations VTC : décret publié, examen VTC à 246 € au 1er janvier 2027 »
+- Textes officiels : décret n° 2026-1213 du 18 décembre 2026 (JO du 20 décembre 2026) sur le prélèvement des cotisations des micro-entrepreneurs par les plateformes, applicable au chiffre d'affaires réalisé à compter du 1er janvier 2027 ; reversement à l'Urssaf au plus tard le 10 du mois suivant (deux analyses concordantes). Texte non repéré dans le numéro du 21 décembre 2026. Infographie : flux.
+- Textes officiels : aucun autre texte VTC repéré au JO du 22 au 28 décembre 2026 (sommaires Légifrance illisibles, recherches par mots-clés).
+- Examen : tarifs au 1er janvier 2027 (complet 246 €, admission seule 120 €), écrits du 23 février et du 30 mars 2027, dates limites en Bretagne, Hauts-de-France, Occitanie, mise à jour CMA Île-de-France du 22 décembre 2026. Infographie : chiffres clés.
+- Cotisations et statut : lois de finances et de financement de la sécurité sociale pour 2027 non promulguées au 27 décembre 2026, Conseil constitutionnel saisi le 21 décembre 2026 (n° 2026-918 DC et 2026-919 DC) ; recours lus sans lien avec la couverture accidents du travail des VTC.
+- Simulateur : prix des carburants à jour (26 décembre 2026, mise à jour automatique).
+- Règle du livre : aucune modifiée.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Dimanche 27 décembre 2026, 10 h 39 · Article n° 30 (tâche tous les deux jours)
 
 - Titre : « Programme de l'examen VTC : ce qu'il faut réviser pour chacune des 7 épreuves écrites (A à G) »

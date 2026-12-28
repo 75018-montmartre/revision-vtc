@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-28",
+  "numero": 13,
+  "titre": "Précompte des cotisations VTC : décret publié, examen VTC à 246 € au 1er janvier 2027",
+  "periode": "du 22 au 28 décembre 2026",
+  "a_retenir": [
+    "Le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre 2026, organise le prélèvement des cotisations des micro-entrepreneurs par les plateformes sur le chiffre d'affaires réalisé à compter du 1er janvier 2027.",
+    "Au 1er janvier 2027, l'examen VTC complet passe de 241 € à 246 € ; les prochains écrits ont lieu le 23 février et le 30 mars 2027.",
+    "Au 27 décembre 2026, les lois de finances et de financement de la sécurité sociale pour 2027 n'étaient pas promulguées : le Conseil constitutionnel les examine depuis le 21 décembre 2026."
+  ],
+  "rubriques": [
+    {
+      "titre": "Textes officiels",
+      "breves": [
+        {
+          "titre": "Précompte des cotisations VTC : le décret d'application est publié au Journal officiel du 20 décembre 2026",
+          "texte": [
+            "Le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre 2026, fixe les modalités du prélèvement des cotisations sociales des micro-entrepreneurs par les plateformes numériques. Il s'applique au chiffre d'affaires réalisé à compter du 1er janvier 2027. Notre numéro du 21 décembre 2026 ne l'avait pas repéré.",
+            "Selon deux analyses concordantes, la plateforme retient les cotisations sur chaque somme versée, puis les déclare et les reverse à l'Urssaf au plus tard le 10 du mois suivant. Le chauffeur déclare toujours lui-même ses courses hors plateforme. Ce précompte n'est pas le prélèvement à la source de l'impôt sur le revenu.",
+            {
+              "flux": {
+                "titre": "Qui verse les cotisations à l'Urssaf à partir du 1er janvier 2027",
+                "lecture": "Pour les courses payées par une application, c'est elle qui verse vos cotisations à l'Urssaf ; pour vos clients directs, rien ne change.",
+                "etats": [
+                  {
+                    "quand": "Courses faites jusqu'au 31 décembre 2026",
+                    "liens": [
+                      ["L'application", "Vous", "vous verse le prix des courses"],
+                      ["Vous", "Urssaf", "vous déclarez votre chiffre d'affaires et payez vos cotisations"]
+                    ]
+                  },
+                  {
+                    "quand": "Courses faites à partir du 1er janvier 2027",
+                    "nouveau": true,
+                    "liens": [
+                      ["L'application", "Vous", "vous verse le prix des courses, diminué des cotisations"],
+                      ["L'application", "Urssaf", "déclare et reverse les cotisations au plus tard le 10 du mois suivant"],
+                      ["Vous", "Urssaf", "vous déclarez et payez les cotisations de vos courses hors plateforme"]
+                    ]
+                  }
+                ],
+                "alerte": "Ce n'est pas le prélèvement à la source de l'impôt sur le revenu.",
+                "source": "Décret n° 2026-1213 du 18 décembre 2026 (Légifrance) ; LégiFiscal, 24 décembre 2026 ; Juriguide, 21 décembre 2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "nom": "Légifrance, décret n° 2026-1213 du 18 décembre 2026 relatif aux modalités de mise en œuvre du prélèvement direct par les plateformes numériques des cotisations et contributions sociales dues par les micro-entrepreneurs",
+              "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+              "date": "Journal officiel du 20 décembre 2026"
+            },
+            {
+              "nom": "LawPlayer (reproduction de la base Légifrance), décret n° 2026-1213, article 5 (entrée en vigueur)",
+              "url": "https://lawplayer.com/fr/article/LEGITEXT000055300786/LEGIARTI000055300814",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "UNSA, « Quoi de neuf au Journal officiel du 20 décembre 2026 ? »",
+              "url": "https://www.unsa.org/veille_jo/quoi-de-neuf-au-journal-officiel-du-20-decembre-2026/",
+              "date": "20 décembre 2026"
+            },
+            {
+              "nom": "LégiFiscal, « Micro-entrepreneurs : les plateformes prélèveront les cotisations sociales dès le 1er janvier 2027 »",
+              "url": "https://www.legifiscal.fr/actualites-fiscales/4805-micro-entrepreneurs-plateformes-preleveront-cotisations-sociales-1er-janvier-2027.html",
+              "date": "24 décembre 2026"
+            },
+            {
+              "nom": "Juriguide, « Micro-entrepreneurs : comment les plateformes prélèveront les cotisations en 2027 »",
+              "url": "https://www.juriguide.com/2026/12/21/micro-entrepreneurs-plateformes-prelevement-cotisations-janvier-2027/",
+              "date": "21 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Précompte des cotisations au 1er janvier 2027",
+              "url": "https://revision-vtc.fr/dossiers/precompte-cotisations-vtc-plateformes-2027.html",
+              "date": "guide"
+            }
+          ]
+        },
+        {
+          "titre": "Aucun autre texte VTC repéré au Journal officiel du 22 au 28 décembre 2026",
+          "texte": [
+            "Aucun nouveau décret ni arrêté propre aux VTC n'a été repéré au Journal officiel du 22 au 28 décembre 2026. Rien ne change sur l'accès au métier, le registre ou la réservation préalable.",
+            "Limite de cette vérification : les sommaires de Légifrance n'ont pas pu être ouverts. Nous avons fait des recherches par mots-clés et lu un relevé partiel du Journal officiel, arrêté au 20 décembre 2026."
+          ],
+          "sources": [
+            {
+              "nom": "FODGAC, relevés du Journal officiel (sélection)",
+              "url": "https://fodgac.fr/espace-commun/jorf/",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Réglementation VTC : les textes du métier",
+              "url": "https://revision-vtc.fr/wiki/index.html",
+              "date": "wiki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Examen",
+      "breves": [
+        {
+          "titre": "Examen VTC 2027 : 246 € au 1er janvier, écrits le 23 février et le 30 mars 2027",
+          "texte": [
+            "Au 1er janvier 2027, l'examen VTC complet passe de 241 € à 246 €, et l'épreuve d'admission seule de 118 € à 120 €, selon les chambres de métiers d'Île-de-France, de Bretagne et des Hauts-de-France. Le calendrier national 2027 prévoit des écrits le 23 février 2027 et le 30 mars 2027.",
+            {
+              "chiffres": {
+                "items": [
+                  {"valeur": "246 €", "texte": "examen complet en 2027 (241 € en 2026)"},
+                  {"valeur": "120 €", "texte": "épreuve d'admission seule en 2027"},
+                  {"valeur": "23 février 2027", "texte": "écrit d'admissibilité"},
+                  {"valeur": "30 mars 2027", "texte": "écrit d'admissibilité suivant"}
+                ],
+                "source": "CMA Île-de-France, Bretagne et Hauts-de-France ; calendrier national 2027 (CMA France), consultés le 28 décembre 2026"
+              }
+            },
+            "Dates limites relevées : 2 février 2027 en Bretagne pour février ; 26 février 2027 à 12 h dans les Hauts-de-France, 2 mars 2027 en Bretagne et 12 mars 2027 à 12 h en Occitanie pour mars. En Île-de-France, janvier est clos, février et mars sont ouverts (mise à jour du 22 décembre 2026). Ces calendriers restent prévisionnels."
+          ],
+          "sources": [
+            {
+              "nom": "CMA Île-de-France, examen T3P taxi, VTC, VMDTR",
+              "url": "https://www.cma-idf.fr/outils/examen-t3p-taxi-vtc-vmdtr",
+              "date": "mis à jour le 22 décembre 2026"
+            },
+            {
+              "nom": "CMA Bretagne, examens taxi et VTC, calendrier et tarifs 2027",
+              "url": "https://www.cma-bretagne.fr/se-former/examens-taxi-et-vtc/",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "CMA Hauts-de-France, examen taxi et VTC, calendrier 2027",
+              "url": "https://www.cma-hautsdefrance.fr/examen-taxi-et-vtc/",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "CMA Occitanie, calendrier prévisionnel des examens taxi et VTC 2027",
+              "url": "https://www.cma-occitanie.fr/examens-taxi-vtc",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "CMA Pays de la Loire, examen taxi et VTC (tarifs au 1er janvier 2027)",
+              "url": "https://www.artisanatpaysdelaloire.fr/article/examen-taxi-vtc",
+              "date": "mis à jour le 18 décembre 2026"
+            },
+            {
+              "nom": "CMA France (artisanat.fr), examens taxi, VTC et VMDTR : calendriers nationaux",
+              "url": "https://www.artisanat.fr/nous-connaitre/vous-accompagner/examens-taxi-vtc-vmdtr",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Absent à l'examen VTC : peut-on reporter sa session ou être remboursé ?",
+              "url": "https://revision-vtc.fr/questions/2026-12-27-absent-examen-vtc-report-remboursement.html",
+              "date": "27 décembre 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Cotisations et statut",
+      "breves": [
+        {
+          "titre": "Budget 2027 : les deux lois devant le Conseil constitutionnel, pas encore promulguées au 27 décembre 2026",
+          "texte": [
+            "Au 27 décembre 2026, ni la loi de finances ni la loi de financement de la sécurité sociale pour 2027 n'étaient promulguées. Le Conseil constitutionnel est saisi des deux textes depuis le 21 décembre 2026 (affaires n° 2026-918 DC et n° 2026-919 DC). Aucune date de décision n'est officiellement annoncée.",
+            "Les recours que nous avons lus visent surtout des mesures de santé et de prestations familiales (articles 34, 53 et 64 de la loi de financement). Aucun ne vise la future couverture des chauffeurs VTC des plateformes contre les accidents du travail. Le nouveau barème de l'impôt sur le revenu attend la promulgation."
+          ],
+          "sources": [
+            {
+              "nom": "Conseil constitutionnel, saisine des sénateurs sur la loi de financement de la sécurité sociale pour 2027 (n° 2026-918 DC)",
+              "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinesen.pdf",
+              "date": "21 décembre 2026"
+            },
+            {
+              "nom": "Conseil constitutionnel, saisine des députés socialistes (n° 2026-918 DC)",
+              "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinedep-2.pdf",
+              "date": "21 décembre 2026"
+            },
+            {
+              "nom": "Conseil constitutionnel, actualités : saisines du 21 décembre 2026 (affaires en instance)",
+              "url": "https://www.conseil-constitutionnel.fr/actualites/saisine-plf-2026",
+              "date": "consulté le 28 décembre 2026"
+            },
+            {
+              "nom": "Vie-publique, PLFSS pour 2027 (promulgation à venir)",
+              "url": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027",
+              "date": "mis à jour le 22 décembre 2026"
+            },
+            {
+              "nom": "PolitiqueMatin, « Budget de la Sécurité sociale 2027 : trois recours, que contestent les parlementaires ? »",
+              "url": "https://www.politiquematin.fr/budget-securite-sociale-2027-trois-saisines-conseil-constitutionnel",
+              "date": "23 décembre 2026"
+            },
+            {
+              "nom": "LégiFiscal, « Loi de finances 2027 : 6 saisines du Conseil constitutionnel »",
+              "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html",
+              "date": "22 décembre 2026"
+            },
+            {
+              "nom": "revision-vtc.fr, Protection sociale du chauffeur VTC indépendant",
+              "url": "https://revision-vtc.fr/dossiers/protection-sociale-chauffeur-vtc-independant.html",
+              "date": "guide"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "impact_livre": [
+    "Aucune règle du livre ne change au 28 décembre 2026.",
+    "Précompte (fiches B5.2 à B5.4) : le décret d'application est publié ; la date du 1er janvier 2027 est confirmée. Le chauffeur déclare toujours lui-même ses courses hors plateforme.",
+    "Examen (fiches A2.1 et A2.4) : le tarif de l'examen complet passe à 246 € au 1er janvier 2027 ; vérifiez le tarif et la date limite auprès de votre chambre de métiers.",
+    "Accidents du travail (fiche A8.1) et impôt sur le revenu (fiches B4.1 et B4.2) : rien ne s'applique tant que les deux lois budgétaires ne sont pas promulguées."
+  ],
+  "verifie": "28 décembre 2026"
+}
