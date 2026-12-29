@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-29",
+  "slug": "examen-vtc-handicap-amenagement-epreuves",
+  "domaine": "X",
+  "question": "Examen VTC et handicap : quels aménagements, et comment les demander ?",
+  "reponse_courte": "Le candidat obtient l'avis d'un médecin désigné par la CDAPH, puis l'envoie à sa chambre de métiers avec sa demande d'aménagement, au plus tard un mois avant les épreuves ; la CMA décide des aménagements et lui notifie sa décision. Le règlement de l'examen (version de décembre 2024) ne prévoit aucun tiers temps automatique.",
+  "sections": [
+    {
+      "titre": "Ce que dit le règlement de l'examen",
+      "texte": [
+        "L'examen VTC est organisé par les chambres de métiers et de l'artisanat (CMA). Leur règlement de l'examen, dans sa version de décembre 2024, consacre un article entier aux candidats en situation de handicap : l'article VIII.",
+        "Il prévoit trois étapes. Le candidat qui souhaite bénéficier d'un aménagement des conditions d'examen adresse d'abord une demande à l'un des **médecins désignés par la Commission des droits et de l'autonomie des personnes handicapées (CDAPH)** territorialement compétente, pour que soient évalués sa situation de handicap et ses besoins d'aménagement pour l'examen.",
+        {
+          "flux": {
+            "titre": "Aménagement de l'examen VTC : qui fait quoi",
+            "lecture": "Le candidat fait deux démarches : l'avis du médecin désigné par la CDAPH, puis la demande à la CMA avec cet avis, au plus tard un mois avant les épreuves. C'est la CMA qui décide.",
+            "etats": [
+              {
+                "quand": "Avant l'examen, le candidat en situation de handicap souhaite un aménagement",
+                "nouveau": true,
+                "liens": [
+                  [
+                    "Le candidat",
+                    "Un médecin désigné par la CDAPH",
+                    "il lui adresse une demande, pour que soient évalués sa situation de handicap et ses besoins d'aménagement"
+                  ],
+                  [
+                    "Le candidat",
+                    "La CMA",
+                    "il lui transmet, au plus tard un mois avant les épreuves, sa demande d'aménagement assortie de l'avis du médecin"
+                  ],
+                  [
+                    "La CMA",
+                    "Le candidat",
+                    "elle décide des aménagements ou des adaptations d'épreuves en se fondant sur l'avis, et lui notifie sa décision"
+                  ]
+                ]
+              }
+            ],
+            "alerte": "Lors de l'épreuve pratique, il appartient au candidat de présenter un véhicule adapté à son handicap.",
+            "source": "Règlement de l'examen des CMA (version de décembre 2024), article VIII"
+          }
+        },
+        "Il transmet ensuite à la CMA, **au plus tard un mois avant le déroulement des épreuves**, une demande d'aménagement des conditions de déroulement de ces épreuves, **assortie de l'avis du médecin** désigné par la CDAPH.",
+        "Enfin, la CMA décide des aménagements ou des adaptations d'épreuves en se fondant sur cet avis, et notifie sa décision au candidat. Le règlement ne fixe pas de délai pour cette décision."
+      ]
+    },
+    {
+      "titre": "Pas de tiers temps automatique : l'erreur des anciennes versions",
+      "texte": [
+        "**Piège de lecture** : une ancienne version du règlement, datée du 30 octobre 2019 (date en pied de page) et encore en ligne sur le site d'une chambre régionale, prévoyait, pour les candidats atteints d'un handicap « physique, moteur ou sensoriel », une majoration d'un tiers du temps prévu pour chaque épreuve d'admissibilité, si une attestation médicale le prescrivait.",
+        "Ce n'est plus la règle. Dans les versions de novembre 2021 et de décembre 2024, le règlement ne cite plus de tiers temps ni aucun autre aménagement chiffré : il renvoie à l'avis d'un médecin désigné par la CDAPH, et c'est la CMA qui décide, au cas par cas. Autre différence : la version de 2019 ne visait que les épreuves d'admissibilité (l'écrit), alors que celle de décembre 2024 parle des aménagements ou adaptations « d'épreuves » sans les limiter à l'écrit, et vise expressément l'épreuve pratique.",
+        {
+          "tableau": {
+            "legende": "Candidats en situation de handicap : ce que prévoient les versions successives du règlement de l'examen taxi, VTC et VMDTR des CMA",
+            "colonnes": [
+              "Point",
+              "Version du 30 octobre 2019",
+              "Version de novembre 2021",
+              "Version de décembre 2024"
+            ],
+            "lignes": [
+              [
+                "Qui évalue les besoins",
+                "Une attestation médicale",
+                "Un médecin désigné par la CDAPH",
+                "Un médecin désigné par la CDAPH"
+              ],
+              [
+                "Délai pour demander",
+                "Aucun délai écrit",
+                "Au plus tard un mois avant les épreuves",
+                "Au plus tard un mois avant les épreuves"
+              ],
+              [
+                "Aménagement prévu par le texte",
+                "Un tiers de temps en plus pour chaque épreuve d'admissibilité",
+                "Décidé par la chambre d'après l'avis du médecin",
+                "Décidé par la CMA d'après l'avis du médecin"
+              ],
+              [
+                "Véhicule de l'épreuve pratique",
+                "Rien d'écrit",
+                "Rien d'écrit",
+                "Le candidat présente un véhicule adapté à son handicap"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le calendrier : n'attendez pas la convocation",
+      "texte": [
+        "Le délai d'un mois se compte avant les épreuves. Or la convocation aux épreuves écrites peut n'arriver que 7 jours avant la date de l'examen : le règlement prévoit qu'elle est envoyée « au plus tard 7 jours avant » (article IV.2) ; pour l'épreuve pratique, c'est au plus tard 3 jours avant la session (article V.1). Si vous attendez la convocation pour faire la demande, vous risquez d'être hors délai.",
+        "**Exemple** : vous visez une session écrite le mardi 23 février 2027. Votre demande, avec l'avis du médecin, doit être transmise à la CMA au plus tard un mois avant : un mois avant le 23 février, c'est le samedi 23 janvier 2027, n'attendez pas ce jour-là. Commencez les démarches dès l'inscription : le règlement ne fixe aucun délai au médecin pour rendre son avis.",
+        "Sur la plateforme d'inscription EXAMENT3P, le guide de la CMA Grand Est publié en mars 2026 indique, à l'étape des données personnelles : « Cocher la case si vous êtes en situation d'handicap. » Cette case signale votre situation ; elle ne remplace pas la demande accompagnée de l'avis du médecin, que le règlement exige."
+      ]
+    },
+    {
+      "titre": "L'épreuve pratique : c'est vous qui apportez le véhicule adapté",
+      "texte": [
+        "Pour l'épreuve pratique, c'est le candidat VTC qui fournit le véhicule : le sien, un véhicule loué ou celui que son centre de formation met à disposition. Le règlement (article V.1) exige un véhicule assuré, à jour de son contrôle technique, équipé de double commande et de doubles rétroviseurs intérieurs et extérieurs, avec quatre portières ; il peut ne pas correspondre aux normes de l'arrêté du 26 mars 2015 sur les véhicules VTC.",
+        "L'article VIII ajoute que, lors de l'épreuve pratique, « il appartient au candidat de présenter un véhicule adapté à son handicap ». Le règlement ne dit pas quelles adaptations sont admises ni comment elles se combinent avec la double commande : posez la question à votre CMA, par écrit, avant de réserver ou de louer le véhicule.",
+        "Le déroulé de l'épreuve, la grille de notation et les papiers à apporter sont détaillés dans [Épreuve pratique de l'examen VTC : déroulé étape par étape](../dossiers/epreuve-pratique-examen-vtc.html)."
+      ]
+    },
+    {
+      "titre": "Les démarches, dans l'ordre",
+      "texte": [
+        "1. Inscrivez-vous sur EXAMENT3P et cochez la case « situation de handicap » si votre CMA la propose. La CMA vous convoque à la première session disponible dans votre région ; vous pouvez choisir une date plus tardive, mais vous perdez alors la garantie de délai de 4 mois.",
+        "2. Demandez l'avis d'un médecin désigné par la CDAPH de votre territoire. Si vous ne savez pas qui contacter, posez la question à votre CMA.",
+        "3. Envoyez à la CMA, au plus tard un mois avant les épreuves, votre demande d'aménagement avec l'avis du médecin. Gardez une copie et une preuve d'envoi. Si l'avis du médecin n'est pas prêt à temps, le règlement permet de prévenir la CMA par écrit, au plus tard 15 jours ouvrés avant le premier jour de la session, que vous ne vous y présenterez pas : une nouvelle date vous est proposée, mais la garantie de 4 mois tombe (article IV.2 ; voir [Absent à l'examen VTC : peut-on reporter sa session ?](../questions/2026-12-27-absent-examen-vtc-report-remboursement.html)).",
+        "4. Attendez la décision de la CMA, qui vous est notifiée, puis préparez pour l'épreuve pratique un véhicule adapté à votre handicap, qui remplit aussi les conditions de l'article V.1.",
+        "Les pièces du dossier d'inscription sont listées dans [Inscription à l'examen VTC : quelles pièces fournir ?](../questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html). L'aptitude médicale exigée pour obtenir la carte professionnelle est une étape distincte de l'examen : voir [Visite médicale VTC : tous les combien d'années ?](../questions/2026-11-02-visite-medicale-vtc-tous-les-combien.html)."
+      ]
+    }
+  ],
+  "a_retenir": [
+    "Pour un aménagement de l'examen VTC, le candidat en situation de handicap obtient l'avis d'un médecin désigné par la CDAPH, puis l'envoie à sa CMA avec sa demande au plus tard un mois avant les épreuves.",
+    "La CMA décide des aménagements ou adaptations d'épreuves d'après cet avis : le règlement de décembre 2024 ne prévoit aucun tiers temps automatique, contrairement à la version de 2019.",
+    "Pour l'épreuve pratique, c'est au candidat de présenter un véhicule adapté à son handicap, qui doit aussi remplir les conditions du règlement (double commande, assurance, contrôle technique)."
+  ],
+  "wiki": [
+    "r3120-7",
+    "arrete-6-avril-2017-examen"
+  ],
+  "fiches": [
+    [
+      "A2.4",
+      "L'examen, seule porte d'entrée"
+    ],
+    [
+      "A2.1",
+      "Les conditions d'accès à la profession"
+    ]
+  ],
+  "sources": [
+    {
+      "nom": "CMA, « Règlement de l'examen d'accès aux professions de chauffeur de taxi/VTC/VMDTR » (version de décembre 2024), articles IV.2, V.1 et VIII, copie publiée par le CFA de la CMA d'Alsace à Colmar",
+      "url": "https://cfa-colmar.cm-alsace.fr/file/8486/download",
+      "date": "consulté le 29 décembre 2026"
+    },
+    {
+      "nom": "CMA, « Règlement général » de l'examen de conducteur de taxi, de VTC et de VMDTR (version de novembre 2021), article IV.3, sur artisanat.fr",
+      "url": "https://artisanat.fr/media/831/download",
+      "date": "consulté le 29 décembre 2026"
+    },
+    {
+      "nom": "CMA, « Règlement général » de l'examen de conducteur de taxi, de VTC et de VMDTR (version du 30 octobre 2019, ancienne version), article IV.3, sur le site de la CMA Provence-Alpes-Côte d'Azur",
+      "url": "https://www.cmar-paca.fr/galerie/f643f0cd46d38c0ed046c642db5156e7.pdf",
+      "date": "consulté le 29 décembre 2026"
+    },
+    {
+      "nom": "CMA Grand Est, guide « Inscription candidats » à la plateforme EXAMENT3P (publié en mars 2026), étapes du choix de la session et des données personnelles",
+      "url": "https://www.cma-alsace-moselle-grandest.fr/sites/default/files/2026-03/Guide_Inscription_candidats_EXAMENT3P_CMA_GE_0326_V2.pptx.pdf",
+      "date": "consulté le 29 décembre 2026"
+    }
+  ],
+  "verifie": "29 décembre 2026"
+}

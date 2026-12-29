@@ -6,6 +6,20 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 29 décembre 2026, 9 h 07 · Question VTC du jour
+
+- Question : « Examen VTC et handicap : quels aménagements, et comment les demander ? »
+- Page : https://revision-vtc.fr/questions/2026-12-29-examen-vtc-handicap-amenagement-epreuves.html
+- Réponse courte : le candidat obtient l'avis d'un médecin désigné par la CDAPH, puis l'envoie à sa chambre de métiers avec sa demande d'aménagement, au plus tard un mois avant les épreuves ; la CMA décide des aménagements et lui notifie sa décision. Le règlement de l'examen (version de décembre 2024) ne prévoit aucun tiers temps automatique.
+- Nouveau (premier contenu du site sur le handicap à l'examen, fiches A2.4, A2.1) : article VIII du règlement de décembre 2024 (trois étapes, véhicule adapté à présenter à l'épreuve pratique), tableau comparant les versions de 2019 (tiers temps pour l'écrit sur attestation médicale), 2021 et 2024, calendrier (convocation au plus tard 7 jours avant l'écrit, exemple daté), case « situation de handicap » d'EXAMENT3P, conditions du véhicule de l'épreuve pratique (article V.1), désistement 15 jours ouvrés avant. Liens vers le guide de l'épreuve pratique et les questions des pièces d'inscription, de l'absence à l'examen et de la visite médicale.
+- Infographie : flux (qui fait quoi : candidat, médecin désigné par la CDAPH, CMA). Script du réel : `reseaux/reels/2026-12-29-examen-vtc-handicap-amenagement-epreuves.txt`.
+- Relecture indépendante : 40 affirmations de la page et du script examinées, aucune contredite, 3 non trouvées (« erreur fréquente » remplacée par « piège de lecture » ; « version de mars 2026 » du guide remplacée par « publié en mars 2026 » ; date d'exemple, hypothétique, complétée par la date limite du samedi 23 janvier 2027) ; corrigés à sa demande : date de la version de 2021 en en-tête (et non en pied de page), première session disponible et perte de la garantie de 4 mois, désistement 15 jours ouvrés avant, portée des aménagements (écrit et pratique), « médecin désigné par » la CDAPH dans le réel.
+- Sources lues ce jour : règlement de l'examen des CMA, version de décembre 2024 (copie du CFA de la CMA d'Alsace, Colmar), versions de novembre 2021 (artisanat.fr) et du 30 octobre 2019 (CMA PACA) ; guide « Inscription candidats » EXAMENT3P de la CMA Grand Est (mars 2026) ; service-public F1521 et justice.fr (filouterie, sujet écarté). Non lus : article 313-5 du Code pénal sur Légifrance (« client_error »), arrêté du 6 avril 2017 (page de la préfecture de Loire-Atlantique en maintenance), règlement de la CMA Hauts-de-France (fichier Word illisible).
+- Écarté faute de certitude : premier sujet « Client qui refuse de payer sa course VTC » (filouterie, article 313-5 du Code pénal) : le texte lu (version close le 26 janvier 2023) vise le « taxi ou voiture de place », sans citer le VTC, et la version en vigueur n'a pas pu être lue ; application au VTC non certaine. Durée des épreuves écrites, rôle de la MDPH (absents des sources lues).
+- À signaler : la mention de pied de page « Seule la version des textes publiée sur Légifrance fait foi » est générique ; pour une page fondée sur le règlement des CMA, le relecteur suggère de renvoyer au règlement diffusé par la CMA (modification du générateur à décider par Benjamin).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Lundi 28 décembre 2026, 9 h 09 · Question VTC du jour
 
 - Question : « Lumineux ou taximètre sur une voiture VTC : est-ce autorisé ? »
