@@ -6,6 +6,16 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mardi 29 décembre 2026, 10 h 34 · Article n° 31 (tâche tous les deux jours)
+
+- Titre : « Compte VTC suspendu ou désactivé : motifs, délai de 48 h, dédommagement et réactivation (accord de 2023) »
+- Page : https://revision-vtc.fr/dossiers/compte-vtc-suspendu-desactive-droits-chauffeur.html (épreuve A, 2 499 mots)
+- En bref : les suspensions et désactivations de comptes VTC sont encadrées par l'accord du 19 septembre 2023, homologué par l'ARPE le 13 novembre 2023 (JO du 24 novembre 2023), obligatoire pour toutes les plateformes VTC et prioritaire sur leurs contrats. Avant une résiliation : motifs écrits, au moins 48 heures pour répondre, examen par une personne, décision si possible sous deux semaines ; suspension conservatoire par erreur manifeste dédommagée (moyenne journalière des revenus d'activité des 12 semaines, 30 jours civils au plus) ; réactivation demandable après un délai fixé par la plateforme, 6 mois au plus. Refuser une course n'est jamais un motif (L1326-2).
+- Sources lues ce jour : PDF de l'accord et de la décision d'homologation (site de l'ARPE), page « Les accords du secteur des VTC », communiqué ARPE du 19 septembre 2023 ; L1326-2, L1326-4, R3141-6, L3124-11 d'après le wiki, concordants avec l'accord. Non lu : la décision sur Légifrance (« client_error ») ; date de parution au JO confirmée par le PDF et le sommaire Légifrance (JORF n° 0272).
+- Relecture indépendante : une quarantaine de points, calculs exacts ; corrigé : « sauf abus » pour l'itinéraire, article 13 décrit comme un seul cas (erreur manifeste), phrase sur le refus concerté retirée (hors sources lues), rôle du préfet attribué à l'article 18 de l'accord, exception de l'article 11 ajoutée.
+- Infographies : 3 (chiffres clés des délais, schéma de flux « de l'alerte à la décision », barres « dédommagement maximal »), un tableau, un encadré idée reçue. Pas de photo.
+- Détail : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 29 décembre 2026, 9 h 07 · Question VTC du jour
 
 - Question : « Examen VTC et handicap : quels aménagements, et comment les demander ? »

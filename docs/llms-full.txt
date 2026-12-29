@@ -1620,6 +1620,86 @@ Dans le livre Machine à Réussite · Examen VTC 2027 : fiche A5.4 (Avertissemen
 
 ## Guides VTC
 
+### Compte VTC suspendu ou désactivé : motifs, délai de 48 h, dédommagement et réactivation (accord de 2023)
+
+Page : https://revision-vtc.fr/dossiers/compte-vtc-suspendu-desactive-droits-chauffeur.html
+Publié le 29 décembre 2026, chiffres vérifiés le 29 décembre 2026.
+
+Une notification, et l'application ne vous propose plus de courses. Depuis un accord signé en 2023 et rendu obligatoire par l'État, une plateforme VTC ne peut plus couper un compte n'importe comment. Voici les motifs admis, la procédure, le dédommagement en cas d'erreur et la réactivation.
+Les suspensions et les désactivations (le texte dit « résiliations ») de comptes de chauffeurs VTC sont encadrées par l'accord du 19 septembre 2023, signé entre les organisations de plateformes et de chauffeurs, puis homologué par l'ARPE le 13 novembre 2023 (Journal officiel du 24 novembre 2023) : il s'impose à toutes les plateformes VTC et prévaut sur leurs contrats. Il est conclu pour une durée indéterminée.
+Avant une résiliation, la plateforme vous écrit les motifs envisagés et vous laisse au moins 48 heures pour présenter vos observations ; la décision est examinée par une personne, pas seulement par un algorithme, et doit être notifiée si possible dans les deux semaines. Une suspension conservatoire faite par erreur manifeste est dédommagée, jour par jour, dans la limite de 30 jours civils. Après une résiliation, une demande de réactivation est possible après un délai fixé par la plateforme, qui ne peut dépasser 6 mois. Refuser une course ne peut jamais être un motif (article L1326-2 du Code des transports) ; choisir son itinéraire non plus, sauf abus (article L1326-4).
+Un compte suspendu un lundi matin : l'exemple de Samir
+Samir est chauffeur VTC depuis deux ans. Un lundi, son application affiche : « Votre compte est suspendu dans l'attente d'un examen ». Pas de course ce jour-là, ni le lendemain. Peut-il contester ? Combien de temps cela peut-il durer ? Sera-t-il payé pour les jours perdus ?
+La réponse ne dépend pas seulement des conditions générales de la plateforme. En France, un accord collectif du secteur VTC, signé le 19 septembre 2023, fixe des règles communes : motifs admis, procédure, dédommagement en cas d'erreur et réactivation. Chaque litige reste un cas particulier, qui dépend des faits.
+Le texte qui s'applique : l'accord du 19 septembre 2023
+L'accord porte sur la transparence des plateformes VTC et sur les conditions de suspension et de résiliation des comptes. Il a été négocié au sein de l'ARPE (Autorité des relations sociales des plateformes d'emploi), l'organisme public qui organise le dialogue social entre plateformes et chauffeurs indépendants.
+Il a été signé, côté plateformes, par l'API (Association des plateformes d'indépendants) et la FFTPR (Fédération française du transport de personnes sur réservation) ; côté chauffeurs, par l'AVF (Association des VTC de France), UNION-Indépendants, la FNAE, la CFTC et l'UNSA. C'est le troisième accord du secteur, après deux accords de janvier 2023.
+Le directeur général de l'ARPE l'a homologué par une décision du 13 novembre 2023, publiée au Journal officiel du 24 novembre 2023. L'homologation rend l'accord obligatoire pour toutes les plateformes VTC et tous les chauffeurs indépendants qui passent par elles. La décision précise que ses règles prévalent sur tout engagement unilatéral de la plateforme, y compris ses contrats commerciaux.
+L'accord est conclu pour une durée indéterminée. Au 29 décembre 2026, la page de l'ARPE consacrée aux accords du secteur VTC le cite toujours, sans avenant ni dénonciation.
+L'ARPE a refusé d'homologuer deux exemples de fraude : allonger le temps ou la distance d'une course, parce que le chauffeur choisit librement son itinéraire (article L1326-4 du Code des transports), et rouvrir un compte après sa clôture, qui n'est pas une fraude au sens juridique. Elle a aussi écarté un alinéa selon lequel le non-respect de l'accord ne remettait pas en cause la rupture.
+Suspension ou résiliation : deux mesures à bien distinguer
+L'accord distingue deux mesures. La résiliation est la rupture définitive de la relation commerciale, à l'initiative de la plateforme : c'est ce que les chauffeurs appellent une « désactivation ». Elle suppose un compte déjà actif ; le refus d'une inscription n'en est pas une.
+La suspension est une interruption provisoire, jamais définitive. Elle prend trois formes, résumées dans le tableau.
+Conservatoire En attendant une décision de résiliation ou de suspension temporaire Celle que vise le dédommagement en cas d'erreur manifeste (article 13)
+Pour mise en conformité Un document transmis est non conforme ou a expiré Elle dure jusqu'à l'envoi d'un document conforme
+Temporaire Certains manquements aux obligations du contrat La plateforme vous informe par écrit de sa durée
+La suspension pour mise en conformité découle de la réglementation : une plateforme doit vérifier vos documents et ne peut pas vous proposer de course si l'un d'eux manque (article R3141-6 du Code des transports). Une carte professionnelle expirée ou une attestation d'assurance périmée suffit donc à bloquer le compte, sans faute de votre part. Notre guide sur la carte VTC et son renouvellement aide à l'éviter.
+Les cinq motifs reconnus, et ceux qui sont interdits
+L'article 7 de l'accord classe les motifs de suspension ou de résiliation en cinq familles. La liste n'est pas fermée : un autre motif reste possible s'il est conforme à la loi et au contrat.
+Incident : agression physique ou sexuelle, violences verbales ou menaces, vol, infractions graves ou répétées au Code des transports ou au Code de la route.
+Partage illicite de compte : laisser un tiers utiliser votre compte, par exemple en lui donnant vos identifiants.
+Fraude : manipuler le GPS ou utiliser un faux GPS, demander des frais illicites aux passagers, demander au client d'annuler une course pour la faire hors de l'application, falsifier des courses pour toucher une compensation, créer plusieurs comptes pour frauder.
+Mauvaise qualité des prestations : incivilités moins graves mais répétées, mauvais entretien du véhicule, nombre d'annulations de courses déjà acceptées.
+Documents d'inscription frauduleux, non conformes ou non renouvelés après leur expiration.
+La gravité s'apprécie au cas par cas : deux faits de la même famille n'ont pas forcément le même poids et n'entraînent pas automatiquement une résiliation.
+D'autres motifs sont exclus par la loi. Le Code des transports interdit à la plateforme de suspendre un chauffeur ou de rompre avec lui parce qu'il a refusé une ou plusieurs courses (article L1326-2). Il protège aussi le choix des horaires, la déconnexion, le travail avec plusieurs applications et le choix de l'itinéraire : l'exercice de ces droits ne peut, sauf abus, être un motif de suspension ou de rupture (article L1326-4).
+Si je refuse trop de courses, la plateforme peut couper mon compte
+Le refus d'une course proposée ne peut entraîner aucune pénalité, ni suspension, ni rupture (article L1326-2) ; l'accord le rappelle. En revanche, annuler une course déjà acceptée fait partie des motifs liés à la qualité des prestations : voir notre question Refuser une course VTC.
+Avant une résiliation : alerte, motifs écrits, 48 heures pour répondre
+48 h au moins pour présenter vos observations
+2 semaines pour notifier la décision finale, si possible
+3 ans au-delà, des faits connus ne suffisent plus
+L'alerte (article 9). Quand la plateforme reproche des manquements répétés, elle doit vous avertir après chaque incident, dans les meilleurs délais et sur un support durable (un message que vous pouvez conserver). L'alerte cite les faits, leur date, le contenu des signalements éventuels, le risque encouru si cela se répète et la façon de présenter vos observations. Un fait unique et grave peut être traité sans alerte.
+Les motifs écrits (article 12). Avant de résilier pour un incident, un partage de compte, une fraude ou une mauvaise qualité de service, la plateforme vous envoie les motifs envisagés et les faits sur lesquels elle s'appuie, avec le délai et la manière de répondre. Ce délai ne peut être inférieur à 48 h après l'envoi du message, et la décision ne peut pas tomber avant la fin du délai fixé.
+La décision (article 12). Les plateformes doivent faire leurs meilleurs efforts pour vous notifier leur décision dans un délai maximal de 2 semaines après l'envoi des motifs, sauf cas particulier, par exemple un dossier complexe. C'est un engagement de moyens, pas un délai garanti.
+Les faits anciens (article 11). Une suspension temporaire ou une résiliation ne peut pas reposer uniquement sur des faits que la plateforme connaissait depuis plus de 3 ans, sauf réexamen de votre situation après une procédure de réactivation.
+La suspension temporaire (article 14). Elle fait l'objet d'une information écrite qui précise sa durée. Quand elle découle d'un indicateur suivi par la plateforme (votre taux d'annulation ou la note donnée par les clients), elle ne peut pas commencer moins de 48 h après la dernière alerte.
+Une décision examinée par une personne, pas seulement par un algorithme
+L'article 10 de l'accord pose une règle simple : « la décision de résiliation des relations avec un chauffeur doit nécessiter une intervention humaine ». Avant d'être appliquée, chaque résiliation est examinée par une personne physique, au vu des éléments disponibles, y compris ceux que vous avez fournis. Le texte vise la résiliation ; il ne dit pas la même chose des suspensions.
+La plateforme peut toutefois suspendre le compte à titre conservatoire, sans attendre la fin de la procédure, dans deux cas : dès qu'elle a connaissance de faits assez graves et précis pour laisser craindre un risque pour la sécurité des autres utilisateurs ; ou quand elle envisage une résiliation pour une série de manquements et qu'elle vous a envoyé les alertes prévues.
+De l'alerte à la décision : qui fait quoi
+Rien n'est décidé sans que vous ayez pu répondre : au moins 48 h entre l'envoi des motifs et la décision, puis un examen par une personne avant toute résiliation.
+Pendant la procédure, la plateforme peut suspendre le compte à titre conservatoire si des faits graves laissent craindre un risque pour la sécurité.
+La plateforme vers Vous : alerte écrite après chaque incident, puis motifs envisagés et délai pour répondre
+Vous vers La plateforme : vos observations, dans le délai fixé (48 h au moins)
+Une personne de la plateforme vers Vous : décision examinée par un humain, notifiée si possible sous 2 semaines
+La directive européenne sur le travail de plateforme, une fois transposée, ira plus loin : voir notre guide sur la directive européenne et les chauffeurs VTC.
+Suspendu par erreur : le dédommagement, jour par jour
+L'article 13 rend le dédommagement obligatoire quand il apparaît, à la fin de la procédure, que la plateforme n'avait aucun élément permettant de soupçonner un manquement justifiant la résiliation. Concrètement, il vise la suspension conservatoire suivie d'une décision de ne pas résilier, quand elle résultait d'une erreur manifeste, c'est-à-dire d'une suspension décidée sans aucun élément de ce type. Un faux témoignage d'un autre utilisateur n'est pas une erreur manifeste de la plateforme (article 15).
+Le montant : pour chaque jour de suspension, la moyenne journalière de vos revenus d'activité des 12 semaines qui précèdent la suspension, dans la limite de 30 jours civils par suspension conservatoire. Le « revenu d'activité » est le prix effectivement reçu de la plateforme, commission déduite, primes comprises, pourboires exclus.
+Chaque plateforme fixe elle-même trois points, qu'elle doit afficher dans son espace d'information : les cas d'erreur manifeste, la durée de suspension à partir de laquelle le dédommagement est dû, et les délais de versement. Le calcul ci-dessous donne donc un maximum.
+Exemple, avec une hypothèse : une moyenne journalière de 100 € de revenus d'activité. Pour 10 jours de suspension, le dédommagement peut atteindre 1 000 €. Pour 30 jours, 3 000 €. Pour 45 jours, il reste plafonné à 3 000 €, soit 30 jours.
+Dédommagement maximal selon la durée de la suspension
+Le dédommagement suit la durée de la suspension jusqu'à 30 jours, puis il plafonne : au-delà, les jours perdus ne sont plus compensés.
+Après une résiliation : demander la réactivation
+Une résiliation n'est pas forcément la fin. L'article 16 oblige chaque plateforme à prévoir une procédure de réactivation : elle fixe les cas où vous pouvez la demander et le délai minimal à respecter, qui ne peut pas dépasser 6 mois.
+Cette procédure peut prendre la forme d'un comité de réactivation. La plateforme précise alors comment le saisir, sa composition, ses délais d'avis, la façon dont elle tient compte de cet avis, et le rôle des organisations représentatives des chauffeurs pour vous accompagner.
+Attention à ne pas confondre deux décisions. La plateforme peut rompre avec vous ; l'autorité administrative peut, elle, vous donner un avertissement ou retirer votre carte professionnelle (article L3124-11). L'accord rappelle que ces décisions sont prises par les préfets après consultation des sections disciplinaires des commissions locales du transport public particulier de personnes. Une désactivation ne retire pas votre carte, et une réactivation ne la rend pas si elle a été retirée. L'accord constate d'ailleurs que les deux procédures sont encore peu reliées et souhaite les rapprocher.
+Compte suspendu ou désactivé : six réflexes
+Si votre compte est bloqué, voici ce que l'accord vous permet de faire :
+Lisez le message et l'espace d'information de la plateforme : l'accord l'oblige à y décrire ses règles de suspension et de résiliation, ses procédures, et à y mettre un lien vers les organisations représentatives des chauffeurs.
+Identifiez la mesure : suspension conservatoire, pour mise en conformité, temporaire, ou résiliation. Les droits ne sont pas les mêmes.
+Répondez par écrit, dans le délai, en suivant les modalités indiquées : expliquez les faits et joignez vos preuves (relevés de courses, messages, photos).
+Vérifiez vos documents : une carte, un permis ou une assurance expirés bloquent le compte jusqu'à l'envoi d'un document à jour.
+Gardez une trace de tout, avec les dates : message de suspension, alertes, réponses. Elles serviront pour un dédommagement ou une demande de réactivation.
+Ne créez pas un second compte pour continuer : créer plusieurs comptes pour frauder est un motif de résiliation, et laisser quelqu'un utiliser votre compte aussi.
+Pour un litige qui persiste, une organisation de chauffeurs ou un avocat peut vous aider. Pour dépendre moins d'une seule application, voir notre guide sur les clients directs sans plateforme ; sur ce que les plateformes retiennent, celui sur les commissions d'Uber, Bolt et Heetch.
+Les suspensions et désactivations de comptes VTC sont encadrées par l'accord du 19 septembre 2023, homologué par l'ARPE le 13 novembre 2023 : il s'impose à toutes les plateformes VTC et prévaut sur leurs contrats.
+Avant une résiliation, la plateforme écrit ses motifs et laisse au moins 48 heures pour répondre ; une personne examine la décision, notifiée si possible dans les deux semaines.
+Une suspension conservatoire due à une erreur manifeste est dédommagée à hauteur de la moyenne journalière des revenus d'activité des 12 dernières semaines, dans la limite de 30 jours civils ; refuser une course ne peut jamais être un motif de suspension.
+
+Sources : ARPE, « Accord du 19 septembre 2023 sur la transparence du fonctionnement des centrales de réservation de VTC et les conditions de suspension et résiliation des services de mise en relation » (texte signé, articles 1 à 23) (https://www.arpe.gouv.fr/wp-content/uploads/2023/09/Accord-transparence-et-desactivation-secteur-VTC.pdf) ; ARPE, décision du 13 novembre 2023 relative à l'homologation de cet accord (NOR : MTRY2330532S), publiée au Journal officiel du 24 novembre 2023 (https://www.arpe.gouv.fr/wp-content/uploads/2024/01/Decision-homologation-accord-transparence-et-desactivations-VTC.pdf) ; Légifrance, décision du 13 novembre 2023 relative à l'homologation de l'accord du 19 septembre 2023 (JORF du 24 novembre 2023) (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048453196) ; ARPE, « Les accords du secteur des VTC » (liste des accords et des décisions d'homologation) (https://www.arpe.gouv.fr/dialogue-social/les-accords/les-accords-du-secteur-des-vtc/) ; ARPE, communiqué de presse du 19 septembre 2023 sur la signature de l'accord (signataires, troisième accord du secteur) (https://www.arpe.gouv.fr/wp-content/uploads/2023/09/CP-_-Accord-VTC-transparence-et-desactivation_-ARPEvf.pdf) ; Code des transports, articles L1326-2 et L1326-4 (en vigueur depuis le 8 avril 2022), R3141-6 et L3124-11, textes recopiés de Légifrance dans le wiki du site (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045525868).
+
 ### Programme de l'examen VTC : ce qu'il faut réviser pour chacune des 7 épreuves écrites (A à G)
 
 Page : https://revision-vtc.fr/dossiers/programme-examen-vtc-epreuves.html
