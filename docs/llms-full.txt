@@ -83,7 +83,7 @@ Source officielle : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI0000
 
 En clair : Exploitant VTC : celui qui met à la disposition de ses clients une ou plusieurs voitures avec chauffeur, à des conditions fixées à l'avance entre les parties. C'est à lui que s'applique le chapitre du Code des transports sur les VTC, dont un décret en Conseil d'État fixe les modalités.
 
-Concrètement : Le prix et les conditions de la course sont convenus avant la prise en charge, jamais au compteur comme un taxi.
+Concrètement : Les conditions de la course sont convenues avant la prise en charge : un forfait fixé à la réservation, ou un prix calculé après la course selon le temps de trajet et la distance (fiche F31027 de Service-Public), mais jamais avec un taximètre, interdit sur une VTC (R3122-7).
 
 Texte officiel :
 

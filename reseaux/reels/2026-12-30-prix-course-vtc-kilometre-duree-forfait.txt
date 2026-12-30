@@ -1,0 +1,43 @@
+RÉEL · Prix d'une course VTC : peut-on le calculer au kilomètre et à la durée ?
+Page : https://revision-vtc.fr/questions/2026-12-30-prix-course-vtc-kilometre-duree-forfait.html
+Durée visée : 35 à 40 secondes
+
+ACCROCHE (0 à 3 s)
+  Texte à l'écran : Une course VTC au kilomètre ?
+  Voix : Un chauffeur VTC peut-il faire payer au kilomètre et à la minute ?
+
+DÉROULÉ
+  Plan 1 (3 à 10 s)
+    Texte à l'écran : Oui : forfait ou temps et distance
+    Voix : Oui. Selon la fiche officielle de Service-Public, le tarif peut être un forfait fixé dès la réservation, ou calculé après la course selon le temps de trajet et la distance.
+  Plan 2 (10 à 17 s)
+    Texte à l'écran : Les prix VTC sont libres
+    Voix : Les prix des VTC sont libres et ne sont pas réglementés, contrairement à ceux des taxis.
+  Plan 3 (17 à 25 s)
+    Texte à l'écran : La règle de 2014 censurée en 2015
+    Voix : En 2014, la loi imposait en principe un prix total fixé à la réservation. Le Conseil constitutionnel a censuré cette règle le 22 mai 2015.
+  Plan 4 (25 à 32 s)
+    Texte à l'écran : Tarif d'exemple : 42,50 € ou 60 €
+    Voix : Exemple, avec un tarif choisi par l'exploitant de 2 euros du kilomètre et 50 centimes la minute : 15 kilomètres coûtent 42,50 euros en 25 minutes, 60 euros en une heure d'embouteillages.
+  Plan 5 (32 à 36 s)
+    Texte à l'écran : Mais pas de taximètre
+    Voix : Attention : la voiture VTC ne peut pas être équipée d'un taximètre.
+
+CHUTE (36 à 40 s)
+  Texte à l'écran : Mode de calcul convenu avant la course
+  Voix : À retenir : forfait ou temps et distance, le mode de calcul se convient avec le client avant la course. Réponse complète et sources sur revision-vtc.fr.
+
+LÉGENDE
+  Le prix d'une course VTC peut être un forfait fixé à la réservation, ou un prix calculé après la course en fonction du temps de trajet et de la distance : les prix sont libres. La voiture ne peut pas pour autant avoir de taximètre. L'exemple chiffré et les textes sont sur le site.
+  #examenvtc #chauffeurvtc #vtc #devenirchauffeurvtc #prixvtc #codedestransports #examentaxivtc
+  https://revision-vtc.fr/questions/2026-12-30-prix-course-vtc-kilometre-duree-forfait.html
+
+SOURCES
+  - Entreprendre.Service-Public.fr, Devenir chauffeur de VTC, fiche F31027 (vérifiée le 12 août 2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F31027 (consulté le 30 décembre 2026)
+  - Conseil constitutionnel, décision n° 2015-468/469/472 QPC du 22 mai 2015 : https://webview-ccfr.sites.prod.conseilconstitutionnel.aquaray.com/sites/default/files/as/root/bank_mm/decisions/2015468_469_472qpc/2015468_469_472qpc.pdf (consulté le 30 décembre 2026)
+  - Conseil constitutionnel, commentaire de la décision : https://webview-ccfr.sites.prod.conseilconstitutionnel.aquaray.com/sites/default/files/as/root/bank_mm/decisions/2015468_469_472qpc/2015468_469_472qpc_ccc.pdf (consulté le 30 décembre 2026)
+  - Conseil d'État, 9 mars 2016, n° 388213 : https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2016-03-09/388213 (consulté le 30 décembre 2026)
+  - Bpifrance Création, VTC - Réglementation (mise à jour le 16 novembre 2026) : https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc (consulté le 30 décembre 2026)
+  - DGCCRF, L'information sur les prix (21 mai 2026) : https://economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix (consulté le 30 décembre 2026)
+  - Ministère chargé des transports, recueil Code des transports T3P (7 septembre 2018) : https://www.ecologie.gouv.fr/sites/default/files/documents/CodeTransports-T3P%20maj%2007092018.pdf (consulté le 30 décembre 2026)
+  - Code des transports, articles L3122-1, R3122-7, L1326-2 (wiki du site, comparés à Légifrance) : https://revision-vtc.fr/wiki/l3122-1.html (consulté le 30 décembre 2026)

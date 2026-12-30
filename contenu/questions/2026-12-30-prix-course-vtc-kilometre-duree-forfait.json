@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-30",
+ "slug": "prix-course-vtc-kilometre-duree-forfait",
+ "question": "Prix d'une course VTC : peut-on le calculer au kilomètre et à la durée ?",
+ "reponse_courte": "Oui. Le tarif d'une course VTC peut être un forfait fixé dès la réservation, ou un prix calculé après la course en fonction du temps de trajet et de la distance parcourue ; les prix sont libres, contrairement aux taxis (fiche officielle F31027). La voiture ne peut pas pour autant être équipée d'un taximètre (article R3122-7 du Code des transports).",
+ "domaine": "F",
+ "sections": [
+  {
+   "titre": "Deux façons de fixer le prix, toutes deux permises",
+   "texte": [
+    "La fiche officielle « Devenir chauffeur de VTC » (Entreprendre.Service-Public.fr, F31027, vérifiée le 12 août 2026) le dit en trois phrases. « Le conducteur doit être payé à la course. » Le tarif peut être « soit forfaitaire et déterminé à la course dès la réservation », « soit calculé après la course en fonction du temps de trajet et de la distance parcourue ». Enfin : « Les prix sont libres et ne sont pas réglementés, contrairement aux taxis. »",
+    "Bpifrance Création (fiche VTC mise à jour le 16 novembre 2026) donne la même règle : forfait fixé dès la commande, ou prix calculé après la course selon la durée et la distance.",
+    "**Erreur fréquente** : croire qu'un chauffeur VTC doit toujours annoncer un prix ferme avant le départ. C'était la règle de la loi du 1er octobre 2014. Elle n'existe plus depuis mai 2015."
+   ]
+  },
+  {
+   "titre": "D'où vient cette liberté : la règle de 2014 censurée en 2015",
+   "texte": [
+    "L'article L3122-2 du Code des transports, dans sa rédaction issue de la loi du 1er octobre 2014, prévoyait que les conditions convenues avec le client incluent « le prix total de la prestation », « déterminé lors de la réservation préalable ». Seule exception : un prix « calculé uniquement en fonction de la durée de la prestation » pouvait être fixé, en tout ou partie, après la course. Le commentaire officiel du Conseil constitutionnel en tire la conséquence : une tarification purement kilométrique, ou horokilométrique (à la durée et à la distance), était alors interdite aux VTC.",
+    "Saisi par une question prioritaire de constitutionnalité, le Conseil constitutionnel a jugé que cet article, « en interdisant certains modes de tarification », portait à la liberté d'entreprendre une atteinte non justifiée. Sa décision n° 2015-468/469/472 QPC, rendue publique le 22 mai 2015, déclare l'article L3122-2 contraire à la Constitution, avec effet dès sa publication au Journal officiel (24 mai 2015).",
+    "Le Conseil d'État en a tiré les conséquences le 9 mars 2016 (décision n° 388213) : il a annulé les dispositions réglementaires prises sur le fondement de cet article, dont l'article R3124-7 du Code des transports dans sa rédaction de l'époque et le troisième alinéa de l'article R113-1 du Code de la consommation. Dans le Code des transports, le chapitre sur les VTC passe aujourd'hui de l'article L3122-1 à l'article L3122-3."
+   ]
+  },
+  {
+   "titre": "Au temps et à la distance : un exemple chiffré",
+   "texte": [
+    "Prenons un tarif d'exemple, choisi librement par un exploitant : 2 € par kilomètre et 0,50 € par minute. Ce ne sont pas des prix de référence : chaque exploitant fixe les siens. Pour une course de 15 km, le prix calculé après la course dépend de la circulation : 42,50 € en 25 minutes, 50 € en 40 minutes, 60 € en 60 minutes. Avec un forfait de 50 € annoncé à la réservation, le client paie 50 € dans les trois cas.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Une même course de 15 km : forfait ou prix calculé au temps et à la distance (tarif d'exemple)",
+      "lecture": "Avec un prix calculé après la course, c'est le client qui paie les embouteillages ; avec un forfait, c'est le chauffeur qui absorbe le temps perdu.",
+      "series": ["Calcul au temps et à la distance (2 € par km, 0,50 € par minute)", "Forfait annoncé à la réservation"],
+      "max": 60,
+      "groupes": [
+       {"libelle": "Trafic fluide : 25 minutes", "valeurs": [42.5, 50], "affiche": ["42,50 €", "50 €"]},
+       {"libelle": "Trafic chargé : 40 minutes", "valeurs": [50, 50], "affiche": ["50 €", "50 €"]},
+       {"libelle": "Embouteillages : 60 minutes", "valeurs": [60, 50], "affiche": ["60 €", "50 €"]}
+      ],
+      "source": "Calcul revision-vtc.fr sur un tarif d'exemple ; règle : Entreprendre.Service-Public.fr, fiche F31027 (vérifiée le 12 août 2026)"
+     }
+    },
+    "Le forfait rassure le client, mais le chauffeur gagne moins sur une course lente (50 € au lieu de 60 € dans l'exemple) ; sur une course rapide, c'est le client qui paie davantage avec le forfait. Le calcul au temps et à la distance protège le chauffeur, mais le client ne connaît le montant exact qu'à l'arrivée. Voir aussi [trouver des clients directs sans plateforme](../dossiers/trouver-clients-directs-chauffeur-vtc-sans-plateforme.html)."
+   ]
+  },
+  {
+   "titre": "Ce qui reste interdit ou obligatoire",
+   "texte": [
+    "**Pas de taximètre.** L'article R3122-7 du Code des transports interdit d'utiliser une voiture VTC « munie de tout ou partie des équipements spéciaux » des taxis « de nature à créer une confusion avec un véhicule de taxi ». Le compteur horokilométrique homologué, dit « taximètre », figure dans cette liste (1° du I de l'article R3121-1). Détail et sanction : [Lumineux ou taximètre sur une voiture VTC](lumineux-taximetre-vtc-interdit.html).",
+    "**Des conditions fixées à l'avance.** L'article L3122-1 du Code des transports définit l'activité de VTC comme la mise à disposition de voitures avec chauffeur « dans des conditions fixées à l'avance entre les parties ». Quand le prix est calculé après la course, c'est la façon de le calculer qui est convenue avant.",
+    "**Un client informé.** Pour tout professionnel qui vend à un consommateur, la DGCCRF rappelle que le consommateur doit pouvoir « connaître le prix qu'il aura à payer sans être obligé de le demander », et que lorsque le prix ne peut être calculé à l'avance, le professionnel doit fournir « le mode de calcul et les éventuels frais supplémentaires » (fiche « L'information sur les prix », 21 mai 2026).",
+    "**Toujours une réservation.** Le mode de calcul ne change rien à la règle de base : le chauffeur VTC ne peut prendre en charge qu'un client qui a réservé (voir [les mentions du justificatif de réservation](justificatif-reservation-vtc-mentions.html))."
+   ]
+  },
+  {
+   "titre": "Avec une plateforme : qui fixe le prix ?",
+   "texte": [
+    "Quand le chauffeur travaille avec une application, il ne choisit pas seul le mode de calcul : selon la fiche F31027, « les conditions tarifaires d'une course varient d'une plateforme à l'autre ».",
+    "La loi lui garantit en revanche une information avant d'accepter. L'article L1326-2 du Code des transports oblige la plateforme à lui communiquer, quand elle lui propose une course, « la distance couverte par cette prestation, la destination et le prix minimal garanti dont ils bénéficieront, déduction faite des frais de commission ». Le chauffeur peut refuser sans pénalité.",
+    "La fiche F31027 rappelle les minimums de revenu des courses passées par une plateforme : au moins 9 € par course après déduction des commissions, 30 € par heure travaillée et 1 € par kilomètre parcouru lors d'une course. Le détail est dans le guide [Commission Uber, Bolt, Heetch](../dossiers/commission-plateformes-vtc-uber-bolt-heetch.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Le tarif d'une course VTC peut être un forfait fixé dès la réservation, ou un prix calculé après la course en fonction du temps de trajet et de la distance parcourue : les prix des VTC sont libres, contrairement à ceux des taxis.",
+  "La règle de 2014 qui imposait un prix total fixé à la réservation, sauf prix calculé à la seule durée (ancien article L3122-2 du Code des transports) a été déclarée contraire à la Constitution par le Conseil constitutionnel le 22 mai 2015.",
+  "Même avec un prix au temps et à la distance, la voiture VTC ne peut pas être équipée d'un taximètre (article R3122-7), et le mode de calcul doit être convenu avec le client avant la course."
+ ],
+ "wiki": ["l3122-1", "r3122-7", "l1326-2", "l3120-2"],
+ "fiches": [["F1.5", "Fixer sa politique de prix"], ["A1.2", "Taxi ou VTC : ce qui les sépare"], ["G3.2", "Rien qui ressemble à un taxi"]],
+ "sources": [
+  {"nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC », fiche F31027, vérifiée le 12 août 2026 (section « Tarif des courses », plateformes et revenus minimums)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Conseil constitutionnel, décision n° 2015-468/469/472 QPC du 22 mai 2015, Société UBER France SAS et autre (considérants 17 à 20 et article 1er)", "url": "https://webview-ccfr.sites.prod.conseilconstitutionnel.aquaray.com/sites/default/files/as/root/bank_mm/decisions/2015468_469_472qpc/2015468_469_472qpc.pdf", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Conseil constitutionnel, commentaire de la décision n° 2015-468/469/472 QPC", "url": "https://webview-ccfr.sites.prod.conseilconstitutionnel.aquaray.com/sites/default/files/as/root/bank_mm/decisions/2015468_469_472qpc/2015468_469_472qpc_ccc.pdf", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Conseil d'État, décision du 9 mars 2016, Société Uber France et autres, n° 388213", "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2016-03-09/388213", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Bpifrance Création, « Voiture de transport avec chauffeur (VTC) - Réglementation », mise à jour le 16 novembre 2026 (« Libre prix de la prestation »)", "url": "https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc", "date": "consulté le 30 décembre 2026"},
+  {"nom": "DGCCRF, fiche pratique « L'information sur les prix », 21 mai 2026", "url": "https://economie.gouv.fr/dgccrf/les-fiches-pratiques/linformation-sur-les-prix", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Ministère chargé des transports, recueil « Code des transports, transport public particulier de personnes », mis à jour le 7 septembre 2018 : articles L3122-1, L3122-3 et R3122-7", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/CodeTransports-T3P%20maj%2007092018.pdf", "date": "consulté le 30 décembre 2026"},
+  {"nom": "Code des transports, articles L3122-1, R3122-7 et L1326-2 : textes recopiés de Légifrance dans le wiki du site, comparés à Légifrance par la veille du 23 décembre 2026 (L3122-1) et du 30 décembre 2026 (R3122-7, L1326-2) ; concordants avec les recueils du ministère (2018 et 7 janvier 2020) lus ce jour", "url": "https://revision-vtc.fr/wiki/l3122-1.html", "date": "consulté le 30 décembre 2026"}
+ ],
+ "verifie": "30 décembre 2026"
+}
