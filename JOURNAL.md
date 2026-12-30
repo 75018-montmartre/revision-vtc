@@ -6,6 +6,23 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Mercredi 30 décembre 2026, 8 h 07 · Veille du wiki (tâche du mercredi)
+
+- **PROBLÈME : 66 textes sur 78 confirmés identiques à Légifrance ; 12 non lus** (Légifrance répondait encore « client_error » à presque toutes les pages ; seules les copies déjà gardées par l'outil de lecture passaient). Non lus : L3122-1, L3122-3, L3122-4, L3122-4-1, R3122-5-1, L3143-3, L3143-5 et les 5 arrêtés. Date « vérifié » laissée au 25 octobre 2026.
+- Aucun texte modifié, aucun article abrogé parmi les 78, aucune date de vigueur à corriger. Toutes les mentions de vigueur lues concordent.
+- Versions lues : copies Légifrance « en vigueur au » 5 novembre au 16 décembre 2026 pour la plupart (L3120, L3124, L1326, L3141, L3142, L3143-1, -2, -4, R3120, D3120-3, -5, -38, R3122-2, -3, R*3122-5, R3122-6, -9, -12, R3124-5) ; sur des pages de section datées de 2020 ou 2022 où l'article n'a aucune date de fin : R3122-1, -4, -7, -8, -10, R3124-1, -4, -6, -7, -11, -12, -13, D3120-21, D3120-32, R3141-2 à R3141-7. Aucune version postérieure au 16 décembre n'a pu être lue.
+- Méthode : comparaison mot à mot par l'outil de lecture sur le texte intégral, chaque écart confirmé par une citation exacte ; une erreur volontaire glissée dans chaque lot : toutes repérées là où la page a été lue (L3120-2, R3120-9, R3122-7, R3141-6) ; lot des arrêtés entièrement illisible.
+- Contrôles secondaires (ne valent pas vérification) : L3143-5 identique au JO de la loi n° 2026-534 (le II dit bien « déterminées par décret en Conseil d'État », question de la semaine dernière tranchée) ; L3142-2 dit bien « définies par voie réglementaire » ; L3122-1, L3122-4, L3122-4-1 identiques à une copie Légifrance du 20 septembre 2024.
+- Points confirmés sur Légifrance : double virgule de R3122-1 (« L. 3120-4 et,, d'une copie ») ; renvoi de R3124-5 au « I de l'article R. 3122-7 » ; R3122-11 abrogé au 12 août 2026 par le décret n° 2026-764 (accès par l'expérience professionnelle supprimé ; pas de page sur le wiki) ; L3141-3 et L3141-4 toujours absents du code (au plus tard le premier jour du dix-huitième mois suivant la publication de la loi n° 2026-534, aucun décret trouvé).
+- Explications améliorées :
+  - https://revision-vtc.fr/wiki/l3143-1.html : « Contrôle des plateformes VTC : … » en tête ; précisé que L3141-3 et L3141-4 ne sont pas encore applicables ; « inspection du travail » remplacé par « agents de contrôle mentionnés à l'article L8271-1-2 du Code du travail » (le texte ne dit pas plus) ; exemple concret relié à L3141-2.
+  - https://revision-vtc.fr/wiki/r3120-6.html : « Concrètement » complété par la note transitoire de Légifrance (demande de carte déposée avant le 12 août 2026 : règles en vigueur à la date du dépôt, article 2 du décret n° 2026-764).
+- Questions VTC et articles corrigés : aucun (aucun texte modifié).
+- Toujours à trancher : date d'entrée en vigueur de l'arrêté du 6 août 2025 (wiki : 30 août 2025 ; WebLex : 29 octobre 2025 ; article final non lu sur Légifrance) ; article 4 de l'arrêté signalétique (modifié par l'arrêté du 24 juillet 2025) non vérifié.
+- Repéré, non reproduit sur le wiki : notes de Légifrance sous R3120-7 (transitoire du décret n° 2017-483), R3120-8, R3120-8-2, R3120-9, R3122-2 (décision du Conseil d'État n° 413040 du 5 juillet 2019), R*3122-5 (article 4 du décret n° 2021-177), R3141-1 (article 3 du décret n° 2018-1036), R3120-8-1 (même note transitoire que R3120-6) ; texte de la note (1) de L3120-7 ; L3142-5 (taxis) sans page.
+- Contrôle technique : génération réussie, pages dans le sitemap avec titre, description et données structurées, llms.txt et llms-full.txt à jour, aucun lien interne cassé dans le wiki, axe sans erreur en clair et en sombre à 320 et 1 366 px (2 pages modifiées et index du wiki), aucun débordement.
+- Détail : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mardi 29 décembre 2026, 10 h 34 · Article n° 31 (tâche tous les deux jours)
 
 - Titre : « Compte VTC suspendu ou désactivé : motifs, délai de 48 h, dédommagement et réactivation (accord de 2023) »
