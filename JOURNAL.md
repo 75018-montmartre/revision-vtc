@@ -6,6 +6,20 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 31 décembre 2026, 9 h 10 · Question VTC du jour
+
+- Question : « Compte bancaire pro : est-il obligatoire pour un chauffeur VTC en micro-entreprise ? »
+- Page : https://revision-vtc.fr/questions/2026-12-31-compte-bancaire-dedie-vtc-micro-entreprise.html
+- Réponse courte : pour un chauffeur VTC (activité artisanale), un compte dédié à l'activité devient obligatoire quand le chiffre d'affaires dépasse 10 000 € pendant 2 années consécutives. Il n'a pas à être un compte « professionnel » : un compte personnel distinct suffit (Service-Public, fiche F35991).
+- Nouveau (premier contenu du site sur le compte bancaire, épreuve B, fiches B2.1, B1.2, B1.1) : seuil de 10 000 € pendant 2 années civiles consécutives (loi PACTE, réponse ministérielle au JO du 6 avril 2021) ; 833 € par mois ou 192 € par semaine (calcul) ; tableau de trois cas fictifs (une seule année au-dessus du seuil ne suffit pas) ; compte personnel distinct ou professionnel, mention « EI » ; pourquoi la règle de l'activité commerciale (compte dès le départ) ne vise pas le VTC, artisanal jusqu'à 10 salariés ; refus de la banque et droit au compte. Liens vers le livre des recettes, le guide des statuts et le guide de l'arrêt d'activité.
+- Infographie : chiffres clés (10 000 €, 2 années, 833 € par mois). Script du réel : `reseaux/reels/2026-12-31-compte-bancaire-dedie-vtc-micro-entreprise.txt`.
+- Relecture indépendante : 34 points examinés, 27 confirmés, 4 déductions jugées justes, 1 non trouvé (identifiant du compte transmis par la plateforme, phrase retirée), aucun contredit ; corrigés à sa demande : réserve « activité artisanale » dans la réponse courte, « années civiles » précisé, lecture a contrario de la fiche signalée.
+- Sources lues ce jour : Service-Public F35991 (vérifiée le 28 mai 2026) et F32887 (vérifiée le 1er septembre 2024) ; Assemblée nationale, question écrite n° 31743 et réponse (JO du 6 avril 2021) ; Bpifrance Création, VTC (16 novembre 2026). Non lus : article L613-10 du Code de la sécurité sociale et loi n° 2019-486 sur Légifrance (« client_error ») ; question n° 37790 (site en maintenance).
+- Écarté faute de certitude : délai pour ouvrir le compte une fois le seuil dépassé (aucun dans les sources lues ; le délai de 12 mois de l'ancien L613-10 n'a pas pu être lu) ; sanction ; numéro d'article de la loi PACTE (article 39 selon Service-Public, article 12 selon la réponse ministérielle).
+- À vérifier quand Légifrance sera lisible : texte en vigueur de L613-10 (délai d'ouverture) et article de la loi PACTE.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Mercredi 30 décembre 2026, 9 h 07 · Question VTC du jour
 
 - Question : « Prix d'une course VTC : peut-on le calculer au kilomètre et à la durée ? »

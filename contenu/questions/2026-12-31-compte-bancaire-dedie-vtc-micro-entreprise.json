@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-31",
+ "slug": "compte-bancaire-dedie-vtc-micro-entreprise",
+ "question": "Compte bancaire pro : est-il obligatoire pour un chauffeur VTC en micro-entreprise ?",
+ "reponse_courte": "Pour un chauffeur VTC (activité artisanale), un compte dédié à l'activité devient obligatoire quand le chiffre d'affaires dépasse 10 000 € pendant 2 années consécutives. Il n'a pas à être un compte « professionnel » : un compte personnel distinct suffit (Service-Public, fiche F35991).",
+ "domaine": "B",
+ "sections": [
+  {
+   "titre": "La règle : 10 000 € pendant 2 années consécutives",
+   "texte": [
+    "Pour un chauffeur VTC, ouvrir un compte « pro » n'est pas une formalité de création. Selon Entreprendre.Service-Public.fr (fiche F35991, vérifiée le 28 mai 2026), le micro-entrepreneur doit avoir un compte dédié à son activité professionnelle quand son chiffre d'affaires (ou ses recettes) dépasse **le seuil de 10 000 € pendant 2 années consécutives**.",
+    "Il s'agit d'années civiles (du 1er janvier au 31 décembre), précise le ministère de l'Économie (voir plus bas). Sous ce seuil, le compte dédié n'est pas obligatoire. La fiche recommande pourtant d'en ouvrir un même dans ce cas.",
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "10 000 €",
+        "texte": "de chiffre d'affaires par an : le seuil à dépasser"
+       },
+       {
+        "valeur": "2 années",
+        "texte": "consécutives au-dessus du seuil pour que le compte dédié devienne obligatoire"
+       },
+       {
+        "valeur": "833 €",
+        "texte": "par mois en moyenne : le chiffre d'affaires qui correspond à 10 000 € sur un an"
+       }
+      ],
+      "titre": "Compte dédié du micro-entrepreneur VTC : les chiffres à connaître",
+      "lecture": "Le seuil est bas : en moyenne 833 € de courses par mois sur un an suffisent à le dépasser.",
+      "source": "Entreprendre.Service-Public.fr, fiche F35991, vérifiée le 28 mai 2026 ; calcul revision-vtc.fr"
+     }
+    },
+    "Ce seuil se dépasse vite. 10 000 € sur un an, c'est 833 € par mois en moyenne, ou 192 € par semaine sur 52 semaines (calcul revision-vtc.fr).",
+    "La règle vient de la loi n° 2019-486 du 22 mai 2019, dite loi PACTE. Dans une réponse publiée au Journal officiel le 6 avril 2021 (question n° 31743, page 2993), le ministère de l'Économie confirme qu'elle a supprimé l'obligation pour les micro-entrepreneurs réalisant moins de 10 000 € de chiffre d'affaires annuel, et que l'obligation n'apparaît qu'en cas de dépassement « pendant deux années civiles consécutives »."
+   ]
+  },
+  {
+   "titre": "Exemples : qui doit ouvrir un compte dédié ?",
+   "texte": [
+    "Trois chauffeurs VTC fictifs, en micro-entreprise depuis début 2025, avec leur chiffre d'affaires de 2025 et de 2026 :",
+    {
+     "tableau": {
+      "legende": "Compte dédié obligatoire ou non (exemples fictifs, règle de la fiche F35991)",
+      "colonnes": [
+       "Chauffeur",
+       "Chiffre d'affaires 2025",
+       "Chiffre d'affaires 2026",
+       "Compte dédié obligatoire ?"
+      ],
+      "nombres": [
+       1,
+       2
+      ],
+      "lignes": [
+       [
+        "Karim, activité d'appoint le week-end",
+        "6 000 €",
+        "9 500 €",
+        "Non : aucune année au-dessus de 10 000 €"
+       ],
+       [
+        "Sonia, passée à temps plein en 2026",
+        "8 000 €",
+        "24 000 €",
+        "Pas encore : une seule année au-dessus du seuil ; oui si 2027 le dépasse aussi"
+       ],
+       [
+        "Marc, à temps plein depuis le début",
+        "15 000 €",
+        "32 000 €",
+        "Oui : 2 années consécutives au-dessus du seuil"
+       ]
+      ]
+     }
+    },
+    "**Le piège** : Sonia a fait 24 000 € en 2026, plus du double du seuil, mais une seule année ne suffit pas. C'est la durée (2 années consécutives) qui déclenche l'obligation, pas le montant d'une seule année.",
+    "Pour suivre votre chiffre d'affaires année par année, le [livre des recettes](2026-12-15-livre-des-recettes-vtc-micro-entreprise.html) totalise vos encaissements chaque trimestre et chaque année."
+   ]
+  },
+  {
+   "titre": "Compte « professionnel » ou compte personnel distinct ?",
+   "texte": [
+    "Le compte dédié n'a pas à être un compte « professionnel ». Selon la fiche F35991, il peut être :",
+    "1. un **compte personnel distinct**, c'est-à-dire un compte courant séparé du compte que vous utilisez pour vos dépenses personnelles ;",
+    "2. ou un **compte professionnel**.",
+    "Le but est de séparer les opérations de la micro-entreprise de celles de la personne qui la dirige, pour éviter les confusions entre dépenses personnelles et professionnelles.",
+    "La fiche ajoute trois précisions utiles :",
+    "1. il est généralement plus coûteux d'ouvrir un compte professionnel ;",
+    "2. certaines banques peuvent limiter l'utilisation professionnelle sur des comptes personnels ;",
+    "3. le compte dédié doit contenir la mention « entrepreneur individuel » ou « EI » (la fiche cite l'article R526-27 du Code de commerce)."
+   ]
+  },
+  {
+   "titre": "Artisan ou commerçant : pourquoi c'est la règle des 10 000 € qui s'applique au VTC",
+   "texte": [
+    "La fiche F35991 prévoit un cas à part : pour une **activité commerciale**, le compte dédié est obligatoire que le seuil de 10 000 € soit dépassé ou non.",
+    "Le chauffeur VTC n'est pas dans ce cas tant que son entreprise compte au plus 10 salariés. Service-Public range « taxi et VTC » parmi les exemples d'activités artisanales, pour une entreprise de moins de 11 salariés à sa création (fiche F32887, vérifiée le 1er septembre 2024). Bpifrance Création confirme : l'activité de VTC est artisanale si l'entreprise ne compte pas plus de 10 salariés, commerciale au-delà (mise à jour du 16 novembre 2026).",
+    "La fiche ne cite pas l'artisanat expressément, mais la conséquence se lit a contrario : un chauffeur VTC seul en micro-entreprise relève, en pratique, de la règle des 10 000 € pendant 2 années consécutives. Pour choisir entre micro-entreprise et société, voyez [le guide des statuts du chauffeur VTC](../dossiers/statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html)."
+   ]
+  },
+  {
+   "titre": "Si la banque refuse d'ouvrir le compte",
+   "texte": [
+    "Selon la fiche F35991, une banque qui refuse d'ouvrir un compte, personnel ou professionnel, doit vous remettre une attestation ou une lettre de refus. Avec ce document, vous pouvez demander à la Banque de France de vous désigner une banque (procédure du droit au compte).",
+    "Fermer le compte dédié est gratuit, selon la même fiche, par exemple quand vous [cessez votre activité](../dossiers/arreter-activite-chauffeur-vtc-micro-entreprise.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Un chauffeur VTC en micro-entreprise doit avoir un compte bancaire dédié à son activité quand son chiffre d'affaires dépasse 10 000 € pendant 2 années consécutives.",
+  "Un compte « professionnel » n'est pas imposé : un compte personnel distinct, réservé à l'activité, suffit selon Service-Public.",
+  "Le VTC est une activité artisanale tant que l'entreprise compte au plus 10 salariés : la règle de l'activité commerciale, compte dédié dès le départ, ne s'applique pas au chauffeur seul."
+ ],
+ "wiki": [],
+ "fiches": [
+  [
+   "B2.1",
+   "Micro ou réel : quelles obligations ?"
+  ],
+  [
+   "B1.2",
+   "La micro-entreprise : un régime, pas une société"
+  ],
+  [
+   "B1.1",
+   "L'entreprise individuelle et son patrimoine"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Compte bancaire du micro-entrepreneur (auto-entrepreneur) » (fiche F35991, vérifiée le 28 mai 2026) : seuil de 10 000 € pendant 2 années consécutives, compte personnel distinct ou professionnel, activité commerciale, mention « EI », refus de la banque, clôture gratuite",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35991?language=fr",
+   "date": "31 décembre 2026"
+  },
+  {
+   "nom": "Assemblée nationale, question écrite n° 31743 et réponse du ministère de l'Économie, des finances et de la relance (JO du 6 avril 2021, page 2993) : suppression de l'obligation sous 10 000 €, « deux années civiles consécutives »",
+   "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE31743.pdf",
+   "date": "31 décembre 2026"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Création d'entreprise : déterminer la nature de l'activité d'une entreprise » (fiche F32887, vérifiée le 1er septembre 2024) : « taxi et VTC » parmi les exemples d'activités artisanales, moins de 11 salariés à la création",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32887?quest0=0",
+   "date": "31 décembre 2026"
+  },
+  {
+   "nom": "Bpifrance Création, « Voiture de transport avec chauffeur (VTC) - Réglementation » (mise à jour du 16 novembre 2026) : activité artisanale jusqu'à 10 salariés, commerciale au-delà",
+   "url": "https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc",
+   "date": "31 décembre 2026"
+  }
+ ],
+ "verifie": "31 décembre 2026"
+}
