@@ -6,6 +6,16 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Jeudi 31 décembre 2026, 10 h 40 · Article n° 32 (tâche tous les deux jours)
+
+- Titre : « Devenir chauffeur VTC en 2027 : conditions, étapes et délais, de l'examen à la première course » (épreuve A, fiches A2.1, A2.4, A2.3, G1.2, G1.3)
+- Page : https://revision-vtc.fr/dossiers/devenir-chauffeur-vtc-etapes-delais.html
+- En bref : permis B sorti de la période probatoire (3 ans, 2 ans après conduite accompagnée), honorabilité, avis d'un médecin agréé ; examen seule voie d'accès depuis le 12 août 2026. Étapes : écrit à la CMA (246 € en 2027), convocation à la pratique dans les 2 mois après les résultats, carte remise en 3 mois au plus (environ 60 €), entreprise et RC professionnelle, registre (170 €, 2 mois au plus après le dossier complet), vignette (environ 35 €). 7 mois de délais maximaux cumulés après les résultats, hors temps morts ; frais obligatoires d'environ 547 €.
+- Nouveau : calendrier daté d'un cas fictif (session du 30 mars 2027 de la CMA Hauts-de-France), tableau des six sessions d'écrit 2027 et de leurs clôtures (25 à 39 jours avant), délais maximaux enchaînés, frais obligatoires 2027 additionnés.
+- Infographies : 3 (chiffres clés des conditions, barres « délai maximal par étape », barres « frais obligatoires ») et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : 39 affirmations et 6 calculs ; corrigés à sa demande : source de l'aptitude médicale (D3120-5 et formulaire, pas R3120-6), citation exacte de la CMA Nouvelle-Aquitaine, amende de 1 500 € citée telle quelle (carte « non valide », R3124-12), phrase sur l'assurance du véhicule retirée, « jusqu'à 7 mois » remplacé par « 7 mois de délais maximaux cumulés, hors temps morts », troisième hypothèse du calendrier écrite.
+- Détail : https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 31 décembre 2026, 9 h 10 · Question VTC du jour
 
 - Question : « Compte bancaire pro : est-il obligatoire pour un chauffeur VTC en micro-entreprise ? »

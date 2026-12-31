@@ -1,0 +1,529 @@
+{
+ "numero": 32,
+ "slug": "devenir-chauffeur-vtc-etapes-delais",
+ "date": "2026-12-31",
+ "domaine": "A",
+ "titre": "Devenir chauffeur VTC en 2027 : conditions, étapes et délais, de l'examen à la première course",
+ "titre_page": "Devenir chauffeur VTC en 2027 : conditions, étapes, délais et frais",
+ "description": "Devenir chauffeur VTC en 2027 : conditions, examen à 246 €, pratique sous 2 mois, carte sous 3 mois, registre à 170 € sous 2 mois. Calendrier et frais.",
+ "mots_cles": [
+  "devenir chauffeur VTC",
+  "comment devenir chauffeur VTC",
+  "devenir chauffeur VTC 2027",
+  "étapes pour devenir VTC",
+  "délai pour devenir chauffeur VTC",
+  "conditions pour être chauffeur VTC",
+  "carte VTC délai",
+  "registre VTC inscription",
+  "examen VTC 2027 dates",
+  "combien de temps pour devenir VTC"
+ ],
+ "chapeau": "Entre l'inscription à l'examen et la première course, il y a cinq étapes, et chacune a son délai. Voici les conditions à remplir, l'ordre des démarches, les délais maximaux fixés par les textes et les frais obligatoires en 2027, avec un calendrier daté.",
+ "en_bref": [
+  "Pour devenir chauffeur VTC en 2027, il faut un **permis B sorti de la période probatoire** (en général 3 ans, 2 ans après une conduite accompagnée), un casier judiciaire sans les condamnations listées par le Code des transports et un **avis médical positif d'un médecin agréé**. Depuis le 12 août 2026, l'**examen est la seule voie d'accès**.",
+  "Les étapes, dans l'ordre : l'**examen écrit** à la CMA (246 € en 2027), l'**épreuve pratique** (convocation dans les **2 mois** qui suivent les résultats de l'écrit), la **carte professionnelle** (remise en **3 mois** au plus après la demande, environ 60 €), puis, pour travailler à votre compte, l'entreprise, l'assurance et le **registre des VTC** (170 €, inscription en **2 mois** au plus après le dossier complet) et la vignette (environ 35 €). Ces trois délais maximaux cumulés font **7 mois** après les résultats de l'écrit, sans compter le temps entre deux démarches."
+ ],
+ "sections": [
+  {
+   "id": "exemple",
+   "titre": "Un exemple pour commencer : le calendrier d'Inès",
+   "blocs": [
+    "Inès a obtenu son permis B en mars 2024, après une conduite accompagnée. Elle veut devenir chauffeur VTC à son compte en 2027. Elle habite les Hauts-de-France et vise la session d'écrit du **mardi 30 mars 2027**.",
+    "Sa première date limite tombe bien avant l'examen : son dossier doit être complet, payé et validé au plus tard le **vendredi 26 février 2027 à 12 h**. Ensuite, chaque étape dépend de la précédente. Le tableau donne, pour chacune, la date la plus tardive permise par la CMA et par le Code des transports, avec trois hypothèses : des résultats de l'écrit publiés le 30 avril 2027, une demande de carte faite le 1er juillet 2027 et un dossier du registre envoyé dès la remise de la carte. Aucun texte lu ne fixe la date de publication des résultats.",
+    {
+     "tableau": {
+      "legende": "Calendrier d'Inès : dates limites des démarches (session du 30 mars 2027 de la CMA Hauts-de-France ; délais maximaux de la CMA et du Code des transports ; trois hypothèses)",
+      "colonnes": [
+       "Étape",
+       "Date",
+       "D'où vient la date"
+      ],
+      "lignes": [
+       [
+        "Dossier d'inscription complet et validé",
+        "26 février 2027 à 12 h",
+        "Calendrier 2027 de la CMA"
+       ],
+       [
+        "Épreuves écrites",
+        "30 mars 2027",
+        "Calendrier 2027 de la CMA"
+       ],
+       [
+        "Résultats de l'écrit",
+        "30 avril 2027",
+        "Hypothèse"
+       ],
+       [
+        "Convocation à l'épreuve pratique, au plus tard",
+        "30 juin 2027",
+        "2 mois après les résultats (CMA)"
+       ],
+       [
+        "Demande de carte professionnelle",
+        "1er juillet 2027",
+        "Hypothèse"
+       ],
+       [
+        "Carte remise, au plus tard",
+        "1er octobre 2027",
+        "3 mois après la demande (article R3120-6)"
+       ],
+       [
+        "Inscription au registre, au plus tard",
+        "1er décembre 2027",
+        "2 mois après le dossier complet, envoyé le 1er octobre (article R3122-2)"
+       ]
+      ]
+     }
+    },
+    "Dans le pire des cas, Inès attend donc **un peu plus de huit mois** entre l'écrit et son inscription au registre. Ce sont des **maximums**, pas des durées normales ; mais un dossier incomplet suffit à tout décaler."
+   ]
+  },
+  {
+   "id": "conditions",
+   "titre": "Les conditions à remplir avant de vous inscrire",
+   "blocs": [
+    {
+     "chiffres": {
+      "items": [
+       {
+        "valeur": "3 ans",
+        "texte": "de permis en général, pour sortir de la période probatoire"
+       },
+       {
+        "valeur": "2 ans",
+        "texte": "seulement après une conduite accompagnée"
+       },
+       {
+        "valeur": "10 ans",
+        "texte": "d'attente après un retrait définitif de la carte professionnelle"
+       },
+       {
+        "valeur": "5 ans",
+        "texte": "d'attente après une exclusion pour fraude à l'examen"
+       }
+      ],
+      "source": "Code des transports, article R3120-7 ; Entreprendre.Service-Public.fr, fiche F31027"
+     }
+    },
+    "Tout commence par le permis. Service-public demande un permis B obtenu « depuis 3 ans minimum (ou 2 ans si vous avez fait de la conduite accompagnée) ». Le texte dit la même chose autrement : on ne peut pas s'inscrire à l'examen tant que le **délai probatoire** du permis n'est pas expiré ([article R3120-7](../wiki/r3120-7.html) ; détails dans [la question sur le permis probatoire](../questions/2026-10-29-vtc-permis-probatoire.html)).",
+    "Le même article ferme l'examen dans deux autres cas :",
+    {
+     "liste": [
+      "**un retrait définitif de la carte professionnelle** dans les **10 ans** qui précèdent la demande ;",
+      "**une exclusion pour fraude** à un examen du transport de personnes dans les **5 ans** qui précèdent."
+     ]
+    },
+    "Deux autres conditions comptent pour la carte, donc pour exercer :",
+    {
+     "liste": [
+      "**l'honorabilité** ([article R3120-6](../wiki/r3120-6.html)) : le bulletin n° 2 du casier judiciaire ne doit porter aucune des condamnations de l'[article R3120-8](../wiki/r3120-8.html), par exemple une peine d'au moins six mois de prison pour vol ou escroquerie (voir [la question sur le casier judiciaire](../questions/2026-11-12-casier-judiciaire-vtc-condamnations.html)) ;",
+      "**l'aptitude médicale** : un avis médical positif, donné par un médecin agréé par le préfet (visite périodique prévue par l'[article D3120-5](../wiki/d3120-5.html), certificat demandé par le formulaire de la carte)."
+     ]
+    },
+    "Deux idées fausses circulent encore. D'abord, **l'expérience ne remplace plus l'examen** : selon Service-public, « à compter du 12 août 2026, l'expérience professionnelle ne permet plus d'accéder à la profession », sauf pour les demandes déposées avant cette date. Ensuite, **le brevet de secourisme** « n'est plus obligatoire », même s'il reste conseillé."
+   ]
+  },
+  {
+   "id": "examen",
+   "titre": "Étape 1 : l'examen écrit, auprès de la CMA de votre région",
+   "blocs": [
+    "L'examen est organisé par les chambres de métiers et de l'artisanat (CMA). Il comprend des épreuves écrites d'admissibilité, puis une épreuve pratique d'admission (article R3120-7). Une formation n'est pas obligatoire ; Service-public la dit « fortement recommandée » et l'estime entre 400 € et 3 000 € environ (voir [le guide de la formation VTC](formation-vtc-prix-duree-financement-cpf.html)).",
+    "Les droits d'inscription changent au 1er janvier 2027. Pour un dossier payé en 2027, la CMA Hauts-de-France et la CMA Nouvelle-Aquitaine affichent le même tarif :",
+    {
+     "liste": [
+      "**examen complet** (écrit et pratique) : **246 €** (241 € en 2026) ;",
+      "**épreuve pratique seule**, en cas de nouvelle présentation : **120 €** (118 € en 2026)."
+     ]
+    },
+    "Les pièces du dossier sont décrites dans [la question sur l'inscription à l'examen](../questions/2026-12-01-inscription-examen-vtc-pieces-a-fournir.html). La CMA Nouvelle-Aquitaine liste notamment une pièce d'identité, un justificatif de domicile de moins de 3 mois et un permis « hors période probatoire ». Le dossier y est « instruit dans les 5 jours ouvrés » : déposé à la dernière minute, il risque de ne pas pouvoir être complété à temps.",
+    "Voici les six sessions d'écrit publiées pour 2027 par la CMA Hauts-de-France, avec leur clôture. À cette date, le dossier doit être complet, payé et « entièrement validé » ; sinon, il passe à la session suivante.",
+    {
+     "tableau": {
+      "legende": "Sessions d'écrit (admissibilité) 2027 de la CMA Hauts-de-France et clôture des inscriptions, lues le 31 décembre 2026",
+      "colonnes": [
+       "Session d'écrit",
+       "Clôture (dossier complet et validé)"
+      ],
+      "lignes": [
+       [
+        "Mardi 26 janvier 2027",
+        "Vendredi 18 décembre 2026 à 12 h (passée)"
+       ],
+       [
+        "Mardi 30 mars 2027",
+        "Vendredi 26 février 2027 à 12 h"
+       ],
+       [
+        "Mardi 25 mai 2027",
+        "Vendredi 30 avril 2027 à 12 h"
+       ],
+       [
+        "Mardi 29 juin 2027",
+        "Vendredi 4 juin 2027 à 12 h"
+       ],
+       [
+        "Mardi 28 septembre 2027",
+        "Vendredi 27 août 2027 à 12 h"
+       ],
+       [
+        "Mardi 16 novembre 2027",
+        "Vendredi 15 octobre 2027 à 12 h"
+       ]
+      ]
+     }
+    },
+    "« C'est un examen national : les dates des épreuves écrites sont fixes », indique la CMA Nouvelle-Aquitaine. Mais selon le règlement général des CMA, chaque CMA retient ses dates et fixe le calendrier de la pratique, et la CMA Hauts-de-France prévient que dates, lieux et périodes d'inscription peuvent être modifiés : consultez toujours le calendrier de la vôtre. Pour réussir l'écrit, voir [le barème et les notes éliminatoires](reussir-examen-vtc-premier-coup.html) et [le programme des sept épreuves](programme-examen-vtc-epreuves.html)."
+   ]
+  },
+  {
+   "id": "pratique",
+   "titre": "Étape 2 : l'épreuve pratique, dans les deux mois",
+   "blocs": [
+    "Une fois admissible, vous êtes convoqué à l'épreuve pratique. La CMA Hauts-de-France l'organise « dans un délai maximum de deux mois suivant la publication des résultats » de l'écrit ; le règlement général des CMA prévoit une convocation dans les deux mois suivant la proclamation des résultats.",
+    "C'est une conduite d'au moins 20 minutes, notée sur 20, avec la voiture à double commande que vous fournissez (voir [le déroulé de l'épreuve pratique](epreuve-pratique-examen-vtc.html)).",
+    "En cas d'échec, l'admissibilité n'est pas perdue tout de suite. Selon la CMA Hauts-de-France, un candidat admissible « peut se présenter trois fois à l'épreuve d'admission dans un délai d'un an » à compter de la publication des résultats ; au-delà, il doit repasser tout l'examen. Chaque nouvelle présentation à la pratique coûte 120 € en 2027.",
+    "Quand vous réussissez, la CMA vous remet une **attestation de réussite**. C'est elle qui ouvre l'étape suivante."
+   ]
+  },
+  {
+   "id": "carte",
+   "titre": "Étape 3 : la visite médicale et la carte professionnelle, en trois mois au plus",
+   "blocs": [
+    "Service-public est clair : dès réception de l'attestation, « vous devez demander votre carte professionnelle ». La démarche se fait en ligne et la carte est délivrée par le préfet de votre lieu de domicile. Le formulaire prévient : « tout dossier incomplet sera rejeté ».",
+    "La pièce qui se prépare à l'avance, c'est le **certificat médical** : le formulaire demande le Cerfa n° 14880*02, « établi depuis moins de 2 ans » et « délivré par un médecin agréé par une préfecture », mention VTC cochée. Ce n'est pas votre médecin traitant. Selon Service-public, le contrôle médical coûte **36 €**, non pris en charge par l'Assurance maladie (voir [la question sur la visite médicale](../questions/2026-11-02-visite-medicale-vtc-tous-les-combien.html)). Faites-le pendant que vous attendez les résultats : le certificat reste utilisable deux ans.",
+    "Le délai est fixé par le Code des transports : la préfecture « remet la carte professionnelle dans un délai maximum de trois mois suivant la date de la demande » (article R3120-6). Le prix, lui, est donné par Service-public : « environ 60 € », réclamés par courriel de l'Imprimerie nationale. La carte vaut cinq ans. Pièces, délais affichés et renouvellement sont détaillés dans [le guide de la carte VTC](carte-vtc-demande-renouvellement.html).",
+    {
+     "idee_recue": {
+      "idee": "Avec l'attestation de réussite à l'examen, on peut déjà faire ses premières courses",
+      "realite": "Non. Il faut une **carte professionnelle** ([article L3120-2-2](../wiki/l3120-2-2.html)) ; exercer sans carte en cours de validité est une contravention de cinquième classe ([article R3124-12](../wiki/r3124-12.html)), et Service-public indique que « l'amende pour détention d'une carte professionnelle non valide est de **1 500 €** ». L'attestation sert seulement à demander la carte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "entreprise",
+   "titre": "Étape 4 : l'entreprise et l'assurance, pendant l'attente de la carte",
+   "blocs": [
+    "Si vous voulez travailler à votre compte, il vous faut une entreprise. Service-public précise qu'« en tant que chauffeur VTC, vous relevez du secteur artisanal » : la déclaration se fait sur le guichet des formalités des entreprises et l'entreprise est inscrite au registre national des entreprises (RNE). Le choix du statut est expliqué dans [le guide micro-entreprise, EURL ou SASU](statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html).",
+    "Il vous faut aussi une **assurance responsabilité civile professionnelle** : vous devez pouvoir en justifier « à tout moment » ([article L3120-4](../wiki/l3120-4.html)). Selon Service-public, rouler sans elle expose à une amende pouvant aller « jusqu'à 3 750 € ». Les autres assurances, celle de la voiture comprise, sont présentées dans [le guide de l'assurance VTC](assurance-vtc-obligations-chauffeur.html).",
+    "Ces deux démarches ne dépendent pas de la carte : faites-les pendant que la préfecture instruit votre demande.",
+    {
+     "note": "Vous voulez commencer comme salarié ? Dans ce cas, c'est votre employeur, l'exploitant, qui est inscrit au registre ; il y déclare votre nom, le numéro de votre carte et les voitures utilisées (article L3122-3). Vous avez seulement besoin de votre carte. Voir [salarié ou indépendant](chauffeur-vtc-salarie-ou-independant.html)."
+    }
+   ]
+  },
+  {
+   "id": "registre",
+   "titre": "Étape 5 : le registre des VTC et la vignette, en deux mois au plus",
+   "blocs": [
+    "Dernière étape pour un chauffeur à son compte : inscrire son entreprise au **registre des exploitants de VTC**. L'inscription se fait en ligne et, selon Service-public, « son coût est de 170 € ». Le dossier comprend notamment ([article R3122-1](../wiki/r3122-1.html) et fiche F31027) :",
+    {
+     "liste": [
+      "l'attestation d'**assurance responsabilité civile professionnelle** ;",
+      "le justificatif d'**immatriculation de l'entreprise** ;",
+      "pour chaque voiture, une copie du **certificat d'immatriculation** (carte grise) ;",
+      "pour chaque conducteur, une copie de la **carte professionnelle** : c'est pourquoi le registre vient après la carte ;",
+      "la preuve de la **capacité financière** : être propriétaire de la voiture, la louer pour au moins six mois, ou présenter une garantie de **1 500 € par véhicule** ([article R3122-9](../wiki/r3122-9.html))."
+     ]
+    },
+    "Le délai est fixé par l'[article R3122-2](../wiki/r3122-2.html) : l'inscription est faite « dans un délai de deux mois à compter de l'envoi du dossier complet », frais payés. Un dossier incomplet n'est pas refusé d'emblée : une mise en demeure vous invite d'abord à le compléter (voir [la question sur le délai du registre](../questions/2026-11-15-inscription-registre-vtc-delai.html)). L'inscription se renouvelle tous les cinq ans (article L3122-3).",
+    "Une fois inscrit, vous commandez la **vignette** depuis l'espace du registre : Service-public en donne un coût « de 35 € environ ». C'est une vignette rouge autocollante, selon Service-public ([article R3122-8](../wiki/r3122-8.html) ; voir [où coller la vignette](../questions/2026-11-03-vignette-vtc-ou-la-coller.html))."
+   ]
+  },
+  {
+   "id": "delais",
+   "titre": "Combien de temps au total ? 7 mois de délais maximaux après les résultats de l'écrit",
+   "blocs": [
+    "Trois délais maximaux sont écrits : la convocation à la pratique (2 mois au plus après les résultats, selon la CMA), puis, selon le Code des transports, la remise de la carte (3 mois au plus après la demande) et l'inscription au registre (2 mois au plus après le dossier complet). Ils s'enchaînent : la carte suppose l'attestation, le registre la carte.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Délai maximal fixé pour chaque étape après l'écrit",
+      "lecture": "La carte professionnelle est l'étape la plus longue ; mis bout à bout, les trois délais maximaux font 7 mois, sans les temps morts entre deux démarches.",
+      "series": [
+       "Délai maximal"
+      ],
+      "max": 3,
+      "groupes": [
+       {
+        "libelle": "Convocation à l'épreuve pratique, après les résultats de l'écrit",
+        "valeurs": [
+         2
+        ],
+        "affiche": [
+         "2 mois"
+        ]
+       },
+       {
+        "libelle": "Remise de la carte, après la demande",
+        "valeurs": [
+         3
+        ],
+        "affiche": [
+         "3 mois"
+        ]
+       },
+       {
+        "libelle": "Inscription au registre, après le dossier complet",
+        "valeurs": [
+         2
+        ],
+        "affiche": [
+         "2 mois"
+        ]
+       }
+      ],
+      "source": "CMA Hauts-de-France et règlement général des CMA (pratique) ; Code des transports, articles R3120-6 (carte) et R3122-2 (registre)",
+      "tableau": {
+       "legende": "Délais maximaux après l'écrit",
+       "colonnes": [
+        "Étape",
+        "Délai maximal",
+        "Point de départ"
+       ],
+       "lignes": [
+        [
+         "Convocation à l'épreuve pratique",
+         "2 mois",
+         "Publication des résultats de l'écrit"
+        ],
+        [
+         "Remise de la carte professionnelle",
+         "3 mois",
+         "Date de la demande"
+        ],
+        [
+         "Inscription au registre des VTC",
+         "2 mois",
+         "Envoi du dossier complet, frais payés"
+        ]
+       ]
+      }
+     }
+    },
+    "Additionnés, ces maximums font **7 mois** (2 + 3 + 2). Ce n'est pas un plafond : il faut y ajouter le temps entre deux démarches, l'attente des résultats de l'écrit et l'envoi de la vignette. Le seul levier qui dépend de vous : avoir chaque pièce prête avant chaque étape.",
+    "Avant même l'écrit, prévoyez le temps de l'inscription : en Hauts-de-France, la clôture tombe 25 à 39 jours avant la session (calcul sur les six sessions de 2027)."
+   ]
+  },
+  {
+   "id": "frais",
+   "titre": "Les frais obligatoires : environ 547 € en 2027",
+   "blocs": [
+    "Hors formation, voiture et assurances, cinq dépenses sont imposées à un chauffeur qui se lance à son compte. Deux montants étant donnés « environ », le total est un ordre de grandeur.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Les frais obligatoires pour devenir chauffeur VTC à son compte en 2027",
+      "lecture": "L'examen et le registre font plus des trois quarts des frais obligatoires.",
+      "series": [
+       "Montant"
+      ],
+      "max": 250,
+      "groupes": [
+       {
+        "libelle": "Examen complet (dossier payé en 2027)",
+        "valeurs": [
+         246
+        ],
+        "affiche": [
+         "246 €"
+        ]
+       },
+       {
+        "libelle": "Inscription au registre des VTC",
+        "valeurs": [
+         170
+        ],
+        "affiche": [
+         "170 €"
+        ]
+       },
+       {
+        "libelle": "Carte professionnelle",
+        "valeurs": [
+         60
+        ],
+        "affiche": [
+         "environ 60 €"
+        ]
+       },
+       {
+        "libelle": "Contrôle médical",
+        "valeurs": [
+         36
+        ],
+        "affiche": [
+         "36 €"
+        ]
+       },
+       {
+        "libelle": "Vignette",
+        "valeurs": [
+         35
+        ],
+        "affiche": [
+         "environ 35 €"
+        ]
+       }
+      ],
+      "source": "CMA Hauts-de-France et CMA Nouvelle-Aquitaine (examen) ; Service-Public.fr, fiches F31027 et F36483",
+      "tableau": {
+       "legende": "Frais obligatoires en 2027, hors formation, voiture et assurances",
+       "colonnes": [
+        "Frais",
+        "Montant",
+        "Source"
+       ],
+       "nombres": [
+        1
+       ],
+       "lignes": [
+        [
+         "Examen complet (dossier payé en 2027)",
+         "246 €",
+         "CMA"
+        ],
+        [
+         "Inscription au registre des VTC",
+         "170 €",
+         "Service-public, F31027"
+        ],
+        [
+         "Carte professionnelle",
+         "environ 60 €",
+         "Service-public, F31027"
+        ],
+        [
+         "Contrôle médical",
+         "36 €",
+         "Service-public, F36483"
+        ],
+        [
+         "Vignette",
+         "environ 35 €",
+         "Service-public, F31027"
+        ]
+       ],
+       "total": [
+        [
+         "Total",
+         "environ 547 €",
+         "Notre calcul"
+        ]
+       ]
+      }
+     }
+    },
+    "Examen et registre pèsent 416 € sur ce total, soit 76 %. Un échec à la pratique ajoute 120 € par nouvelle présentation ; un échec à l'écrit, 246 € de plus. Le budget complet, formation, voiture et assurances comprises, est calculé dans [Combien coûte vraiment le lancement en VTC ?](cout-pour-devenir-chauffeur-vtc.html)."
+   ]
+  },
+  {
+   "id": "liste",
+   "titre": "Avant de commencer : six vérifications",
+   "blocs": [
+    {
+     "liste": [
+      "**Votre permis** est-il sorti de la période probatoire à la date où vous déposerez votre dossier ?",
+      "**Votre casier** (bulletin n° 2) est-il vierge des condamnations de l'article R3120-8 ?",
+      "**La date de clôture** de la session visée est-elle notée, avec une marge pour compléter le dossier ?",
+      "**Le médecin agréé** est-il trouvé, sur la liste de votre préfecture, pour passer la visite pendant l'attente des résultats ?",
+      "**L'entreprise et l'assurance responsabilité civile professionnelle** sont-elles prêtes à lancer pendant l'instruction de la carte ?",
+      "**La voiture** est-elle conforme (voir [acheter, louer ou LOA](acheter-louer-loa-voiture-vtc.html)), et la preuve de capacité financière prête ?"
+     ]
+    },
+    {
+     "note": "Ce guide présente les règles générales au 31 décembre 2026. Les calendriers, centres et tarifs de l'examen varient d'une CMA à l'autre et peuvent changer : vérifiez ceux de votre région le jour de votre inscription. Pour un choix de statut ou de financement, faites le point avec un expert-comptable ou un conseiller selon votre situation."
+    }
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Pour devenir chauffeur VTC, il faut un permis B sorti de la période probatoire (en général 3 ans, 2 ans après une conduite accompagnée), un casier sans les condamnations de l'article R3120-8 et un avis médical d'un médecin agréé ; depuis le 12 août 2026, l'examen est la seule voie d'accès.",
+  "Les délais maximaux s'enchaînent : convocation à l'épreuve pratique dans les 2 mois après les résultats de l'écrit, carte professionnelle dans les 3 mois après la demande, registre dans les 2 mois après le dossier complet, soit 7 mois de délais maximaux cumulés, sans compter le temps entre deux démarches.",
+  "Les frais obligatoires sont d'environ 547 € en 2027 : examen 246 €, registre 170 €, carte environ 60 €, contrôle médical 36 €, vignette environ 35 €."
+ ],
+ "wiki": [
+  "r3120-7",
+  "r3120-6",
+  "r3120-8",
+  "l3120-2-2",
+  "l3120-4",
+  "r3122-1",
+  "r3122-2",
+  "r3122-9",
+  "r3122-8",
+  "l3122-3"
+ ],
+ "fiches": [
+  [
+   "A2.1",
+   "Les conditions d'accès à la profession"
+  ],
+  [
+   "A2.4",
+   "L'examen, seule porte d'entrée"
+  ],
+  [
+   "A2.3",
+   "L'aptitude médicale"
+  ],
+  [
+   "G1.2",
+   "S'inscrire au registre des VTC"
+  ],
+  [
+   "G1.3",
+   "La capacité financière de l'exploitant"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) : conditions, examen, carte, registre à 170 €, vignette, entreprise, assurance",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "CMA Hauts-de-France, « Examen Taxi et VTC » : droits d'inscription 2026 et 2027, calendrier 2027 des sessions d'admissibilité et clôtures, épreuve d'admission",
+   "url": "https://www.cma-hautsdefrance.fr/examen-taxi-et-vtc/",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "CMA Nouvelle-Aquitaine, « Examen Taxi et VTC » (mise à jour du 26 novembre 2026) : tarifs 2027, pièces du dossier, conditions d'inscription, dates nationales",
+   "url": "https://cma-nouvelleaquitaine.fr/ressources/examen-taxi-et-vtc",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "CMA, règlement général de l'examen de conducteur de taxi, de VTC et de VMDTR (version du 30 octobre 2019), copie publiée par la CMA Provence-Alpes-Côte d'Azur : convocation à l'admission dans les deux mois",
+   "url": "https://www.cmar-paca.fr/galerie/f643f0cd46d38c0ed046c642db5156e7.pdf",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "demarche.numerique.gouv.fr, « Demande de carte professionnelle de conducteur de VTC par examen » (pièces demandées, certificat médical)",
+   "url": "https://demarche.numerique.gouv.fr/commencer/demande-de-carte-pro-de-vtc-examen/dossier_vide",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "Service-Public.fr, « Contrôle médical obligatoire pour le permis de conduire professionnel » (fiche F36483) : 36 €, médecin agréé, non remboursé",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36483/1_0?idFicheParent=F2686",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "Bpifrance Création, « Voiture de transport avec chauffeur (VTC) - Réglementation » (mise à jour du 16 novembre 2026) : carte délivrée en trois mois au plus, fin de l'accès par l'expérience au 12 août 2026",
+   "url": "https://bpifrance-creation.fr/activites-reglementees/voiture-transport-chauffeur-vtc",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "Ministère chargé des transports (DGITM), recueil des textes applicables au transport public particulier de personnes (mis à jour le 7 janvier 2020) : articles R3120-6 et R3122-2",
+   "url": "https://www.ecologique-solidaire.gouv.fr/sites/default/files/Recueil%20des%20textes%20applicables%20au%20transport%20public%20particulier%20de%20personnes%20(Mis%20%C3%A0%20jour%20le%20070120).pdf",
+   "date": "consulté le 31 décembre 2026"
+  },
+  {
+   "nom": "Légifrance, Code des transports, articles R3120-6 (version issue du décret n° 2026-764 du 5 août 2026), R3120-7, R3120-8, L3120-2-2, L3120-4, L3122-3, R3122-1, R3122-2, R3122-8 et R3122-9 (textes recopiés dans le wiki du site, concordants avec le recueil du ministère et les fiches lues ce jour)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054659832",
+   "date": "vérifiés le 25 octobre et le 25 novembre 2026"
+  }
+ ],
+ "verifie": "31 décembre 2026"
+}
