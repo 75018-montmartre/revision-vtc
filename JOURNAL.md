@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 1er janvier 2027, 10 h 50 · Article n° 33 (tâche tous les deux jours)
+
+- Titre : « Créer sa micro-entreprise de chauffeur VTC en 2027 : démarches, code APE 49.33H et premières échéances » (épreuve B, fiches B1.6, B1.2, B5.1, B4.2, B2.2)
+- Page : https://revision-vtc.fr/dossiers/creer-micro-entreprise-chauffeur-vtc-2027.html
+- En bref : secteur artisanal ; déclaration en ligne sur le guichet des formalités des entreprises, au plus tôt 1 mois avant le début et au plus tard 15 jours après ; inscription au RNE gratuite. Depuis le 1er janvier 2027, code APE VTC 49.33H (au lieu de 49.32Z), taxis 49.33G, attribué automatiquement par l'Insee. Option trimestrielle dans le mois qui suit le début ; Acre dans les 60 jours (15,9 % au lieu de 21,2 %, jusqu'à la fin du 3e trimestre civil suivant) ; première déclaration trimestrielle au 31 juillet 2027 pour un début le 1er mars 2027.
+- Nouveau : premier contenu du site sur le changement de code APE (NAF 2025) et sur l'immatriculation pas à pas ; calendrier daté d'un cas fictif (début le 1er mars 2027), tableau des premières déclarations trimestrielles pour trois dates de début, tableau des codes avant / après.
+- Infographies : 2 (chiffres clés « 1 mois, 15 jours, 0 € » ; barres « cotisations sociales sur 3 000 € » : 477, 636, 687 €) et un encadré idée reçue. Pas de photo.
+- Relecture indépendante : toutes les affirmations vérifiées ; corrigés à sa demande : dates de la première déclaration mensuelle retirées (règle « fin du mois suivant les 3 premiers mois » ambiguë pour un début le 1er du mois, renvoi à l'espace Urssaf), durée limitée de l'Acre ajoutée (fiche F11677), CFP et taxe de chambre de métiers signalées hors graphique, « tenu par l'INPI » et « l'entreprise ne dépend pas de la carte » retirés, attribution d'une citation corrigée (F33050 et non Insee), lien du livre des recettes réparé.
+- Sources lues ce jour : Service-Public F36746, F33050 (vérifiée le 1er janvier 2027), F23257, F36232, F11677, F31027, actualité A18795 ; Insee (sous-classes 49.33H et 49.33G, pages NAF 2025) ; economie.gouv.fr ; LégiSocial ; Portail Auto-Entrepreneur ; Bpifrance Création. Non lues : Insee 9167164 (« client_error ») ; table de correspondance NAF ; autoentrepreneur.urssaf.fr.
+- Écarté faute de certitude : date exacte de la première déclaration mensuelle pour un début le 1er du mois ; délai d'obtention du Siren ; stage de préparation à l'installation ; code APRM des artisans.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index des guides et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt et l'index des guides.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 1er janvier 2027, 9 h 10 · Question VTC du jour
 
 - Question : « Âge minimum pour devenir chauffeur VTC : à partir de quel âge peut-on passer l'examen ? »

@@ -1,0 +1,446 @@
+{
+  "numero": 33,
+  "slug": "creer-micro-entreprise-chauffeur-vtc-2027",
+  "domaine": "B",
+  "date": "2027-01-01",
+  "titre": "Créer sa micro-entreprise de chauffeur VTC en 2027 : démarches, code APE 49.33H et premières échéances",
+  "titre_page": "Créer sa micro-entreprise VTC en 2027 : démarches, code APE, délais",
+  "description": "Micro-entreprise VTC en 2027 : déclaration gratuite au guichet unique, 15 jours après le début au plus tard, code APE 49.33H, Acre dans les 60 jours.",
+  "mots_cles": [
+    "créer micro-entreprise VTC",
+    "auto-entrepreneur VTC démarches",
+    "code APE VTC",
+    "code APE VTC 2027",
+    "49.33H",
+    "code NAF chauffeur VTC",
+    "immatriculation micro-entreprise VTC",
+    "guichet unique INPI VTC",
+    "première déclaration Urssaf auto-entrepreneur",
+    "Acre VTC délai"
+  ],
+  "chapeau": "Vous avez réussi l'examen et vous voulez rouler à votre compte ? Voici comment déclarer votre micro-entreprise, ce que le nouveau code APE change au 1er janvier 2027, les choix à faire au départ et les dates à ne pas manquer la première année, avec un calendrier daté.",
+  "en_bref": [
+    "Un chauffeur VTC relève du **secteur artisanal** : sa micro-entreprise se déclare **en ligne, sur le guichet des formalités des entreprises**, et elle est inscrite au **registre national des entreprises (RNE)**. Pour une activité artisanale, cette inscription est **gratuite**. La déclaration se fait **au plus tôt 1 mois avant** le début de l'activité et **au plus tard dans les 15 jours** qui suivent (Service-Public, fiche F36746).",
+    "Depuis le **1er janvier 2027**, le code APE d'un chauffeur VTC n'est plus le 49.32Z, partagé avec les taxis, mais le **49.33H** ; les taxis passent en 49.33G. L'Insee l'attribue automatiquement, sans démarche. Ensuite, trois dates comptent : l'option pour déclarer **tous les 3 mois** se prend dans le mois qui suit le début de l'activité, l'**Acre** se demande dans les **60 jours**, et la première déclaration de chiffre d'affaires regroupe les premiers mois d'activité (le **31 juillet 2027** pour un début le 1er mars 2027 en déclaration trimestrielle)."
+  ],
+  "sections": [
+    {
+      "id": "exemple",
+      "titre": "Un exemple pour commencer : Samir démarre le 1er mars 2027",
+      "blocs": [
+        "Samir a réussi l'examen VTC et attend sa carte professionnelle. Il veut travailler à son compte, en micro-entreprise, et fixe le début de son activité au **lundi 1er mars 2027**.",
+        "Il a une fenêtre pour déclarer son entreprise : au plus tôt le **1er février 2027** (un mois avant), au plus tard **dans les 15 jours** qui suivent le 1er mars. Le tableau rassemble les dates de sa première année.",
+        {
+          "tableau": {
+            "legende": "Calendrier de Samir, micro-entrepreneur VTC qui commence le 1er mars 2027 (notre calcul à partir des fiches F36746, F23257 et F11677 de Service-Public)",
+            "colonnes": [
+              "Démarche",
+              "Date limite",
+              "Règle"
+            ],
+            "lignes": [
+              [
+                "Déclarer la micro-entreprise",
+                "dans les 15 jours après le 1er mars 2027 (au plus tôt le 1er février)",
+                "Fiche F36746"
+              ],
+              [
+                "Choisir de déclarer tous les 3 mois (sinon : chaque mois)",
+                "dans le mois qui suit le 1er mars 2027",
+                "Fiche F23257"
+              ],
+              [
+                "Demander l'Acre",
+                "30 avril 2027 (60e jour)",
+                "Fiche F11677, actualité A18795"
+              ],
+              [
+                "Fin de l'Acre, si elle est accordée",
+                "31 décembre 2027 (fin du 3e trimestre civil qui suit le début)",
+                "Fiche F11677"
+              ],
+              [
+                "Première déclaration de chiffre d'affaires, tous les 3 mois (de mars à fin juin)",
+                "31 juillet 2027",
+                "Fiche F23257"
+              ],
+              [
+                "Première déclaration de chiffre d'affaires, chaque mois",
+                "avant la fin du mois qui suit ses 3 premiers mois d'activité : la date exacte s'affiche dans son espace Urssaf",
+                "Fiche F23257"
+              ]
+            ]
+          }
+        },
+        "Une seule date reste à confirmer dans son espace Urssaf : celle de la première déclaration mensuelle. La fiche officielle donne la règle et un exemple, mais pas le cas d'une activité commencée le 1er du mois."
+      ]
+    },
+    {
+      "id": "quand",
+      "titre": "Quand et où déclarer : le guichet unique, gratuitement",
+      "blocs": [
+        {
+          "chiffres": {
+            "items": [
+              {
+                "valeur": "1 mois",
+                "texte": "avant le début de l'activité, au plus tôt, pour déclarer"
+              },
+              {
+                "valeur": "15 jours",
+                "texte": "après le début de l'activité, au plus tard"
+              },
+              {
+                "valeur": "0 €",
+                "texte": "pour l'inscription au RNE d'une activité artisanale"
+              }
+            ],
+            "source": "Entreprendre.Service-Public.fr, fiche F36746"
+          }
+        },
+        "Service-public le dit clairement : « en tant que chauffeur VTC, vous relevez du secteur artisanal » (fiche F31027). Pour une micro-entreprise artisanale, la fiche F36746 précise :",
+        {
+          "liste": [
+            "**Où** : « en ligne sur le site internet du guichet des formalités des entreprises » ;",
+            "**Quand** : « au plus tôt 1 mois » avant le début de l'activité, « au plus tard dans les 15 jours » qui suivent ;",
+            "**Quel registre** : la micro-entreprise est inscrite au **registre national des entreprises (RNE)** ;",
+            "**Combien** : « Pour une activité artisanale ou libérale, l'inscription au RNE est gratuite », soit **0 €**."
+          ]
+        },
+        "L'inscription au **registre des VTC**, elle, demande à la fois le justificatif d'immatriculation de l'entreprise **et** la copie de la carte professionnelle ([article R3122-1](../wiki/r3122-1.html)) : elle vient donc après ces deux démarches. L'ordre complet est détaillé dans [le guide « Devenir chauffeur VTC en 2027 »](devenir-chauffeur-vtc-etapes-delais.html).",
+        {
+          "idee_recue": {
+            "idee": "Il faut payer un intermédiaire pour créer sa micro-entreprise",
+            "realite": "Non. La déclaration se fait soi-même, en ligne, et l'inscription au RNE d'une activité artisanale est **gratuite** (fiche F36746)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dossier",
+      "titre": "Le dossier : les pièces à fournir et ce que vous recevez",
+      "blocs": [
+        "La fiche F36746 de Service-Public liste les pièces à joindre à la déclaration :",
+        {
+          "liste": [
+            "un **justificatif de domicile**, « avec l'adresse clairement identifiable (facture d'eau, d'électricité ou de gaz par exemple) » ;",
+            "une **déclaration sur l'honneur de non-condamnation** et une attestation de filiation, « datée et signée par l'entrepreneur » ;",
+            "une **copie de votre pièce d'identité** ;",
+            "pour une activité réglementée, une copie de l'autorisation d'exercice, du diplôme ou du titre. Bpifrance Création parle, pour les activités réglementées, d'un « justificatif de la qualification professionnelle »."
+          ]
+        },
+        "Une fois le dossier déposé, vous recevez un **récépissé** portant la mention « En attente d'immatriculation », valable **1 mois** au plus. Si un élément manque, vous avez **15 jours ouvrables** pour le transmettre. Vient ensuite le **justificatif d'immatriculation**, qui porte votre numéro **Siren** et votre **code APE** (fiche F36746).",
+        {
+          "note": "Attention aux déclarations fausses : donner de mauvaise foi des informations inexactes est puni de 4 500 € d'amende et 6 mois d'emprisonnement, et exercer sans être immatriculé au RNE est un délit puni d'une amende de 7 500 € (fiche F36746). Ne pas être inscrit au registre des VTC est une autre infraction ([article L3124-7](../wiki/l3124-7.html))."
+        }
+      ]
+    },
+    {
+      "id": "code-ape",
+      "titre": "Code APE 2027 : le VTC passe de 49.32Z à 49.33H",
+      "blocs": [
+        "Le code APE (ou code NAF) identifie l'activité principale de l'entreprise. Il est « attribué automatiquement par l'Insee » lors de l'immatriculation : « L'entrepreneur n'a aucune démarche à effectuer pour l'obtenir » (fiche F33050, vérifiée le 1er janvier 2027).",
+        "Nouveauté du **1er janvier 2027** : la nouvelle nomenclature, la **NAF 2025**, entre en vigueur, et « toutes les entreprises et tous les établissements se voient attribuer un nouveau code APE » (fiche F33050), micro-entrepreneurs compris, précise l'Insee. Pour les chauffeurs, la fiche F33050 donne l'exemple exact : « Activité de chauffeur de VTC, le code APE est le 49.32Z (49.33H à partir de 2027), le même que pour les taxis aujourd'hui », et « un code différent sera appliqué aux taxis, le 49.33G ».",
+        {
+          "tableau": {
+            "legende": "Code APE des chauffeurs VTC et des taxis, avant et depuis le 1er janvier 2027 (fiche F33050 de Service-Public ; intitulés de la NAF 2025, Insee)",
+            "colonnes": [
+              "Activité",
+              "Jusqu'au 31 décembre 2026",
+              "Depuis le 1er janvier 2027",
+              "Intitulé de la NAF 2025"
+            ],
+            "lignes": [
+              [
+                "Chauffeur VTC",
+                "49.32Z",
+                "49.33H",
+                "Autre transport de personnes sur demande par véhicule avec chauffeur"
+              ],
+              [
+                "Taxi",
+                "49.32Z",
+                "49.33G",
+                "Transport de personnes par taxi"
+              ]
+            ]
+          }
+        },
+        "Selon l'Insee, la sous-classe 49.33H comprend « le transport de voyageurs sur demande, par véhicule de transport avec chauffeur (VTC) de 9 personnes au maximum », autre qu'un taxi, ainsi que les deux ou trois roues motorisés (VMDTR). Elle ne comprend pas les plateformes qui mettent en relation : ces « activités de service d'intermédiation pour le transport de personnes » relèvent de la sous-classe 52.32Y.",
+        "Ce que ce code change pour vous : **presque rien**. Il « n'a pas de valeur juridique » et ne peut pas, à lui seul, justifier l'application ou non de certains droits (fiche F33050). Votre carte, votre registre et vos cotisations ne dépendent pas de lui. Deux réflexes utiles :",
+        {
+          "liste": [
+            "**Vérifiez votre code** sur le site sirene.gouv.fr en tapant votre numéro Siren : le nouveau code apparaît sous « Code APE 2025 » (fiche F33050).",
+            "**Code erroné ?** Si vous n'avez pas changé d'activité, signalez l'anomalie à l'Insee par le service en ligne « Demander la modification du code d'activité principale ». Si vous changez vraiment d'activité, la démarche se fait sur le guichet des formalités des entreprises (fiche F33050)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choix",
+      "titre": "Les choix à faire au départ : rythme des déclarations, Acre, versement libératoire",
+      "blocs": [
+        "Trois décisions se prennent dans les premières semaines. Aucune n'est bonne pour tout le monde : elles dépendent de votre situation.",
+        "**1. Déclarer chaque mois ou tous les 3 mois.** La déclaration mensuelle s'applique d'office. L'option pour déclarer tous les 3 mois se prend « dans le mois qui suit le début de votre activité », et elle « vaut pour l'année civile » (fiche F23257). Pour changer de rythme une année donnée, la demande se fait avant le 31 octobre de l'année précédente.",
+        "**2. L'Acre, une réduction de cotisations en début d'activité.** Pour une micro-entreprise créée depuis le 1er juillet 2026, l'exonération « passe de 50 à 25 % » (décret n° 2026-69 du 6 février 2026, actualité A18795 de Service-Public). Le taux de cotisations est alors de 75 % du taux normal, soit **15,9 %** au lieu de 21,2 % pour une prestation de services (fiche F11677). Elle n'est pas automatique : la demande se fait dans les **60 jours** qui suivent le début de l'activité, soit le **30 avril 2027** pour Samir. Et elle ne dure pas : elle s'arrête à la fin du **3e trimestre civil** qui suit le début de l'activité, le **31 décembre 2027** pour Samir (notre calcul d'après la fiche F11677, qui conseille de démarrer en début de trimestre). Les publics qui y ont droit sont détaillés dans [le guide du chômeur créateur](chomage-creer-entreprise-vtc-are-arce-acre.html).",
+        "**3. Le versement libératoire de l'impôt.** Il ajoute au paiement de vos cotisations une part d'impôt sur le revenu, prélevée sur votre chiffre d'affaires. Il est réservé aux foyers dont le revenu fiscal de l'avant-dernière année ne dépasse pas un plafond (Bpifrance Création). Pour une prestation de services, le taux global passe de 21,2 % à **22,9 %** (fiche F36232). Calculs et conditions : [le guide de l'impôt du chauffeur VTC](impot-revenu-chauffeur-vtc-versement-liberatoire.html).",
+        {
+          "graphique": {
+            "type": "barres",
+            "titre": "Cotisations sociales sur 3 000 € de chiffre d'affaires, selon vos choix",
+            "lecture": "Sur 3 000 € encaissés, le taux de la fiche F36232 donne 636 € de cotisations au taux normal, 477 € pendant l'Acre, et 687 € avec le versement libératoire, qui inclut une part d'impôt.",
+            "series": [
+              "Cotisations sociales"
+            ],
+            "groupes": [
+              {
+                "libelle": "Pendant l'Acre (15,9 %)",
+                "valeurs": [
+                  477
+                ],
+                "affiche": [
+                  "477 €"
+                ]
+              },
+              {
+                "libelle": "Taux normal (21,2 %)",
+                "valeurs": [
+                  636
+                ],
+                "affiche": [
+                  "636 €"
+                ]
+              },
+              {
+                "libelle": "Avec versement libératoire (22,9 %)",
+                "valeurs": [
+                  687
+                ],
+                "affiche": [
+                  "687 €"
+                ]
+              }
+            ],
+            "source": "Entreprendre.Service-Public.fr, fiches F36232 et F11677 ; notre calcul",
+            "tableau": {
+              "legende": "Cotisations sur 3 000 € de chiffre d'affaires d'une prestation de services BIC, aux taux des fiches F36232 et F11677 (notre calcul)",
+              "colonnes": [
+                "Situation",
+                "Taux",
+                "Montant"
+              ],
+              "nombres": [
+                1,
+                2
+              ],
+              "lignes": [
+                [
+                  "Pendant l'Acre (75 % du taux normal)",
+                  "15,9 %",
+                  "477 €"
+                ],
+                [
+                  "Taux normal",
+                  "21,2 %",
+                  "636 €"
+                ],
+                [
+                  "Avec versement libératoire (cotisations et impôt)",
+                  "22,9 %",
+                  "687 €"
+                ]
+              ]
+            }
+          }
+        },
+        "Le taux de **21,2 %** est celui des prestations de services commerciales et artisanales (BIC) en vigueur en 2026 (fiche F36232) ; LégiSocial le retient pour 2027, et Portail Auto-Entrepreneur écrit que les taux de 2026 continuent de s'appliquer en 2027, « jusqu'à mention contraire ». Selon la fiche F36232, il inclut toutes les cotisations et contributions sociales : maladie, retraite, allocations familiales, CSG et CRDS notamment. Pour une activité artisanale, s'y ajoutent la contribution à la formation professionnelle (**0,3 %**, economie.gouv.fr et LégiSocial) et la taxe pour frais de chambre de métiers (**0,48 %** hors Alsace et Moselle, LégiSocial) : le graphique ne les compte pas, contrairement au [simulateur de revenu net](../simulateurs/cout-revient-revenu-net-vtc.html) du site. Ce que ces cotisations vous ouvrent comme droits est expliqué dans [le guide de la protection sociale](protection-sociale-chauffeur-vtc-independant.html)."
+      ]
+    },
+    {
+      "id": "declarations",
+      "titre": "La première déclaration de chiffre d'affaires : quand, et même à zéro",
+      "blocs": [
+        "Vous déclarez votre chiffre d'affaires en ligne à l'Urssaf, chaque mois ou tous les 3 mois. La première déclaration regroupe les premiers mois d'activité (fiche F23257) :",
+        {
+          "liste": [
+            "**Chaque mois** : la première déclaration se fait avant la fin du mois qui suit vos 3 premiers mois d'activité. La fiche donne l'exemple d'une activité commencée le 6 mars 2026 : première déclaration « au plus tard le 31 juillet 2026 ». Pour votre propre date, fiez-vous à l'échéance affichée dans votre espace Urssaf ;",
+            "**Tous les 3 mois** : la première déclaration est à faire « avant la fin du mois suivant le trimestre qui suit celui au cours duquel vous avez démarré votre activité » ; exemple de la fiche : début le 12 avril 2026, première déclaration au plus tard le 31 octobre 2026."
+          ]
+        },
+        "Appliquée à 2027, la règle des déclarations tous les 3 mois donne ces dates (notre calcul) :",
+        {
+          "tableau": {
+            "legende": "Date limite de la première déclaration de chiffre d'affaires tous les 3 mois, selon la date de début d'activité en 2027 (notre calcul d'après la règle et l'exemple de la fiche F23257)",
+            "colonnes": [
+              "Début d'activité",
+              "Période déclarée",
+              "Date limite"
+            ],
+            "lignes": [
+              [
+                "1er mars 2027",
+                "de mars à fin juin (fin du 1er trimestre et 2e trimestre)",
+                "31 juillet 2027"
+              ],
+              [
+                "1er avril 2027",
+                "d'avril à fin septembre (2e et 3e trimestres)",
+                "31 octobre 2027"
+              ],
+              [
+                "1er juin 2027",
+                "de juin à fin septembre (fin du 2e trimestre et 3e trimestre)",
+                "31 octobre 2027"
+              ]
+            ]
+          }
+        },
+        "Ensuite, chaque déclaration se fait avant la fin du mois qui suit le mois ou le trimestre déclaré : par exemple, le trimestre d'avril à juin se déclare avant le 31 juillet (fiche F23257).",
+        "Deux règles évitent les mauvaises surprises :",
+        {
+          "liste": [
+            "**Même sans courses, on déclare** : « Même si votre CA est nul, la déclaration est obligatoire. Il vous suffit d'inscrire la mention Néant ». Avec un chiffre d'affaires de 0 €, il n'y a aucune cotisation à payer (fiches F23257 et F36232) ;",
+            "**Une déclaration oubliée coûte** : « une pénalité de 60,1 € s'applique sur chaque déclaration manquante », et l'Urssaf peut calculer vos cotisations sur une base forfaitaire, majorée (fiche F23257)."
+          ]
+        },
+        {
+          "note": "Vous travaillez avec une plateforme ? Le précompte des cotisations change la façon de les payer sur les courses qu'elle vous apporte. Ce qui reste à déclarer vous-même est expliqué dans [le guide du précompte](precompte-cotisations-vtc-plateformes-2027.html)."
+        }
+      ]
+    },
+    {
+      "id": "ensuite",
+      "titre": "Après l'immatriculation : les autres obligations de la première année",
+      "blocs": [
+        "L'entreprise créée, vous n'êtes pas encore prêt à rouler. Il reste les démarches propres au VTC, et quelques règles de gestion à connaître tout de suite :",
+        {
+          "liste": [
+            "**L'assurance responsabilité civile professionnelle** : vous devez pouvoir en justifier ([article L3120-4](../wiki/l3120-4.html)) ; voir [le guide de l'assurance VTC](assurance-vtc-obligations-chauffeur.html) ;",
+            "**Le registre des VTC** : inscription en ligne, avec le justificatif d'immatriculation de l'entreprise ([article R3122-1](../wiki/r3122-1.html)) ; voir [le délai d'inscription au registre](../questions/2026-11-15-inscription-registre-vtc-delai.html) ;",
+            "**Le livre des recettes** : voir [la question du livre des recettes](../questions/2026-12-15-livre-des-recettes-vtc-micro-entreprise.html) ;",
+            "**Un compte bancaire dédié** : il devient obligatoire au-delà d'un seuil de chiffre d'affaires ; voir [la question du compte bancaire](../questions/2026-12-31-compte-bancaire-dedie-vtc-micro-entreprise.html) ;",
+            "**La CFE** : pas de cotisation foncière des entreprises l'année de la création ; voir [la question de la CFE](../questions/2026-11-17-cfe-chauffeur-vtc-montant.html)."
+          ]
+        },
+        "Vous hésitez encore sur la forme de l'entreprise ? La micro-entreprise n'est qu'une des possibilités : [micro-entreprise, EURL ou SASU](statut-chauffeur-vtc-micro-entreprise-eurl-sasu.html) compare les trois. Et si un jour vous arrêtez, la procédure est décrite dans [le guide de l'arrêt d'activité](arreter-activite-chauffeur-vtc-micro-entreprise.html). Pour un cas précis, un expert-comptable ou la chambre de métiers de votre région peut vous conseiller."
+      ]
+    }
+  ],
+  "a_retenir": [
+    "Un chauffeur VTC relève du secteur artisanal : sa micro-entreprise se déclare en ligne sur le guichet des formalités des entreprises, au plus tôt 1 mois avant le début de l'activité et au plus tard dans les 15 jours qui suivent ; l'inscription au RNE est gratuite.",
+    "Depuis le 1er janvier 2027, le code APE des chauffeurs VTC est le 49.33H (au lieu de 49.32Z), celui des taxis le 49.33G ; l'Insee l'attribue automatiquement et il n'a pas de valeur juridique.",
+    "L'option pour déclarer tous les 3 mois se prend dans le mois qui suit le début de l'activité ; l'Acre se demande dans les 60 jours, réduit de 25 % les cotisations des micro-entreprises créées depuis le 1er juillet 2026 (15,9 % au lieu de 21,2 %) et s'arrête à la fin du 3e trimestre civil qui suit le début.",
+    "La déclaration de chiffre d'affaires est obligatoire même à zéro (mention « Néant ») ; une déclaration manquante entraîne une pénalité de 60,1 €."
+  ],
+  "wiki": [
+    "r3122-1",
+    "l3120-4",
+    "l3124-7",
+    "l3122-3"
+  ],
+  "fiches": [
+    [
+      "B1.6",
+      "Déclarer son entreprise ; le rôle de la CMA"
+    ],
+    [
+      "B1.2",
+      "La micro-entreprise : un régime, pas une société"
+    ],
+    [
+      "B5.1",
+      "Les cotisations du micro-entrepreneur"
+    ],
+    [
+      "B4.2",
+      "Le versement libératoire"
+    ],
+    [
+      "B2.2",
+      "Le livre des recettes"
+    ]
+  ],
+  "sources": [
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Création d'entreprise : formalités d'immatriculation d'une micro-entreprise » (fiche F36746, vérifiée le 18 mars 2026) : guichet unique, délai de 1 mois avant à 15 jours après, RNE gratuit pour l'artisanat, pièces, récépissé, sanctions",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36746?lang=fr",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « À quoi correspond le code APE (code NAF) ? » (fiche F33050, vérifiée le 1er janvier 2027) : attribution par l'Insee, NAF 2025 au 1er janvier 2027, VTC 49.32Z puis 49.33H, taxis 49.33G, modification",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33050?lang=fr",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Insee, NAF 2025, sous-classe 49.33H « Autre transport de personnes sur demande par véhicule avec chauffeur » (publiée le 4 septembre 2026)",
+      "url": "https://www.insee.fr/fr/metadonnees/naf2025/sousClasse/49.33H",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Insee, NAF 2025, sous-classe 49.33G « Transport de personnes par taxi » (publiée le 4 septembre 2026)",
+      "url": "https://www.insee.fr/fr/metadonnees/naf2025/sousClasse/49.33G",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Insee, « Nouveau code APE : les entreprises peuvent le consulter dès aujourd'hui sur sirene.gouv.fr » (mis à jour le 14 janvier 2026) : nouveau code au 1er janvier 2027, micro-entrepreneurs compris",
+      "url": "https://www.insee.fr/fr/information/8727948",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Insee, « Vers une nouvelle nomenclature : la NAF 2025 » (mise à jour du 2 décembre 2026)",
+      "url": "https://www.insee.fr/fr/information/8181066",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Micro-entrepreneur : quand déclarer son chiffre d'affaires ? » (fiche F23257, vérifiée le 1er janvier 2026) : option tous les 3 mois, première déclaration, mention Néant, pénalité de 60,1 €",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23257",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Cotisations sociales d'un micro-entrepreneur : ce qu'il faut savoir » (fiche F36232, vérifiée le 1er janvier 2026) : 21,2 %, 22,9 % avec versement libératoire, ce que le taux inclut, chiffre d'affaires nul",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36232?lang=fr",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Acre : du changement pour le dispositif d'aide » (actualité A18795, 11 février 2026) : décret n° 2026-69 du 6 février 2026, exonération de 50 à 25 % au 1er juillet 2026, demande au plus tard le 60e jour",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18795",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Aide à la création ou à la reprise d'une entreprise (Acre) » (fiche F11677, vérifiée le 1er juillet 2026) : 75 % du taux normal, 15,9 % en prestation de services, demande dans les 60 jours, fin au 3e trimestre civil, bénéficiaires",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F11677?lang=fr",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "economie.gouv.fr, « Micro-entreprises : quel est le montant de vos cotisations sociales ? » (6 mars 2026) : 21,2 % pour les prestations de services BIC, Acre à 75 % des taux habituels depuis le 1er juillet 2026",
+      "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-micro-entreprise/micro-entreprises-quel-est-le-montant-de-vos-cotisations-sociales",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "LégiSocial, « Cotisations sociales des auto-entrepreneurs 2027 » (1er décembre 2026) : taux retenu pour 2027 de 21,2 % pour les prestations de services BIC",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-sociales-auto-entrepreneurs-2027.html",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Portail Auto-Entrepreneur (service privé), « Les changements pour les auto-entrepreneurs en 2027 » (3 décembre 2026) : taux de 2026 maintenus en 2027",
+      "url": "https://www.portail-autoentrepreneur.fr/academie/statut-auto-entrepreneur/changements-auto-entrepreneur",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Bpifrance Création, « Immatriculer sa micro-entreprise étape par étape » (février 2025) : pièces, justificatif de qualification pour une activité réglementée, options fiscales, versement libératoire",
+      "url": "https://bpifrance-creation.fr/encyclopedie/micro-entreprise-regime-auto-entrepreneur/lessentiel-ce-regime/immatriculer-sa-micro",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) : le chauffeur VTC relève du secteur artisanal, immatriculation au RNE, pièces du registre",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+      "date": "consulté le 1er janvier 2027"
+    },
+    {
+      "nom": "Code des transports, article R3122-1 (texte Légifrance recopié dans le wiki du site) : pièces de la demande d'inscription au registre des VTC",
+      "url": "https://revision-vtc.fr/wiki/r3122-1.html",
+      "date": "texte vérifié par la veille du wiki"
+    }
+  ],
+  "verifie": "1er janvier 2027"
+}
