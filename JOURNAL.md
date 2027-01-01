@@ -6,6 +6,20 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Vendredi 1er janvier 2027, 9 h 10 · Question VTC du jour
+
+- Question : « Âge minimum pour devenir chauffeur VTC : à partir de quel âge peut-on passer l'examen ? »
+- Page : https://revision-vtc.fr/questions/2027-01-01-age-minimum-chauffeur-vtc-examen.html
+- Réponse courte : aucun âge minimum n'est fixé pour l'examen VTC, mais il faut un permis B sorti de la période probatoire, obtenu au plus tôt à 17 ans : on peut donc s'inscrire à 20 ans en formule classique, à 19 ans après une conduite accompagnée, voire à 18 ans et 6 mois avec la formation complémentaire.
+- Nouveau (premier contenu du site sur l'âge, épreuve A, fiches A2.1, C7.2, A2.4) : absence d'âge dans R3120-7, R3120-6, le règlement de décembre 2024 (article III.1) et la fiche F31027 ; permis B à 17 ans depuis le 1er janvier 2024 (décret n° 2023-1214, article R221-5 du Code de la route) ; quatre âges calculés selon la formule et la formation complémentaire ; calcul d'avant 2024 (21 et 20 ans) ; exemple daté (permis le 20 mai 2026, inscription possible le 20 mai 2028 ou le 20 novembre 2027). Liens vers la question du permis probatoire et le guide « Devenir chauffeur VTC en 2027 ».
+- Infographie : barres (20 ans, 19 ans, 19 ans, 18 ans et 6 mois). Script du réel : `reseaux/reels/2027-01-01-age-minimum-chauffeur-vtc-examen.txt`.
+- Relecture indépendante : 22 affirmations examinées, toutes confirmées, aucune contredite ; corrigés à sa demande : date de vigueur de R3120-6 séparée de celle de R3120-7, numéro de fiche du permis B retiré (l'adresse lue F2824 affiche la fiche F2828), adresse de R3120-6 ajoutée au réel, « sans formation complémentaire » précisé au plan 3 du réel, « permis B français » précisé dans le calcul.
+- Sources lues ce jour : Service-Public F31027 (vérifiée le 12 août 2026), « Permis B : voiture ou camionnette » (vérifiée le 26 mai 2025), F2390 (vérifiée le 15 janvier 2026) ; règlement CMA de décembre 2024 (copie du CFA de Colmar) ; préfecture de Normandie (16 janvier 2024) ; Justice.fr, AAC (16 mars 2026). Non lus : Légifrance (« client_error ») : R3120-7 et R3120-6 cités d'après le wiki (vérifiés le 25 octobre 2026), concordants avec le règlement CMA ; règlement de la CMA Hauts-de-France (docx illisible) ; question écrite AN n° 1785 (site en maintenance).
+- Écarté faute de certitude : moment exact d'expiration du délai (le jour anniversaire ou la veille au soir), non tranché par les sources.
+- À vérifier : la fiche permis B de Service-Public signale une mise à jour en cours (26 décembre 2026) ; relire R3120-7 et R3120-6 sur Légifrance quand il sera lisible.
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement (échelle du graphique élargie pour cela) ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Jeudi 31 décembre 2026, 10 h 40 · Article n° 32 (tâche tous les deux jours)
 
 - Titre : « Devenir chauffeur VTC en 2027 : conditions, étapes et délais, de l'examen à la première course » (épreuve A, fiches A2.1, A2.4, A2.3, G1.2, G1.3)

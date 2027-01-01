@@ -1,0 +1,146 @@
+{
+ "date": "2027-01-01",
+ "slug": "age-minimum-chauffeur-vtc-examen",
+ "question": "Âge minimum pour devenir chauffeur VTC : à partir de quel âge peut-on passer l'examen ?",
+ "reponse_courte": "Aucun âge minimum n'est fixé pour l'examen VTC, mais il faut un permis B sorti de la période probatoire, obtenu au plus tôt à 17 ans : on peut donc s'inscrire à 20 ans en formule classique, à 19 ans après une conduite accompagnée, voire à 18 ans et 6 mois avec la formation complémentaire.",
+ "sections": [
+  {
+   "titre": "Pas d'âge fixé : c'est le permis qui décide",
+   "texte": [
+    "L'article R3120-7 du Code des transports liste les cas où l'on ne peut pas s'inscrire à l'examen d'accès aux professions de taxi et de VTC : un retrait définitif de la carte professionnelle dans les dix ans, une exclusion pour fraude dans les cinq ans, ou un délai probatoire du permis qui n'est pas expiré. Aucun âge n'y figure.",
+    "Le règlement de l'examen des chambres de métiers et de l'artisanat (version de décembre 2024, article III.1) reprend ces trois conditions, sans âge minimum non plus. La fiche « Devenir chauffeur de VTC » de Service-Public liste les conditions d'accès : permis, casier judiciaire, contrôle médical et réussite à l'examen. Là encore, aucun âge.",
+    "L'âge minimum se déduit donc de deux règles du permis de conduire : l'âge auquel on peut obtenir le permis B, et la durée de la période probatoire, qui doit être terminée au moment de l'inscription à l'examen. La même condition revient pour la carte professionnelle : le délai probatoire doit être expiré lors de l'entrée initiale dans la profession (article R3120-6)."
+   ]
+  },
+  {
+   "titre": "Permis à 17 ans plus période probatoire : le calcul",
+   "texte": [
+    "Depuis le 1er janvier 2024, le permis B s'obtient à 17 ans au lieu de 18 ans (décret n° 2023-1214 du 20 décembre 2023, qui a modifié l'article R221-5 du Code de la route). L'apprentissage anticipé de la conduite (la conduite accompagnée) commence dès 15 ans, mais l'épreuve pratique du permis ne se passe qu'à partir de 17 ans.",
+    "Le permis obtenu est un permis probatoire, qui démarre à 6 points. Sa durée dépend de la formule suivie et de la formation complémentaire, une journée de 7 heures suivie entre le 6e et le 12e mois après l'obtention du permis :",
+    "En formule classique, elle dure 3 ans, ou 2 ans avec la formation complémentaire. Après une conduite accompagnée, elle dure 2 ans, ou 1 an et 6 mois avec la formation complémentaire.",
+    "Pour un permis B français obtenu à 17 ans, en ajoutant ces durées, on obtient l'âge le plus jeune auquel on peut s'inscrire à l'examen VTC : 20 ans en formule classique, 19 ans après une conduite accompagnée, et, avec la formation complémentaire, 19 ans en formule classique et 18 ans et 6 mois après une conduite accompagnée.",
+    {
+     "graphique": {
+      "type": "barres",
+      "titre": "Âge le plus jeune pour s'inscrire à l'examen VTC, avec un permis B obtenu à 17 ans",
+      "lecture": "La conduite accompagnée et la formation complémentaire font chacune gagner du temps : de 20 ans en formule classique sans formation à 18 ans et 6 mois après une conduite accompagnée avec formation.",
+      "series": [
+       "Sans formation complémentaire",
+       "Avec formation complémentaire"
+      ],
+      "max": 26,
+      "groupes": [
+       {
+        "libelle": "Formule classique",
+        "valeurs": [
+         20,
+         19
+        ],
+        "affiche": [
+         "20 ans",
+         "19 ans"
+        ]
+       },
+       {
+        "libelle": "Conduite accompagnée",
+        "valeurs": [
+         19,
+         18.5
+        ],
+        "affiche": [
+         "19 ans",
+         "18 ans et 6 mois"
+        ]
+       }
+      ],
+      "source": "Calcul revision-vtc.fr : permis B à 17 ans (Service-Public, « Permis B : voiture ou camionnette ») et durées de la période probatoire (Service-Public, fiche F2390, vérifiée le 15 janvier 2026)"
+     }
+    },
+    "Avant le 1er janvier 2024, le permis B s'obtenait à 18 ans : le même calcul donnait alors 21 ans en formule classique et 20 ans après une conduite accompagnée, sans formation complémentaire."
+   ]
+  },
+  {
+   "titre": "Un exemple daté",
+   "texte": [
+    "Sarah est née le 14 mai 2009. Elle a commencé la conduite accompagnée à 15 ans et a obtenu son permis B le 20 mai 2026, six jours après ses 17 ans.",
+    "Sans formation complémentaire, sa période probatoire dure 2 ans et se termine le 20 mai 2028 : elle pourra s'inscrire à l'examen à partir de cette date, à 19 ans. Si elle suit la formation complémentaire entre le 20 novembre 2026 et le 20 mai 2027, sans infraction entraînant un retrait de points, sa période probatoire se termine le 20 novembre 2027 : elle aura 18 ans et 6 mois.",
+    "Dans les deux cas, elle peut réviser avant cette date. Ce qui compte, c'est que la période probatoire soit terminée au moment de l'inscription, pas seulement le jour des épreuves."
+   ]
+  },
+  {
+   "titre": "L'erreur fréquente : compter « 3 ans de permis » dans tous les cas",
+   "texte": [
+    "Service-Public résume la condition ainsi : avoir le permis depuis 3 ans minimum, ou 2 ans en cas de conduite accompagnée. Ce sont les durées normales de la période probatoire, sans formation complémentaire.",
+    "Le Code des transports et le règlement de l'examen parlent, eux, d'un délai probatoire expiré, et non d'un nombre d'années. Si votre période probatoire a été raccourcie par la formation complémentaire, demandez à votre chambre de métiers, avant de déposer votre dossier, quelle pièce elle accepte pour le prouver. Les autres conditions de la période probatoire sont détaillées dans la question [« Peut-on devenir chauffeur VTC avec un permis probatoire ? »](2026-10-29-vtc-permis-probatoire.html).",
+    "Attention aussi aux retraits de points : la réduction de la période probatoire n'est accordée que sans infraction ayant entraîné un retrait de points, ni restriction ou suspension du droit de conduire. Pour toutes les étapes après l'examen (carte, registre, délais), voir le guide [« Devenir chauffeur VTC en 2027 : conditions, étapes et délais »](../dossiers/devenir-chauffeur-vtc-etapes-delais.html)."
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Aucun âge minimum n'est écrit dans les conditions de l'examen VTC : la limite vient de la période probatoire du permis B, qui doit être terminée au moment de l'inscription.",
+  "Avec un permis B obtenu à 17 ans, on peut s'inscrire à l'examen VTC au plus tôt à 20 ans en formule classique et à 19 ans après une conduite accompagnée.",
+  "La formation complémentaire raccourcit la période probatoire : l'inscription devient possible à 19 ans en formule classique et à 18 ans et 6 mois après une conduite accompagnée."
+ ],
+ "wiki": [
+  "r3120-7",
+  "r3120-6",
+  "l3120-2-1"
+ ],
+ "fiches": [
+  [
+   "A2.1",
+   "Les conditions d'accès à la profession"
+  ],
+  [
+   "C7.2",
+   "Période probatoire et activité VTC"
+  ],
+  [
+   "A2.4",
+   "L'examen, seule porte d'entrée"
+  ]
+ ],
+ "sources": [
+  {
+   "nom": "Code des transports, article R3120-7 (texte recopié dans le wiki du site et vérifié le 25 octobre 2026 ; Légifrance inaccessible depuis l'outil le 1er janvier 2027)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043177694",
+   "date": "version en vigueur depuis le 25 février 2021"
+  },
+  {
+   "nom": "Code des transports, article R3120-6 (texte recopié dans le wiki du site, modifié par le décret n° 2026-764 du 5 août 2026)",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054659832",
+   "date": "version en vigueur depuis le 12 août 2026"
+  },
+  {
+   "nom": "CMA, « Règlement de l'examen d'accès aux professions de chauffeur de taxi/VTC/VMDTR » (version de décembre 2024), article III.1 : inscription à l'examen, copie publiée par le CFA de la CMA d'Alsace à Colmar",
+   "url": "https://cfa-colmar.cm-alsace.fr/file/8486/download",
+   "date": "consulté le 1er janvier 2027"
+  },
+  {
+   "nom": "Entreprendre.Service-Public.fr, « Devenir chauffeur de VTC » (fiche F31027, vérifiée le 12 août 2026) : conditions d'accès",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31027?lang=fr",
+   "date": "consulté le 1er janvier 2027"
+  },
+  {
+   "nom": "Service-Public.fr, « Permis B : voiture ou camionnette » (vérifiée le 26 mai 2025) : 17 ans ou plus pour obtenir le permis B, apprentissage anticipé dès 15 ans, décret n° 2023-1214 du 20 décembre 2023",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2824",
+   "date": "consulté le 1er janvier 2027"
+  },
+  {
+   "nom": "Service-Public.fr, « Qu'est-ce que le permis de conduire probatoire ? » (fiche F2390, vérifiée le 15 janvier 2026) : durées de la période probatoire et formation complémentaire",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2390?lang=fr",
+   "date": "consulté le 1er janvier 2027"
+  },
+  {
+   "nom": "Préfecture de la région Normandie, « Permis B : l'âge minimal légal pour conduire est abaissé à 17 ans » (mise à jour du 16 janvier 2024) : depuis le 1er janvier 2024, article R221-5 du Code de la route modifié",
+   "url": "https://www.prefectures-regions.gouv.fr/normandie/Region-et-institutions/Action-de-l-Etat/Securite-routiere/Actualites-Communiques-de-presse/Permis-B-l-age-minimal-legal-pour-conduire-est-abaisse-a-17-ans",
+   "date": "consulté le 1er janvier 2027"
+  },
+  {
+   "nom": "Justice.fr, « Permis de conduire : apprentissage anticipé (AAC) à partir de 15 ans » (mise à jour du 16 mars 2026, texte de Service-Public) : 17 ans ou plus pour passer l'épreuve pratique, période probatoire de 2 ans",
+   "url": "https://www.justice.fr/fiche/permis-conduire-apprentissage-anticipe-aac-partir-15-ans",
+   "date": "consulté le 1er janvier 2027"
+  }
+ ],
+ "verifie": "1er janvier 2027"
+}
