@@ -1,0 +1,37 @@
+RÉEL · Portière ouverte par le client d'un VTC : qui risque l'amende ?
+Page : https://revision-vtc.fr/questions/2027-01-02-portiere-client-vtc-amende-cycliste.html
+Durée visée : 35 à 40 secondes
+
+ACCROCHE (0 à 3 s)
+  Texte à l'écran : Portière ouverte : qui paie ?
+  Voix : Votre client ouvre sa portière sur un cycliste. Qui risque l'amende ?
+
+DÉROULÉ
+  Plan 1 (3 à 11 s)
+    Texte à l'écran : Tout occupant est visé
+    Voix : L'article R417-7 du Code de la route vise tout occupant du véhicule, pas seulement le conducteur. Le client assis à l'arrière aussi.
+  Plan 2 (11 à 18 s)
+    Texte à l'écran : Interdit si c'est dangereux
+    Voix : Ouvrir une portière reste permis. Ce qui est interdit, c'est de l'ouvrir quand cela crée un danger pour soi ou pour les autres usagers.
+  Plan 3 (18 à 25 s)
+    Texte à l'écran : 11 €, 33 € si majorée
+    Voix : C'est une contravention de première classe : 11 euros d'amende forfaitaire, 33 euros si elle est majorée. L'article ne prévoit pas de retrait de points.
+  Plan 4 (25 à 33 s)
+    Texte à l'écran : Sens unique, arrêt à gauche ?
+    Voix : Dans une rue à sens unique, si vous vous arrêtez à gauche, ce sont les portières de droite qui s'ouvrent côté circulation.
+
+CHUTE (33 à 40 s)
+  Texte à l'écran : Indiquez le côté où descendre
+  Voix : À retenir : l'amende vise celui qui ouvre la portière. Dites au client de quel côté descendre. Réponse complète et sources sur revision-vtc.fr.
+
+LÉGENDE
+  Le client d'un VTC qui ouvre sa portière de façon dangereuse risque lui-même l'amende : l'article R417-7 du Code de la route vise tout occupant du véhicule. Contravention de première classe : 11 € d'amende forfaitaire, 33 € si elle est majorée. Le détail, les obligations du chauffeur et les sources sur le site.
+  #examenvtc #chauffeurvtc #vtc #codedelaroute #securiteroutiere #cycliste #portiere
+  https://revision-vtc.fr/questions/2027-01-02-portiere-client-vtc-amende-cycliste.html
+
+SOURCES
+  - Code de la route, articles R417-1 à R417-8, section « Dispositions générales » (Légifrance, version en vigueur au 3 décembre 2026) : https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006177135/ (consulté le 2 janvier 2027)
+  - Code de la route, article R417-7 (Doctrine, version du 1er juin 2001) : https://www.doctrine.fr/l/texts/codes/LEGITEXT000006074228/articles/LEGIARTI000006842289 (consulté le 2 janvier 2027)
+  - Service-Public.fr, Amende forfaitaire en cas de contravention au code de la route, fiche F18509 (vérifiée le 20 novembre 2026) : https://www.service-public.gouv.fr/particuliers/vosdroits/F18509?lang=fr (consulté le 2 janvier 2027)
+  - Justice.fr, Amende forfaitaire (mise à jour du 11 janvier 2025) : https://www.justice.fr/fiche/amende-forfaitaire (consulté le 2 janvier 2027)
+  - L'Automobiliste, Ouvrir sa portière sans surprendre un cycliste (14 novembre 2026) : https://lautomobiliste.fr/14/11/2026/ouverture-portiere-passagers-cyclistes-main-opposee-code-route/ (consulté le 2 janvier 2027)

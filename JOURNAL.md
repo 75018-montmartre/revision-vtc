@@ -6,6 +6,19 @@ Adresse à garder en favori : https://github.com/75018-montmartre/revision-vtc/b
 
 ---
 
+## Samedi 2 janvier 2027, 9 h 02 · Question VTC du jour
+
+- Question : « Portière ouverte par le client d'un VTC : qui risque l'amende ? »
+- Page : https://revision-vtc.fr/questions/2027-01-02-portiere-client-vtc-amende-cycliste.html
+- Réponse courte : le client lui-même : l'article R417-7 du Code de la route interdit à « tout occupant » d'un véhicule à l'arrêt ou en stationnement d'ouvrir une portière quand cette manœuvre constitue un danger pour lui-même ou les autres usagers. Contravention de première classe : 11 € d'amende forfaitaire, 33 € si elle est majorée.
+- Nouveau (premier contenu du site sur l'ouverture des portières, épreuve C, fiches C4.4, A5.2) : texte de R417-7 (en vigueur depuis le 1er juin 2001) ; montants de la 1re classe (pas d'amende minorée), délai de 45 jours ; obligations propres du chauffeur (R417-1 : place du véhicule à l'arrêt en agglomération, 2e classe, 35 € ; R417-8 : précautions avant de s'éloigner du véhicule) ; tableau déduit de R417-1 : quelles portières donnent sur la circulation selon le type de rue ; piège de la rue à sens unique avec arrêt à gauche ; geste de la main opposée (L'Automobiliste, attribué à la Sécurité routière). Liens vers les questions de l'accident avec client blessé et de la station de taxis.
+- Infographie : chiffres clés (11 €, 33 €, 45 jours). Script du réel : `reseaux/reels/2027-01-02-portiere-client-vtc-amende-cycliste.txt`.
+- Relecture indépendante : 29 points examinés, 1 contredit dans sa formulation (R417-8, désormais cité mot pour mot), aucun chiffre contredit ; corrigés à sa demande : portée de R417-8 (seulement si le chauffeur s'éloigne du véhicule), tableau présenté comme une déduction (hors accotement et dispositions locales), danger côté trottoir rappelé, R417-1 cité avec ses termes exacts, geste de la main opposée attribué et nuancé, chute du réel (« l'amende vise celui qui ouvre la portière »).
+- Sources lues ce jour : Légifrance, section R417-1 à R417-8 du Code de la route (copie « en vigueur au 3 décembre 2026 » ; R417-7 seul refusé, « client_error », lu dans la section) ; Doctrine (R417-7, texte identique) ; Service-Public F18509 (vérifiée le 20 novembre 2026) ; Justice.fr, amende forfaitaire (11 janvier 2025) ; L'Automobiliste (14 novembre 2026).
+- Écarté faute de certitude : premier sujet « Fumer dans une voiture VTC » (aucune source lue ne dit si un VTC est un lieu de travail, un lieu accueillant du public ou un moyen de transport collectif ; seule certitude : interdit en présence d'un mineur ; classe de l'amende du fumeur contradictoire entre la circulaire de 2006 et sante.gouv.fr). Indemnisation d'un cycliste heurté par une portière (loi du 5 juillet 1985 non lue ce jour). Montant maximal devant le juge (article 131-13 du Code pénal non lu).
+- Vérifié : axe sans erreur en clair et en sombre à 320 et 1 366 px sur la page, l'index de la FAQ et l'accueil, aucun débordement ; page dans sitemap.xml, llms.txt, l'index de la FAQ et l'accueil.
+- https://github.com/75018-montmartre/revision-vtc/commits/main
+
 ## Vendredi 1er janvier 2027, 10 h 50 · Article n° 33 (tâche tous les deux jours)
 
 - Titre : « Créer sa micro-entreprise de chauffeur VTC en 2027 : démarches, code APE 49.33H et premières échéances » (épreuve B, fiches B1.6, B1.2, B5.1, B4.2, B2.2)
